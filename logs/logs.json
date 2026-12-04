@@ -4,8 +4,8 @@
 
     ],
     "category" : "No Category",
-    "created" : "2026-11-26T22:29:23Z",
-    "id" : "CC4DF199-05BB-4090-8CD4-CDDEDB92D13A",
+    "created" : "2026-12-03T21:53:16Z",
+    "id" : "C3C69104-75BE-46C7-B18C-E8261C375C77",
     "participants" : [
 
     ],
@@ -23,11 +23,26 @@
   },
   {
     "assets" : [
+      {
+        "annotations" : [
 
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Firewall%20Forward%20\/DBAC6D57-ED95-4E64-9DF5-9D2E38C23494.jpg",
+        "id" : "DBAC6D57-ED95-4E64-9DF5-9D2E38C23494"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Firewall%20Forward%20\/DE509F25-BA49-4AD1-86F3-A0FB3273E579.jpg",
+        "id" : "DE509F25-BA49-4AD1-86F3-A0FB3273E579"
+      }
     ],
-    "category" : "Fuselage",
-    "created" : "2026-11-25T21:41:52Z",
-    "id" : "CFF87883-D937-4F76-AD8F-8AB07C536557",
+    "category" : "Firewall Forward ",
+    "created" : "2026-12-03T20:56:51Z",
+    "id" : "45242B82-7A44-4745-91BD-7A79CB491454",
     "participants" : [
 
     ],
@@ -35,21 +50,44 @@
 
     ],
     "reference" : "",
-    "summary" : "",
+    "summary" : "Secured control cables in the firewall thru fittings",
     "tags" : [
 
     ],
-    "timeSpent" : 0,
-    "title" : "",
+    "timeSpent" : 7200,
+    "title" : "Control Cable Thru Fittings",
     "type" : "Work Log"
   },
   {
     "assets" : [
+      {
+        "annotations" : [
 
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/A9195231-3102-4EDD-9603-A15776FC0D36.jpg",
+        "id" : "A9195231-3102-4EDD-9603-A15776FC0D36"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/219CC03B-0867-470F-A901-0B610DD8B713.jpg",
+        "id" : "219CC03B-0867-470F-A901-0B610DD8B713"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/5FC3FA48-3053-4D37-82D4-39BCC3D5D006.jpg",
+        "id" : "5FC3FA48-3053-4D37-82D4-39BCC3D5D006"
+      }
     ],
-    "category" : "Fuselage",
-    "created" : "2026-11-25T20:10:21Z",
-    "id" : "A7FD3F99-A871-4575-AEAE-7162791C61C8",
+    "category" : "Electrical ",
+    "created" : "2026-11-24T15:21:00Z",
+    "id" : "9DF6B8D5-75D5-485E-A892-6A6206F704AB",
     "participants" : [
 
     ],
@@ -57,34 +95,12 @@
 
     ],
     "reference" : "",
-    "summary" : "",
+    "summary" : "Built wiring harness for the IFD 540 to the ACM",
     "tags" : [
 
     ],
-    "timeSpent" : 0,
-    "title" : "",
-    "type" : "Work Log"
-  },
-  {
-    "assets" : [
-
-    ],
-    "category" : "Fuselage",
-    "created" : "2026-11-25T00:14:00Z",
-    "id" : "55D3B0D8-73FD-4E13-9071-2BFE7B688A6B",
-    "participants" : [
-
-    ],
-    "parts" : [
-
-    ],
-    "reference" : "",
-    "summary" : "",
-    "tags" : [
-
-    ],
-    "timeSpent" : 0,
-    "title" : "",
+    "timeSpent" : 16200,
+    "title" : "Ifd540 Harness ",
     "type" : "Work Log"
   },
   {
@@ -108,7 +124,7 @@
 
     ],
     "reference" : "Fwf1",
-    "summary" : "",
+    "summary" : "Attached governor to engine with supplied gasket.  Torqued nuts to spec",
     "tags" : [
 
     ],
@@ -161,7 +177,7 @@
 
     ],
     "reference" : "",
-    "summary" : "",
+    "summary" : "Checked torque on nuts",
     "tags" : [
 
     ],
@@ -267,7 +283,7 @@
 
     ],
     "reference" : "",
-    "summary" : "",
+    "summary" : "Installed aerosport arm rest and center panels per instructions.  ",
     "tags" : [
 
     ],
@@ -569,7 +585,7 @@
 
     ],
     "reference" : "",
-    "summary" : "",
+    "summary" : "Attached per plans",
     "tags" : [
 
     ],
@@ -654,7 +670,7 @@
         "id" : "1A1E33B3-A7EB-4207-84CA-E3BFCB803B87",
         "isMainBuilder" : true,
         "name" : "Adam Collett",
-        "timeSpent" : 0
+        "timeSpent" : 11700
       },
       {
         "contactIdentifier" : "602B63BB-27AE-4047-BACA-2684D78145EB",
@@ -662,18 +678,18 @@
         "id" : "B191486A-E00E-4C92-9F54-694D16308995",
         "isMainBuilder" : false,
         "name" : "Zach Collett",
-        "timeSpent" : 0
+        "timeSpent" : 7200
       }
     ],
     "parts" : [
 
     ],
     "reference" : "Section 11",
-    "summary" : "Attached elevators.",
+    "summary" : "Attached elevators for final assembly per plans",
     "tags" : [
 
     ],
-    "timeSpent" : 10800,
+    "timeSpent" : 11700,
     "title" : "Attached  Elevators",
     "type" : "Work Log"
   },
@@ -729,7 +745,7 @@
 
     ],
     "reference" : "Section 11",
-    "summary" : "",
+    "summary" : "Attached for final assembly per plans",
     "tags" : [
 
     ],
@@ -971,6 +987,2475 @@
     ],
     "timeSpent" : 18900,
     "title" : "Wheel Pants",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/20EA7592-E841-415B-89F5-56DED3D529D0.jpg",
+        "id" : "20EA7592-E841-415B-89F5-56DED3D529D0"
+      }
+    ],
+    "category" : "Fuselage",
+    "created" : "2023-05-01T01:21:00Z",
+    "id" : "AB11C96A-C90A-484B-B51F-0AD8DEA5E1FB",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Installed bracket per plans",
+    "tags" : [
+
+    ],
+    "timeSpent" : 10800,
+    "title" : "Adahrs Bracket ",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/D47E5AC2-9B5D-49B8-A751-87C24262B4F7.jpg",
+        "id" : "D47E5AC2-9B5D-49B8-A751-87C24262B4F7"
+      }
+    ],
+    "category" : "Fuselage",
+    "created" : "2023-05-01T01:18:00Z",
+    "id" : "371E4CA5-DBA8-4EF7-9EA4-E048566B7160",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "Section 38",
+    "summary" : "Attached rudder cables per plans",
+    "tags" : [
+
+    ],
+    "timeSpent" : 11700,
+    "title" : "Rudder Cable Attached ",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Firewall%20Forward%20\/20BB0D3B-06D5-4DF1-8AD7-829BAF4D3FB7.jpg",
+        "id" : "20BB0D3B-06D5-4DF1-8AD7-829BAF4D3FB7"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Firewall%20Forward%20\/CE18292F-1971-4341-A3A2-8F3772319011.jpg",
+        "id" : "CE18292F-1971-4341-A3A2-8F3772319011"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Firewall%20Forward%20\/57482FDE-CD01-4D3D-BC0F-A733F7A1A0CE.jpg",
+        "id" : "57482FDE-CD01-4D3D-BC0F-A733F7A1A0CE"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Firewall%20Forward%20\/E0B64A77-DCEE-4CE9-8460-56DD546DD5CC.jpg",
+        "id" : "E0B64A77-DCEE-4CE9-8460-56DD546DD5CC"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Firewall%20Forward%20\/9807DC63-85EA-49E2-9C20-21542E3F43A5.jpg",
+        "id" : "9807DC63-85EA-49E2-9C20-21542E3F43A5"
+      }
+    ],
+    "category" : "Firewall Forward ",
+    "created" : "2023-04-30T01:04:00Z",
+    "id" : "B6C4ECBE-3F75-4C0A-AC34-0CEDE1E1E99D",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "Fwf 1",
+    "summary" : "Installed oil cooler bracket per plans. Installed cable thru fittings.\nInstalled tcw servos to heat valves and butterfly valve on oil cooler.",
+    "tags" : [
+
+    ],
+    "timeSpent" : 21600,
+    "title" : "Servo Attachments And Oil Cooler Bracket ",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Firewall%20Forward%20\/DEBF2CBC-8FA5-4451-AD98-C2537FEB160C.jpg",
+        "id" : "DEBF2CBC-8FA5-4451-AD98-C2537FEB160C"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Firewall%20Forward%20\/572C65F4-6026-4E87-AA5A-E52BE018B358.jpg",
+        "id" : "572C65F4-6026-4E87-AA5A-E52BE018B358"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Firewall%20Forward%20\/FC59FD2F-D136-479B-83D2-9DD9DD6C652F.jpg",
+        "id" : "FC59FD2F-D136-479B-83D2-9DD9DD6C652F"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Firewall%20Forward%20\/23D5B518-AC59-4125-8474-7958F4DCB432.jpg",
+        "id" : "23D5B518-AC59-4125-8474-7958F4DCB432"
+      }
+    ],
+    "category" : "Firewall Forward ",
+    "created" : "2023-04-27T00:59:00Z",
+    "id" : "D688DF45-5600-4ACA-8C8B-5684C43E1215",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Installed firewall penetrations for starter and alternator wires.  Fitted oil cooler to firewall attachment ",
+    "tags" : [
+
+    ],
+    "timeSpent" : 25200,
+    "title" : "Starter And Alternator Penetrations.  Oil Cooler Upgrade",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Firewall%20Forward%20\/144DEDD2-73E7-43FF-8D42-0968B1FB820B.jpg",
+        "id" : "144DEDD2-73E7-43FF-8D42-0968B1FB820B"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Firewall%20Forward%20\/6A4E4348-D9B3-491E-BDD3-111AA85B4CB6.jpg",
+        "id" : "6A4E4348-D9B3-491E-BDD3-111AA85B4CB6"
+      }
+    ],
+    "category" : "Firewall Forward ",
+    "created" : "2023-04-20T00:56:00Z",
+    "id" : "C0570FB2-D5BC-4024-9887-A34783B945A2",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Installed heat resistant mat on firewall an added firewall penetrations for electrical ",
+    "tags" : [
+
+    ],
+    "timeSpent" : 19800,
+    "title" : "Firewall Fwd Prep",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/E01A47C5-1695-4655-903A-B09F98AACBAA.jpg",
+        "id" : "E01A47C5-1695-4655-903A-B09F98AACBAA"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/B2AFD129-2CD2-4CAA-8ABD-4F1A647C8290.jpg",
+        "id" : "B2AFD129-2CD2-4CAA-8ABD-4F1A647C8290"
+      }
+    ],
+    "category" : "Fuselage",
+    "created" : "2023-04-14T00:46:00Z",
+    "id" : "DF2F40AA-2187-4983-8C11-0EFC61AB978F",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Installed brake reservoir and remaining brake lines to the master cylinders.  Also installed a steel a fitting thru the firewall for the fuel line.",
+    "tags" : [
+
+    ],
+    "timeSpent" : 18000,
+    "title" : "Brake And Fuel Lines",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Interior%20Finishes%20\/3D65F974-0368-4E37-B286-1DE2B26B0CC5.jpg",
+        "id" : "3D65F974-0368-4E37-B286-1DE2B26B0CC5"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Interior%20Finishes%20\/C7AB3998-B871-46D4-B454-ED95D008A0C0.jpg",
+        "id" : "C7AB3998-B871-46D4-B454-ED95D008A0C0"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Interior%20Finishes%20\/839E929D-03B8-49D5-8F63-918111DDCB1B.jpg",
+        "id" : "839E929D-03B8-49D5-8F63-918111DDCB1B"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Interior%20Finishes%20\/9BEB62A6-CF1C-4A73-A718-F9EF8C87E492.jpg",
+        "id" : "9BEB62A6-CF1C-4A73-A718-F9EF8C87E492"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Interior%20Finishes%20\/0E188923-3DE3-488E-8911-BD5815DE6421.jpg",
+        "id" : "0E188923-3DE3-488E-8911-BD5815DE6421"
+      }
+    ],
+    "category" : "Interior Finishes ",
+    "created" : "2023-04-06T00:40:00Z",
+    "id" : "B1DB9283-F77D-4176-8415-A7903A7EC554",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Trim as necessary the overhead console to fit door frame and the ridge on the cabin top.  Attached console to cabin top with epoxy mix",
+    "tags" : [
+
+    ],
+    "timeSpent" : 18000,
+    "title" : "Overhead Console Attatch",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/C0F6EFD2-7C0D-46DE-9AE8-4F5141D66995.jpg",
+        "id" : "C0F6EFD2-7C0D-46DE-9AE8-4F5141D66995"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/84B1649A-9A72-4D10-8B64-9F0E702321D7.jpg",
+        "id" : "84B1649A-9A72-4D10-8B64-9F0E702321D7"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/5005AC7A-ABFE-4BFA-9B69-632389D6162D.jpg",
+        "id" : "5005AC7A-ABFE-4BFA-9B69-632389D6162D"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/846E9812-7DE9-4236-9DBF-7CCBD74DAE18.jpg",
+        "id" : "846E9812-7DE9-4236-9DBF-7CCBD74DAE18"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/3C73419D-2A0D-4736-86F1-3E8421EF237D.jpg",
+        "id" : "3C73419D-2A0D-4736-86F1-3E8421EF237D"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/F4FDC78F-4B90-4B4B-B205-37AC105E2F1C.jpg",
+        "id" : "F4FDC78F-4B90-4B4B-B205-37AC105E2F1C"
+      }
+    ],
+    "category" : "Electrical ",
+    "created" : "2023-04-03T01:24:00Z",
+    "id" : "5F24E9D5-0CAC-4F33-8917-10332232E8A8",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Installed lights in panels for the overhead console.",
+    "tags" : [
+
+    ],
+    "timeSpent" : 18000,
+    "title" : "Overhead Lights",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Paint\/15E2003F-F4B3-4986-84EF-3DD9FF7158E1.jpg",
+        "id" : "15E2003F-F4B3-4986-84EF-3DD9FF7158E1"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Paint\/5F3F07AD-7F3A-475C-B02D-37802530529F.jpg",
+        "id" : "5F3F07AD-7F3A-475C-B02D-37802530529F"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Paint\/F9D11C11-78BA-4A09-8756-28CF7FBB8255.jpg",
+        "id" : "F9D11C11-78BA-4A09-8756-28CF7FBB8255"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Paint\/2293EC2D-8AA0-4818-B37A-9003844BBB26.jpg",
+        "id" : "2293EC2D-8AA0-4818-B37A-9003844BBB26"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Paint\/FBAABE7B-42D0-40D5-B98C-BD04FD7AE62A.jpg",
+        "id" : "FBAABE7B-42D0-40D5-B98C-BD04FD7AE62A"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Paint\/067F7376-B602-45E5-9776-C282C57BB0D3.jpg",
+        "id" : "067F7376-B602-45E5-9776-C282C57BB0D3"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Paint\/4A3C80B3-315B-4118-87FE-1B9FCEF4D142.jpg",
+        "id" : "4A3C80B3-315B-4118-87FE-1B9FCEF4D142"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Paint\/508DB4B7-66A9-415A-AC16-00BA1E3AFC1A.jpg",
+        "id" : "508DB4B7-66A9-415A-AC16-00BA1E3AFC1A"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Paint\/B6CD4FBC-2EE4-4AB3-A6B0-61DC409F61DD.jpg",
+        "id" : "B6CD4FBC-2EE4-4AB3-A6B0-61DC409F61DD"
+      }
+    ],
+    "category" : "Paint",
+    "created" : "2023-04-03T00:37:00Z",
+    "id" : "51C8D4B6-45D3-4C68-BC3F-B5C9F058073B",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Prime and paint fuselage interior",
+    "tags" : [
+
+    ],
+    "timeSpent" : 19800,
+    "title" : "Painting Fuselage Interior ",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Paint\/83BAECF9-635C-48BF-92B5-C86F41CF173A.jpg",
+        "id" : "83BAECF9-635C-48BF-92B5-C86F41CF173A"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Paint\/CEBAB9BB-A453-418A-9059-6475D9A6C2F4.jpg",
+        "id" : "CEBAB9BB-A453-418A-9059-6475D9A6C2F4"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Paint\/797F3C5B-A204-4915-82E6-B49E3F7F143E.jpg",
+        "id" : "797F3C5B-A204-4915-82E6-B49E3F7F143E"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Paint\/1E3690A5-2AD7-42AC-9478-5E7AE4254635.jpg",
+        "id" : "1E3690A5-2AD7-42AC-9478-5E7AE4254635"
+      }
+    ],
+    "category" : "Paint",
+    "created" : "2023-03-29T00:35:00Z",
+    "id" : "2267732F-A9A4-4ED0-9562-3849A0776692",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Prime and paint interior panels",
+    "tags" : [
+
+    ],
+    "timeSpent" : 17100,
+    "title" : "Interior Panels",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/73EFBE4C-550D-4454-9265-7FE84AFC3D6D.jpg",
+        "id" : "73EFBE4C-550D-4454-9265-7FE84AFC3D6D"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/D1DC9EAE-D92A-4BFC-A52C-6100EFFE51C7.jpg",
+        "id" : "D1DC9EAE-D92A-4BFC-A52C-6100EFFE51C7"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/C3DD534B-F108-41C5-AEE4-883BA9CC5B2D.jpg",
+        "id" : "C3DD534B-F108-41C5-AEE4-883BA9CC5B2D"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/74B1A3AE-9A08-4492-891F-715E8A0EC8FE.jpg",
+        "id" : "74B1A3AE-9A08-4492-891F-715E8A0EC8FE"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/7EAE520B-C508-4C52-A4F3-572710D675F9.jpg",
+        "id" : "7EAE520B-C508-4C52-A4F3-572710D675F9"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/1F895BD5-F7C7-4310-AA16-CF2C7907CEB0.jpg",
+        "id" : "1F895BD5-F7C7-4310-AA16-CF2C7907CEB0"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/3444B4BB-898A-407D-9C5D-5CA914B94242.jpg",
+        "id" : "3444B4BB-898A-407D-9C5D-5CA914B94242"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/0ED68880-CA99-4D02-B2D5-6F346BAF6CBF.jpg",
+        "id" : "0ED68880-CA99-4D02-B2D5-6F346BAF6CBF"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/49877A65-655B-46AB-826E-C52885975E8C.jpg",
+        "id" : "49877A65-655B-46AB-826E-C52885975E8C"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/BEC72187-6C64-4BB0-8F7C-6D533C2BCFA8.jpg",
+        "id" : "BEC72187-6C64-4BB0-8F7C-6D533C2BCFA8"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/6A1567EF-C524-4F83-BB0B-9E671CA9B17B.jpg",
+        "id" : "6A1567EF-C524-4F83-BB0B-9E671CA9B17B"
+      }
+    ],
+    "category" : "Fuselage",
+    "created" : "2023-03-23T00:05:00Z",
+    "id" : "E119BD20-52F9-43CC-A1EF-95188EB9CA21",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Installed 2” flanges for the overhead console along with 2 naca vents and the aerosport butterfly valve.  Also installed the static ports while some sealant was mixed.",
+    "tags" : [
+
+    ],
+    "timeSpent" : 24300,
+    "title" : "Aerosport Control Valve and Static Ports",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/3DF0F249-9D9B-495F-90C9-DD98A21AEB25.jpg",
+        "id" : "3DF0F249-9D9B-495F-90C9-DD98A21AEB25"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/F64F1BFF-8856-43A3-B934-0B45870F82AD.jpg",
+        "id" : "F64F1BFF-8856-43A3-B934-0B45870F82AD"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/22A8860A-453B-4B6C-93AC-4287B3AE28B9.jpg",
+        "id" : "22A8860A-453B-4B6C-93AC-4287B3AE28B9"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/FFB903FC-EE3E-4689-8BFB-FE46E58F80AA.jpg",
+        "id" : "FFB903FC-EE3E-4689-8BFB-FE46E58F80AA"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/6453B4D0-EEAC-45A3-9536-5FC8C5C270E2.jpg",
+        "id" : "6453B4D0-EEAC-45A3-9536-5FC8C5C270E2"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/646AFDB3-270A-4F22-8F48-2EC56EE77A45.jpg",
+        "id" : "646AFDB3-270A-4F22-8F48-2EC56EE77A45"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/1897E2C1-2DFF-42AD-87C9-5DFD7456753F.jpg",
+        "id" : "1897E2C1-2DFF-42AD-87C9-5DFD7456753F"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/50CD17A4-364D-4A43-8F20-9A75BF610604.jpg",
+        "id" : "50CD17A4-364D-4A43-8F20-9A75BF610604"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/AC95F580-89CF-4D2B-A2CA-75EAB43B0F53.jpg",
+        "id" : "AC95F580-89CF-4D2B-A2CA-75EAB43B0F53"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/D7D1C7A3-80CA-4CAD-9640-F2C05F14E358.jpg",
+        "id" : "D7D1C7A3-80CA-4CAD-9640-F2C05F14E358"
+      }
+    ],
+    "category" : "Fuselage",
+    "created" : "2023-03-09T01:00:00Z",
+    "id" : "98DAC68B-AED7-4F6F-B0C1-B0E150463E16",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "Section 43",
+    "summary" : "Fit and trimmed windshield and side windows.  Found a know low spot on both sides of rear door frame from the canopy mold.  Will build up with epoxy filler ",
+    "tags" : [
+
+    ],
+    "timeSpent" : 25200,
+    "title" : "Trimming Windshield And Side Windows ",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Interior%20Finishes%20\/225E5814-931C-45FD-A179-AC3F80FE590E.jpg",
+        "id" : "225E5814-931C-45FD-A179-AC3F80FE590E"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Interior%20Finishes%20\/52A50AFB-65F7-46CC-8666-5D418ABB04AF.jpg",
+        "id" : "52A50AFB-65F7-46CC-8666-5D418ABB04AF"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Interior%20Finishes%20\/9BAFC8B9-DEB7-4A5C-92DF-AB6387FEAB91.jpg",
+        "id" : "9BAFC8B9-DEB7-4A5C-92DF-AB6387FEAB91"
+      }
+    ],
+    "category" : "Interior Finishes ",
+    "created" : "2023-01-31T00:53:00Z",
+    "id" : "3AE2CE18-47CC-463C-81F9-E749B16F5777",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : " Aerosport Overhead Console ",
+    "summary" : "Clamped and aligned the aerosport overhead console to cabin top.  Match drilled to top for installation ",
+    "tags" : [
+
+    ],
+    "timeSpent" : 18000,
+    "title" : "Overhead Console ",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/62DD8800-B346-46E9-9D69-8DD1F8B13A13.jpg",
+        "id" : "62DD8800-B346-46E9-9D69-8DD1F8B13A13"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/9C13E721-064C-4BE5-A606-8149E69CF2BB.jpg",
+        "id" : "9C13E721-064C-4BE5-A606-8149E69CF2BB"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/DFA55295-4E52-46AC-BB2D-DEBFFBD93D84.jpg",
+        "id" : "DFA55295-4E52-46AC-BB2D-DEBFFBD93D84"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/40E9730B-B747-488C-945F-CFA9196D9152.jpg",
+        "id" : "40E9730B-B747-488C-945F-CFA9196D9152"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/548397CF-8609-4273-AB10-42009AB97AEF.jpg",
+        "id" : "548397CF-8609-4273-AB10-42009AB97AEF"
+      }
+    ],
+    "category" : "Fuselage",
+    "created" : "2023-01-29T00:47:00Z",
+    "id" : "3C7A8221-B72B-4F75-96CA-7F5A3E7D4F6D",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "Section 43",
+    "summary" : "Match drilled and MSK cabin top per plans",
+    "tags" : [
+
+    ],
+    "timeSpent" : 30600,
+    "title" : "Match Drilling Cab8n Top",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/11DB43B1-191E-47E3-BDD7-5AA442ED50EA.jpg",
+        "id" : "11DB43B1-191E-47E3-BDD7-5AA442ED50EA"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/4645F3BD-353D-40C8-ADD4-C7F9F32EBAE9.jpg",
+        "id" : "4645F3BD-353D-40C8-ADD4-C7F9F32EBAE9"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/46BC3AB8-F6C0-43E8-BB80-F7C2CBC8D241.jpg",
+        "id" : "46BC3AB8-F6C0-43E8-BB80-F7C2CBC8D241"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/EEE75BE1-4118-41E5-B19E-225712CD789B.jpg",
+        "id" : "EEE75BE1-4118-41E5-B19E-225712CD789B"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/302E9803-6FB9-47BA-BD14-49D318F1B763.jpg",
+        "id" : "302E9803-6FB9-47BA-BD14-49D318F1B763"
+      }
+    ],
+    "category" : "Fuselage",
+    "created" : "2023-01-24T00:43:00Z",
+    "id" : "A78BA721-9B8C-4F22-A9B4-9282328DB990",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "Section 43",
+    "summary" : "Clecoed forward Tailcone top skin to airframe to check bulkhead rib alignment ",
+    "tags" : [
+
+    ],
+    "timeSpent" : 21600,
+    "title" : "Cabin Top To Tailcone Fit",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/D42DD3C5-4732-486D-9C4F-FB0D17F0939E.jpg",
+        "id" : "D42DD3C5-4732-486D-9C4F-FB0D17F0939E"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/79FADA83-A46A-4BF6-91CE-8B8019EC457E.jpg",
+        "id" : "79FADA83-A46A-4BF6-91CE-8B8019EC457E"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/6F920F2C-F0B5-46DC-BD4B-7E3D86123D70.jpg",
+        "id" : "6F920F2C-F0B5-46DC-BD4B-7E3D86123D70"
+      }
+    ],
+    "category" : "Fuselage",
+    "created" : "2023-01-24T00:13:00Z",
+    "id" : "5F1E4FA1-F382-4E3C-8618-9638944DCDAA",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "Section 42",
+    "summary" : "Built and installed rear seat backs per plans",
+    "tags" : [
+
+    ],
+    "timeSpent" : 25200,
+    "title" : "Rear Seat Backs",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/34E2DA11-BAA9-4644-9712-21A982C32D1C.jpg",
+        "id" : "34E2DA11-BAA9-4644-9712-21A982C32D1C"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/B1A9534C-516F-4085-B38B-00693C4AB812.jpg",
+        "id" : "B1A9534C-516F-4085-B38B-00693C4AB812"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/8124B55E-28E8-494D-8E17-A3F3B99627A1.jpg",
+        "id" : "8124B55E-28E8-494D-8E17-A3F3B99627A1"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/FFF547C0-9BF2-4909-A826-4F0A54195932.jpg",
+        "id" : "FFF547C0-9BF2-4909-A826-4F0A54195932"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/A2199D89-64EF-4F07-A254-07F24BC1113E.jpg",
+        "id" : "A2199D89-64EF-4F07-A254-07F24BC1113E"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/F3523BAE-0F12-4A76-80FE-CBC9E8913BF3.jpg",
+        "id" : "F3523BAE-0F12-4A76-80FE-CBC9E8913BF3"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/291CBDC0-4B60-4B7B-9921-4196A76A639E.jpg",
+        "id" : "291CBDC0-4B60-4B7B-9921-4196A76A639E"
+      }
+    ],
+    "category" : "Fuselage",
+    "created" : "2023-01-18T00:11:00Z",
+    "id" : "7A9BB6E3-F60A-4C8F-B015-4EFD8BF18B96",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "Section 40",
+    "summary" : "Installed flap system and motor per plans.",
+    "tags" : [
+
+    ],
+    "timeSpent" : 24300,
+    "title" : "Flap System",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/C152B1F0-29C3-451B-B2DD-09D395B3353D.jpg",
+        "id" : "C152B1F0-29C3-451B-B2DD-09D395B3353D"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/371F4B68-AA23-48B7-9D09-11381F2512F3.jpg",
+        "id" : "371F4B68-AA23-48B7-9D09-11381F2512F3"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/BC9E9D87-4F0A-4C20-ABF9-C2B8ADC8B0EB.jpg",
+        "id" : "BC9E9D87-4F0A-4C20-ABF9-C2B8ADC8B0EB"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/8426C76E-BDA0-4062-BD46-F172EF9BADF4.jpg",
+        "id" : "8426C76E-BDA0-4062-BD46-F172EF9BADF4"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/C3ACC1FE-0F89-4059-9843-1A3BBEEF0B1B.jpg",
+        "id" : "C3ACC1FE-0F89-4059-9843-1A3BBEEF0B1B"
+      }
+    ],
+    "category" : "Fuselage",
+    "created" : "2023-01-16T00:08:00Z",
+    "id" : "0C1C7555-E7BB-4BD4-BAF3-5F94E9AC4BEE",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "Section 39",
+    "summary" : "Installed push rods and control sticks per plans.",
+    "tags" : [
+
+    ],
+    "timeSpent" : 28800,
+    "title" : "Control System",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/51B14744-9814-40FC-9AAD-FAF352383E9E.jpg",
+        "id" : "51B14744-9814-40FC-9AAD-FAF352383E9E"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/3AE9CF96-EC68-45A7-B9C1-0A2E22FB29DE.jpg",
+        "id" : "3AE9CF96-EC68-45A7-B9C1-0A2E22FB29DE"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/31EA8A73-20D6-4DC7-A6AD-1C38D16EF45E.jpg",
+        "id" : "31EA8A73-20D6-4DC7-A6AD-1C38D16EF45E"
+      }
+    ],
+    "category" : "Fuselage",
+    "created" : "2022-12-09T00:05:00Z",
+    "id" : "91EF746E-3E51-46A3-933F-6450C029B016",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "Section 43",
+    "summary" : "After many attempts removing a small amount of material the cabin top finally fits fully in the door opening.",
+    "tags" : [
+
+    ],
+    "timeSpent" : 29700,
+    "title" : "Cabin Top Fits",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/BC333353-BCFB-4D6F-BED8-98BC03C1D3EE.jpg",
+        "id" : "BC333353-BCFB-4D6F-BED8-98BC03C1D3EE"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/027FB6D2-1297-4E3C-B513-786D6F8801D6.jpg",
+        "id" : "027FB6D2-1297-4E3C-B513-786D6F8801D6"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/18834ABE-F25D-42A2-8DEF-C830DF58721E.jpg",
+        "id" : "18834ABE-F25D-42A2-8DEF-C830DF58721E"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/EC0E70FA-B5B0-4C2E-A24E-F823BF1FD1D0.jpg",
+        "id" : "EC0E70FA-B5B0-4C2E-A24E-F823BF1FD1D0"
+      }
+    ],
+    "category" : "Fuselage",
+    "created" : "2022-11-28T00:02:00Z",
+    "id" : "7A005290-63F0-440A-85BC-B8C8B766F2F1",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "Section 43",
+    "summary" : "Trimmed cabin top to scribe line.  More trimming is required ",
+    "tags" : [
+
+    ],
+    "timeSpent" : 18000,
+    "title" : "First Trim",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/AA2C1659-FD46-43DC-BD6B-F4E6134EF55D.jpg",
+        "id" : "AA2C1659-FD46-43DC-BD6B-F4E6134EF55D"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/9B928F23-253D-41A9-BD4B-FCF17E240F16.jpg",
+        "id" : "9B928F23-253D-41A9-BD4B-FCF17E240F16"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/EFCD7B17-03D8-48A8-821F-66481B805146.jpg",
+        "id" : "EFCD7B17-03D8-48A8-821F-66481B805146"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/8F9F0EDD-5CA2-452B-A172-075377186A61.jpg",
+        "id" : "8F9F0EDD-5CA2-452B-A172-075377186A61"
+      }
+    ],
+    "category" : "Fuselage",
+    "created" : "2022-11-22T23:59:00Z",
+    "id" : "BB3CF3BE-9328-41BF-875F-EF586D920807",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "Section 43",
+    "summary" : "Marked scribe lines for initial trim of the cabin top.",
+    "tags" : [
+
+    ],
+    "timeSpent" : 8100,
+    "title" : "Cabin Top Trimming ",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/7F6D871C-2B31-4174-87C1-46B21287BEB9.jpg",
+        "id" : "7F6D871C-2B31-4174-87C1-46B21287BEB9"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/7C1BBDA0-FE55-436F-868C-C8A8FD3342DB.jpg",
+        "id" : "7C1BBDA0-FE55-436F-868C-C8A8FD3342DB"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/E63CDB50-93F4-4FF6-8E25-DA91883FB2C0.jpg",
+        "id" : "E63CDB50-93F4-4FF6-8E25-DA91883FB2C0"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/27E67CE2-F27A-470F-9677-BFF7AD6D59D4.jpg",
+        "id" : "27E67CE2-F27A-470F-9677-BFF7AD6D59D4"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/941160AE-05A2-4351-9737-0F02AB973B08.jpg",
+        "id" : "941160AE-05A2-4351-9737-0F02AB973B08"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/02DFE3B9-3C60-4AFA-A45D-7E119417960E.jpg",
+        "id" : "02DFE3B9-3C60-4AFA-A45D-7E119417960E"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/61F3DB6E-5FBA-40A7-A96F-AD7276218852.jpg",
+        "id" : "61F3DB6E-5FBA-40A7-A96F-AD7276218852"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/0BB8FB18-3480-445F-A77B-88D4BBBC741A.jpg",
+        "id" : "0BB8FB18-3480-445F-A77B-88D4BBBC741A"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/EB25CB32-50C8-4188-B926-82BE8C16BE38.jpg",
+        "id" : "EB25CB32-50C8-4188-B926-82BE8C16BE38"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/C102A82B-A247-4AA3-B0C5-8411061D387B.jpg",
+        "id" : "C102A82B-A247-4AA3-B0C5-8411061D387B"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/47DC0282-B82F-4127-A8C7-554DFE4538B3.jpg",
+        "id" : "47DC0282-B82F-4127-A8C7-554DFE4538B3"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/299C65B9-1A54-4921-B851-88180BF9D1A3.jpg",
+        "id" : "299C65B9-1A54-4921-B851-88180BF9D1A3"
+      }
+    ],
+    "category" : "Fuselage",
+    "created" : "2022-11-09T23:55:00Z",
+    "id" : "09C347D1-E251-4B50-96BF-E92C5A5E3722",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Modified tunnel cover for the control approach rudder pedals.  Used supplied doubler as a template.",
+    "tags" : [
+
+    ],
+    "timeSpent" : 21600,
+    "title" : "Forward Tunnel Modification ",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/15E2DAD9-A463-411A-A927-7BD724FE7FE9.jpg",
+        "id" : "15E2DAD9-A463-411A-A927-7BD724FE7FE9"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/30BC9CC0-9F65-418B-8B23-B9AA9E6C09A2.jpg",
+        "id" : "30BC9CC0-9F65-418B-8B23-B9AA9E6C09A2"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/8023FD78-7463-442D-805E-CB9BDEF66ACA.jpg",
+        "id" : "8023FD78-7463-442D-805E-CB9BDEF66ACA"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/53A6B398-70EA-4EE7-BC08-E4C4436F71A5.jpg",
+        "id" : "53A6B398-70EA-4EE7-BC08-E4C4436F71A5"
+      }
+    ],
+    "category" : "Fuselage",
+    "created" : "2022-11-08T23:52:00Z",
+    "id" : "BCC3300A-8CC0-4A79-90FF-8BBADC849135",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "Section 34",
+    "summary" : "Riveted and installed baggage door per plans ",
+    "tags" : [
+
+    ],
+    "timeSpent" : 23400,
+    "title" : "Baggage Door ",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/06209B00-76F6-4955-A711-491A056E7C2C.jpg",
+        "id" : "06209B00-76F6-4955-A711-491A056E7C2C"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/B3EF5F20-86C9-4F59-A888-CF96A2023EE2.jpg",
+        "id" : "B3EF5F20-86C9-4F59-A888-CF96A2023EE2"
+      }
+    ],
+    "category" : "Fuselage",
+    "created" : "2022-11-04T22:48:00Z",
+    "id" : "64F6D1E2-5349-4AEE-AE64-E1AF44D4AFB1",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "Section 35",
+    "summary" : "Match drilled and dimpled rear tunnel covers per plans",
+    "tags" : [
+
+    ],
+    "timeSpent" : 14400,
+    "title" : "Tunnel Covers",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/283AA9B5-4DEA-49C5-B541-5E3F5CD91061.jpg",
+        "id" : "283AA9B5-4DEA-49C5-B541-5E3F5CD91061"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/36E6D559-B1CF-4B12-B76E-048E433E6AA7.jpg",
+        "id" : "36E6D559-B1CF-4B12-B76E-048E433E6AA7"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/0816C9FD-F681-447B-9827-EEFE5FD1CAFE.jpg",
+        "id" : "0816C9FD-F681-447B-9827-EEFE5FD1CAFE"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/A89BAEB8-583C-4D9F-B91D-1ED0793E9288.jpg",
+        "id" : "A89BAEB8-583C-4D9F-B91D-1ED0793E9288"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/B6E273B9-325C-45C5-857C-29D3E435FB52.jpg",
+        "id" : "B6E273B9-325C-45C5-857C-29D3E435FB52"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/A93BAF47-F229-4598-917B-2307C3917310.jpg",
+        "id" : "A93BAF47-F229-4598-917B-2307C3917310"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/ACF0B357-1448-4DC1-85C1-AF2C1B78ADA8.jpg",
+        "id" : "ACF0B357-1448-4DC1-85C1-AF2C1B78ADA8"
+      }
+    ],
+    "category" : "Fuselage",
+    "created" : "2022-10-28T22:42:00Z",
+    "id" : "8663168F-6B15-4577-9ABC-55EB0A1F2AAF",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "Section 38",
+    "summary" : "Installed bushings and brackets for rudder pedals.  Installed an alternative rudder pedal system from Control Approach.  This system uses a single attachment point with the two torque tubes nested in each other.  This system also moves the rudder cable attachment to inside the tunnel.",
+    "tags" : [
+
+    ],
+    "timeSpent" : 26100,
+    "title" : "Rudder Pedals",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/2915B688-F4C0-4CCF-A84B-10C02624F253.jpg",
+        "id" : "2915B688-F4C0-4CCF-A84B-10C02624F253"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/E70708BE-3A54-4D2B-A3D4-3516827D4191.jpg",
+        "id" : "E70708BE-3A54-4D2B-A3D4-3516827D4191"
+      }
+    ],
+    "category" : "Fuselage",
+    "created" : "2022-10-28T22:39:00Z",
+    "id" : "8CF22F60-2904-4B60-9023-A92A89D88BD4",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "Section 35",
+    "summary" : "Installed floor panel for rear seat footwell per plans.   Very tight fit. ",
+    "tags" : [
+
+    ],
+    "timeSpent" : 28800,
+    "title" : "Rear Seat Footwell",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/5C3D7757-D6DD-46A3-BC54-BE7E8AAE4917.jpg",
+        "id" : "5C3D7757-D6DD-46A3-BC54-BE7E8AAE4917"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/7AB5211B-0290-4AAD-ABD3-0F74BEF5E06A.jpg",
+        "id" : "7AB5211B-0290-4AAD-ABD3-0F74BEF5E06A"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/E29E34A7-2E59-4FE0-B957-7AE9D880B5F8.jpg",
+        "id" : "E29E34A7-2E59-4FE0-B957-7AE9D880B5F8"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/4DF1B6D7-2CC4-45A0-B5F5-C203119B94D8.jpg",
+        "id" : "4DF1B6D7-2CC4-45A0-B5F5-C203119B94D8"
+      }
+    ],
+    "category" : "Electrical ",
+    "created" : "2022-10-28T21:46:00Z",
+    "id" : "5E36D928-FCE7-4322-A6D9-E8E410BA08BB",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Secured conduit and ran a 2 gauge wire from the battery  to firewall",
+    "tags" : [
+
+    ],
+    "timeSpent" : 0,
+    "title" : "Conduit And Main Wire",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/80ACD5AF-D793-4435-A29E-94B51F22DC95.jpg",
+        "id" : "80ACD5AF-D793-4435-A29E-94B51F22DC95"
+      }
+    ],
+    "category" : "Fuselage",
+    "created" : "2022-10-13T22:51:00Z",
+    "id" : "DD820ADC-318C-4BFD-B668-27E1271F40E6",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Began assembling baggage door per plans",
+    "tags" : [
+
+    ],
+    "timeSpent" : 14400,
+    "title" : "Baggage Door",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/F849BC70-6BDA-4228-83EB-A1A0B94FB921.jpg",
+        "id" : "F849BC70-6BDA-4228-83EB-A1A0B94FB921"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/EEA08038-06E7-4C9F-9112-A18777BA595B.jpg",
+        "id" : "EEA08038-06E7-4C9F-9112-A18777BA595B"
+      }
+    ],
+    "category" : "Fuselage",
+    "created" : "2022-10-13T22:31:00Z",
+    "id" : "714D019B-1D80-4F07-9C31-5CF0E610AE8C",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "Section 33",
+    "summary" : "Installed per plans",
+    "tags" : [
+
+    ],
+    "timeSpent" : 28800,
+    "title" : "Aft Bulkhead And Baggage Side Panel",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/035C5EA3-C73A-4DA9-964A-CB24449D418F.jpg",
+        "id" : "035C5EA3-C73A-4DA9-964A-CB24449D418F"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/7B16C537-B946-4C6C-ABD4-487F15E84F25.jpg",
+        "id" : "7B16C537-B946-4C6C-ABD4-487F15E84F25"
+      }
+    ],
+    "category" : "Fuselage",
+    "created" : "2022-09-22T22:26:00Z",
+    "id" : "AA39A44F-5409-4212-90EA-0688C4478D6C",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "Section 33",
+    "summary" : "Riveted per plans the floor panels to the ribs",
+    "tags" : [
+
+    ],
+    "timeSpent" : 23400,
+    "title" : "Baggage Area",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/9F5B41F6-35D4-4564-9F27-3ACC464E8519.jpg",
+        "id" : "9F5B41F6-35D4-4564-9F27-3ACC464E8519"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/0746A3CE-ACFA-4727-980C-FEEB5EBD1CA3.jpg",
+        "id" : "0746A3CE-ACFA-4727-980C-FEEB5EBD1CA3"
+      }
+    ],
+    "category" : "Fuselage",
+    "created" : "2022-09-19T22:18:00Z",
+    "id" : "E80D033F-EDC6-4A5A-881B-259983D8B7DB",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "Section 33",
+    "summary" : "Continued section 33on the baggage floor per plans",
+    "tags" : [
+
+    ],
+    "timeSpent" : 21600,
+    "title" : "Baggage Floor",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/7850D6E7-E540-47FF-9181-DF9EE817727B.jpg",
+        "id" : "7850D6E7-E540-47FF-9181-DF9EE817727B"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/3EC30729-91B2-4725-80F8-9FFA90F6026D.jpg",
+        "id" : "3EC30729-91B2-4725-80F8-9FFA90F6026D"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/6FEDB5DB-0869-4701-984A-5EAF051DAC84.jpg",
+        "id" : "6FEDB5DB-0869-4701-984A-5EAF051DAC84"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/1CFE6A48-EE0B-4B94-A3CD-FF484F1607FD.jpg",
+        "id" : "1CFE6A48-EE0B-4B94-A3CD-FF484F1607FD"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/5DC1465C-16CA-4BA4-916A-4364D48B6CED.jpg",
+        "id" : "5DC1465C-16CA-4BA4-916A-4364D48B6CED"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/CDD10B7E-47FC-45C4-A8EC-4520059B1B73.jpg",
+        "id" : "CDD10B7E-47FC-45C4-A8EC-4520059B1B73"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/53F601E0-D445-4071-A6DF-BC63C7A0AA08.jpg",
+        "id" : "53F601E0-D445-4071-A6DF-BC63C7A0AA08"
+      }
+    ],
+    "category" : "Electrical ",
+    "created" : "2022-09-06T21:41:00Z",
+    "id" : "264478E9-F9D8-4F4D-B444-9F20B82BE8E5",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Ran 6 conduits from vans from Tailcone to below the door sill to allow electrical wires to be run to Tailcone.  Used a punch tool to open holes on the first outboard rib.  Protected holes with an anti chafe hole protector and placed conduit.",
+    "tags" : [
+
+    ],
+    "timeSpent" : 20700,
+    "title" : "Electrical Conduit",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/1295EAED-0A3E-4A48-B729-70359B12F52B.jpg",
+        "id" : "1295EAED-0A3E-4A48-B729-70359B12F52B"
+      }
+    ],
+    "category" : "Fuselage",
+    "created" : "2022-08-24T21:38:00Z",
+    "id" : "6514F05D-F85F-474A-9975-E8CE29C85118",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "Section 33",
+    "summary" : "Match drilled per plans rear seat bottoms ",
+    "tags" : [
+
+    ],
+    "timeSpent" : 12600,
+    "title" : "Floor Panels",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/3CD032FB-1117-4C2C-9E49-74C5D79F0A5A.jpg",
+        "id" : "3CD032FB-1117-4C2C-9E49-74C5D79F0A5A"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/D7A714EB-4931-4569-9EE4-850A65BEC9AA.jpg",
+        "id" : "D7A714EB-4931-4569-9EE4-850A65BEC9AA"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/17A454F6-82BC-477A-9B65-4CFCF578D977.jpg",
+        "id" : "17A454F6-82BC-477A-9B65-4CFCF578D977"
+      }
+    ],
+    "category" : "Fuselage",
+    "created" : "2022-08-24T21:32:00Z",
+    "id" : "AE2AEA13-5684-47D3-B532-E2F47C2386BD",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "Section 37",
+    "summary" : "Installed fuel lines in tunnel.  Braided lines from aircraft specialties, fuel valve from andair and airflow performance fuel pump. Modified a doubler to Attatch fuel valve to bracket",
+    "tags" : [
+
+    ],
+    "timeSpent" : 19800,
+    "title" : "Fuel Lines",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/FD0CF6BA-CCB2-4529-B792-7A7324C2648C.jpg",
+        "id" : "FD0CF6BA-CCB2-4529-B792-7A7324C2648C"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/CDAC6445-03E9-40CB-834B-9FD013A80845.jpg",
+        "id" : "CDAC6445-03E9-40CB-834B-9FD013A80845"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/969A5C68-9F73-4C8B-8200-5226BF6F9F66.jpg",
+        "id" : "969A5C68-9F73-4C8B-8200-5226BF6F9F66"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/38BA4F82-1FEF-4194-8FA1-E6AA83557143.jpg",
+        "id" : "38BA4F82-1FEF-4194-8FA1-E6AA83557143"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/10CC6EE8-D7FF-43AD-B6DC-84F6F19600EE.jpg",
+        "id" : "10CC6EE8-D7FF-43AD-B6DC-84F6F19600EE"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/24794223-91AA-4950-8D7C-18BF4D1D8522.jpg",
+        "id" : "24794223-91AA-4950-8D7C-18BF4D1D8522"
+      }
+    ],
+    "category" : "Fuselage",
+    "created" : "2022-08-16T21:29:00Z",
+    "id" : "A8E44762-CCFC-4F4C-8E94-AF77662627F0",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "Aircraft Specialities and  Section 36",
+    "summary" : "Installed braided brake lines from aircraft specialties.",
+    "tags" : [
+
+    ],
+    "timeSpent" : 14400,
+    "title" : "Brake Lines",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/F6D0EA65-8D71-4ADC-BCD0-ED5F93D55043.jpg",
+        "id" : "F6D0EA65-8D71-4ADC-BCD0-ED5F93D55043"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/462F2B6B-74DD-403E-AB0A-B81A218B6217.jpg",
+        "id" : "462F2B6B-74DD-403E-AB0A-B81A218B6217"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/3E269A57-3A91-4730-BB89-75DF254E244A.jpg",
+        "id" : "3E269A57-3A91-4730-BB89-75DF254E244A"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/6DC14487-89BF-4E5F-B0BC-CB631C3C7F54.jpg",
+        "id" : "6DC14487-89BF-4E5F-B0BC-CB631C3C7F54"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/E9C37AA0-C742-4B92-9209-25D1EC0E1F3D.jpg",
+        "id" : "E9C37AA0-C742-4B92-9209-25D1EC0E1F3D"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/E126DC87-F557-4054-8CD9-9C6CB4F10DD1.jpg",
+        "id" : "E126DC87-F557-4054-8CD9-9C6CB4F10DD1"
+      }
+    ],
+    "category" : "Fuselage",
+    "created" : "2022-08-12T14:15:00Z",
+    "id" : "BBFC677C-B6FF-4EF0-819E-124EF74783F6",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "Section 32",
+    "summary" : "Riveted Tailcone and bolted longerons per plans section 32",
+    "tags" : [
+
+    ],
+    "timeSpent" : 25200,
+    "title" : "Tailcone Attached ",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/07BFC1C4-F825-464E-941E-AD3C17A80110.jpg",
+        "id" : "07BFC1C4-F825-464E-941E-AD3C17A80110"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/14E5575D-C63F-486D-8230-42BE93B7F35F.jpg",
+        "id" : "14E5575D-C63F-486D-8230-42BE93B7F35F"
+      }
+    ],
+    "category" : "Fuselage",
+    "created" : "2022-07-31T14:10:00Z",
+    "id" : "E335ECAE-1972-4E91-8A13-F0E6E1FA00CF",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "Section 32",
+    "summary" : "Match drilling, deburring and dimples for Tailcone attachment to fuselage. ",
+    "tags" : [
+
+    ],
+    "timeSpent" : 26100,
+    "title" : "Tailcone Attachment ",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/B36C5B52-00BB-4A91-8983-B50525B473DA.jpg",
+        "id" : "B36C5B52-00BB-4A91-8983-B50525B473DA"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/439C5AE4-DA02-4EE2-A177-4288A54B2AFC.jpg",
+        "id" : "439C5AE4-DA02-4EE2-A177-4288A54B2AFC"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/75F0DFB1-07EB-4823-BC31-1C0715A81E35.jpg",
+        "id" : "75F0DFB1-07EB-4823-BC31-1C0715A81E35"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "Spacer from TCW tech",
+        "filename" : "Photo Assets\/Fuselage\/BC6813C1-5964-45F1-A8D6-50740990B95B.jpg",
+        "id" : "BC6813C1-5964-45F1-A8D6-50740990B95B"
+      }
+    ],
+    "category" : "Fuselage",
+    "created" : "2022-07-30T14:03:00Z",
+    "id" : "65231554-7080-4C85-9A7E-8641F73C24C8",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "Section 30",
+    "summary" : "Installed steps per plans except added a spacer inside the step to prevent over squeezing at the bolt",
+    "tags" : [
+
+    ],
+    "timeSpent" : 25200,
+    "title" : "Installed Both Steps",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/17F8810C-94F7-4DA2-B809-EFB344693B81.jpg",
+        "id" : "17F8810C-94F7-4DA2-B809-EFB344693B81"
+      }
+    ],
+    "category" : "Fuselage",
+    "created" : "2022-07-10T14:01:00Z",
+    "id" : "6CBF5D4D-D06E-4FC7-9120-814323E3472B",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "Section 29",
+    "summary" : "Bolted mounts to spar and fuselage per plans",
+    "tags" : [
+
+    ],
+    "timeSpent" : 0,
+    "title" : "Landing Gear Mounts",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/7BF886F9-A152-4AB3-A30F-2EECC8BA328F.jpg",
+        "id" : "7BF886F9-A152-4AB3-A30F-2EECC8BA328F"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/B8993481-E594-40C8-A1B7-4AFAD9950940.jpg",
+        "id" : "B8993481-E594-40C8-A1B7-4AFAD9950940"
+      }
+    ],
+    "category" : "Fuselage",
+    "created" : "2022-07-09T13:56:00Z",
+    "id" : "165504D2-EC3E-4526-99D1-908B8682E3C0",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "Section 29",
+    "summary" : "Began match drilling for mounting of landing gear mounts to spar and add fuselage ",
+    "tags" : [
+
+    ],
+    "timeSpent" : 14400,
+    "title" : "Landing Gear Mounts",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/EA3946AF-1A82-455B-89D0-084CC7DF0DFA.jpg",
+        "id" : "EA3946AF-1A82-455B-89D0-084CC7DF0DFA"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/33943302-3135-45DF-A3CB-5E1DC113EC19.jpg",
+        "id" : "33943302-3135-45DF-A3CB-5E1DC113EC19"
+      }
+    ],
+    "category" : "Fuselage",
+    "created" : "2022-07-09T13:54:00Z",
+    "id" : "EC4F4F6F-D7B2-49E8-B181-42F904B4ECB6",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "Section 28",
+    "summary" : "Finished floor panel riveting.  ",
+    "tags" : [
+
+    ],
+    "timeSpent" : 16200,
+    "title" : "Forward Floor Panels",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/87BA2D05-D9E5-4EF9-A085-7CAE3C260752.jpg",
+        "id" : "87BA2D05-D9E5-4EF9-A085-7CAE3C260752"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/C3844C22-5EF8-4F8C-8DD0-86212A20CD92.jpg",
+        "id" : "C3844C22-5EF8-4F8C-8DD0-86212A20CD92"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/F755EA9C-FEA0-43FE-8775-11B5117E3C56.jpg",
+        "id" : "F755EA9C-FEA0-43FE-8775-11B5117E3C56"
+      }
+    ],
+    "category" : "Fuselage",
+    "created" : "2022-07-07T13:51:00Z",
+    "id" : "9ECFDBD5-6810-4250-90BE-FE4ED32875A0",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "Section 29",
+    "summary" : "Finished riveting side skins per plans",
+    "tags" : [
+
+    ],
+    "timeSpent" : 21600,
+    "title" : "Finished Riveting Side Skins",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/4D95AC2F-DB35-49DF-B450-A858EDA71C19.jpg",
+        "id" : "4D95AC2F-DB35-49DF-B450-A858EDA71C19"
+      }
+    ],
+    "category" : "Fuselage",
+    "created" : "2022-07-06T13:47:00Z",
+    "id" : "9E18C291-1A31-41F2-A27F-FD095976D0C5",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "Section 29",
+    "summary" : "Riveted skins to fuselage structure per plans ",
+    "tags" : [
+
+    ],
+    "timeSpent" : 25200,
+    "title" : "Side Skin Riveting Part 1",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/087B51DF-E5B1-41E8-B25D-B8A4A04536D3.jpg",
+        "id" : "087B51DF-E5B1-41E8-B25D-B8A4A04536D3"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/35D5CCA5-8D61-4C0D-9F08-777D63B1FF97.jpg",
+        "id" : "35D5CCA5-8D61-4C0D-9F08-777D63B1FF97"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/9D996D8C-E43E-43A7-B615-8804BD645CDF.jpg",
+        "id" : "9D996D8C-E43E-43A7-B615-8804BD645CDF"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/C4154157-B3D2-43BC-8D8F-B8E0CDF3BBDC.jpg",
+        "id" : "C4154157-B3D2-43BC-8D8F-B8E0CDF3BBDC"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/C7E4769F-F746-41F1-BCAF-ECAD22C5B0C2.jpg",
+        "id" : "C7E4769F-F746-41F1-BCAF-ECAD22C5B0C2"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/D621766C-029D-41E7-BC93-A6EE4EBE80CB.jpg",
+        "id" : "D621766C-029D-41E7-BC93-A6EE4EBE80CB"
+      }
+    ],
+    "category" : "Fuselage",
+    "created" : "2022-07-02T13:45:00Z",
+    "id" : "070C9314-22B8-4936-B6B6-EF06B9FEF59C",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "Section 29",
+    "summary" : "",
+    "tags" : [
+
+    ],
+    "timeSpent" : 21600,
+    "title" : "Riveting Fuse To Engine Mount Brackets",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/B1D7B043-8084-444C-AD75-0A9553527C6C.jpg",
+        "id" : "B1D7B043-8084-444C-AD75-0A9553527C6C"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/9AABAE47-3D2B-4ADF-8D62-9455F8EA22E7.jpg",
+        "id" : "9AABAE47-3D2B-4ADF-8D62-9455F8EA22E7"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/367A67BD-1923-49D9-989A-D37DB9DCA936.jpg",
+        "id" : "367A67BD-1923-49D9-989A-D37DB9DCA936"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/92B03A1C-1AA6-4BF8-94F1-1ABF41B09829.jpg",
+        "id" : "92B03A1C-1AA6-4BF8-94F1-1ABF41B09829"
+      }
+    ],
+    "category" : "Fuselage",
+    "created" : "2022-06-30T13:40:00Z",
+    "id" : "17EA8EE8-BC39-474F-ADD3-B64A0FA4665A",
+    "participants" : [
+      {
+        "contactIdentifier" : "66730078-816C-46DB-9106-058A3249EB3A",
+        "filename" : "Contacts\/66730078-816C-46DB-9106-058A3249EB3A.jpg",
+        "id" : "64576A00-F640-44E5-80D8-A61B40DFFC55",
+        "isMainBuilder" : false,
+        "name" : "Andrew Collett",
+        "timeSpent" : 15300
+      }
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "Section 31",
+    "summary" : "",
+    "tags" : [
+
+    ],
+    "timeSpent" : 16200,
+    "title" : "Starting On Upper Fwd Fuselage ",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/E8584160-11F4-42D5-9700-1AC46A19B04E.jpg",
+        "id" : "E8584160-11F4-42D5-9700-1AC46A19B04E"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/B7EC01F2-8FED-4F57-B1AF-D5C012E41F88.jpg",
+        "id" : "B7EC01F2-8FED-4F57-B1AF-D5C012E41F88"
+      }
+    ],
+    "category" : "Fuselage",
+    "created" : "2022-06-21T13:36:00Z",
+    "id" : "54FD7EA6-2E07-4B36-8034-1BA3ABED2A6B",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "Section 29",
+    "summary" : "",
+    "tags" : [
+
+    ],
+    "timeSpent" : 19800,
+    "title" : "Fwd Side Skin",
     "type" : "Work Log"
   },
   {
@@ -1237,7 +3722,14 @@
     "created" : "2022-04-28T19:08:00Z",
     "id" : "0B429B1B-D957-42F0-BDD4-D9DF543F9E14",
     "participants" : [
-
+      {
+        "contactIdentifier" : "0C357FAE-8642-4C43-81CA-7D6EF406C8E0",
+        "filename" : "Contacts\/0C357FAE-8642-4C43-81CA-7D6EF406C8E0.jpg",
+        "id" : "19D7CD71-FF69-4956-A2A8-44E1E11F12C2",
+        "isMainBuilder" : true,
+        "name" : "Adam Collett",
+        "timeSpent" : 13500
+      }
     ],
     "parts" : [
 
@@ -1266,7 +3758,14 @@
     "created" : "2022-04-23T23:38:00Z",
     "id" : "D621DBE8-BEC5-42B6-918B-FEA7A90FC167",
     "participants" : [
-
+      {
+        "contactIdentifier" : "0C357FAE-8642-4C43-81CA-7D6EF406C8E0",
+        "filename" : "Contacts\/0C357FAE-8642-4C43-81CA-7D6EF406C8E0.jpg",
+        "id" : "12D50D0C-BEDA-47F5-A2EB-59F11311508A",
+        "isMainBuilder" : true,
+        "name" : "Adam Collett",
+        "timeSpent" : 12600
+      }
     ],
     "parts" : [
 
@@ -1295,7 +3794,14 @@
     "created" : "2022-04-23T23:34:00Z",
     "id" : "000B3CB8-5FF3-4B6B-998D-C5F96143C977",
     "participants" : [
-
+      {
+        "contactIdentifier" : "0C357FAE-8642-4C43-81CA-7D6EF406C8E0",
+        "filename" : "Contacts\/0C357FAE-8642-4C43-81CA-7D6EF406C8E0.jpg",
+        "id" : "F4903A29-5F4B-4265-8C29-49D493903EA7",
+        "isMainBuilder" : true,
+        "name" : "Adam Collett",
+        "timeSpent" : 18000
+      }
     ],
     "parts" : [
 
@@ -1324,7 +3830,14 @@
     "created" : "2022-04-22T23:31:00Z",
     "id" : "1145B345-8EA0-4A26-A58C-4FB2B17A6CB2",
     "participants" : [
-
+      {
+        "contactIdentifier" : "0C357FAE-8642-4C43-81CA-7D6EF406C8E0",
+        "filename" : "Contacts\/0C357FAE-8642-4C43-81CA-7D6EF406C8E0.jpg",
+        "id" : "4B661FDC-29C0-4EFB-A1B9-0D68125F96FB",
+        "isMainBuilder" : true,
+        "name" : "Adam Collett",
+        "timeSpent" : 5400
+      }
     ],
     "parts" : [
 
@@ -1353,7 +3866,22 @@
     "created" : "2022-04-22T23:26:00Z",
     "id" : "6624425D-537D-4054-A77C-8752C34C4006",
     "participants" : [
-
+      {
+        "contactIdentifier" : "66730078-816C-46DB-9106-058A3249EB3A",
+        "filename" : "Contacts\/66730078-816C-46DB-9106-058A3249EB3A.jpg",
+        "id" : "222855EB-7418-4AEC-833A-2415CFDAF793",
+        "isMainBuilder" : false,
+        "name" : "Andrew Collett",
+        "timeSpent" : 21600
+      },
+      {
+        "contactIdentifier" : "0C357FAE-8642-4C43-81CA-7D6EF406C8E0",
+        "filename" : "Contacts\/0C357FAE-8642-4C43-81CA-7D6EF406C8E0.jpg",
+        "id" : "FAB6D97B-8BE8-4C2F-9676-D3766D9177D8",
+        "isMainBuilder" : true,
+        "name" : "Adam Collett",
+        "timeSpent" : 28800
+      }
     ],
     "parts" : [
 
@@ -1782,8 +4310,8 @@
     "parts" : [
 
     ],
-    "reference" : "",
-    "summary" : "",
+    "reference" : "Fly Led Instructions",
+    "summary" : "Installed landing and taxi lights to the fly led boards.  Fit the Vor antenna to the wing tip.  ",
     "tags" : [
 
     ],
@@ -1851,8 +4379,8 @@
     "parts" : [
 
     ],
-    "reference" : "",
-    "summary" : "",
+    "reference" : "Fly Led  Instructions",
+    "summary" : "Installed nut plate to attach fly led boards to wing tips.  ",
     "tags" : [
 
     ],
@@ -1920,8 +4448,8 @@
     "parts" : [
 
     ],
-    "reference" : "",
-    "summary" : "",
+    "reference" : "Section 24",
+    "summary" : "Followed plans to trim and fit wingtips to wings per plans",
     "tags" : [
 
     ],
@@ -2005,8 +4533,8 @@
     "parts" : [
 
     ],
-    "reference" : "",
-    "summary" : "",
+    "reference" : "Section 24",
+    "summary" : "Trimmed lens covers for wing tip lights per plans",
     "tags" : [
 
     ],
@@ -2141,7 +4669,7 @@
 
     ],
     "reference" : "",
-    "summary" : "",
+    "summary" : "Pressure test of fuel tanks to check for leaks",
     "tags" : [
 
     ],
@@ -2209,8 +4737,8 @@
     "parts" : [
 
     ],
-    "reference" : "",
-    "summary" : "",
+    "reference" : "Dynon Pitot Manual",
+    "summary" : "Mounted pitot heat controller to rib adjacent to pitot tube",
     "tags" : [
 
     ],
@@ -2318,7 +4846,7 @@
     "parts" : [
 
     ],
-    "reference" : "",
+    "reference" : "Dynon Pitot Manual",
     "summary" : "Added hole for Dynon pitot mast, Ran aoa and pitot lines thru wing.",
     "tags" : [
 
@@ -2663,7 +5191,7 @@
     "parts" : [
 
     ],
-    "reference" : "",
+    "reference" : "Section 18",
     "summary" : "Sealed and riveted the outer rib pieces per plans.  Installed fuel senders per plans.  Installed An fittings",
     "tags" : [
 
@@ -2868,7 +5396,7 @@
 
     ],
     "reference" : "",
-    "summary" : "",
+    "summary" : "Excited to lay both wings out side by side while cleaning out workspace",
     "tags" : [
 
     ],
@@ -2949,8 +5477,8 @@
     "parts" : [
 
     ],
-    "reference" : "",
-    "summary" : "Cut and installed stiffeners to tank skin to match drill",
+    "reference" : "Section 18",
+    "summary" : "Cut and installed stiffeners to tank skin to match drill per plans",
     "tags" : [
 
     ],
@@ -2987,7 +5515,7 @@
 
     ],
     "reference" : "Section 18",
-    "summary" : "Fitted rear baffles and spar attachment brackets.  Match drilled",
+    "summary" : "Fitted rear baffles and spar attachment brackets.  Match drilled and machine counter sink skins per plans",
     "tags" : [
 
     ],
@@ -3023,8 +5551,8 @@
     "parts" : [
 
     ],
-    "reference" : "",
-    "summary" : "The inboard rib is not dimpled so skin gets MSK",
+    "reference" : "Section 18",
+    "summary" : "The inboard rib is not dimpled so skin gets MSK per plans",
     "tags" : [
 
     ],
@@ -3068,8 +5596,8 @@
     "parts" : [
 
     ],
-    "reference" : "",
-    "summary" : "Continue match drilling, added fuel cap and j stiffeners ",
+    "reference" : "Section 18",
+    "summary" : "Continue match drilling, added fuel cap and j stiffeners per plans",
     "tags" : [
 
     ],
@@ -3153,7 +5681,7 @@
     "parts" : [
 
     ],
-    "reference" : "",
+    "reference" : "Section 18",
     "summary" : "Initial forming of fuel tanks, match drilling ribs",
     "tags" : [
 
@@ -3239,7 +5767,7 @@
 
     ],
     "reference" : "Section 21",
-    "summary" : "Dimple and riveted stiffeners to skins dimple ribs and began final assembly of ailerons ",
+    "summary" : "Dimple and riveted stiffeners to skins dimple ribs and began final assembly of ailerons per plans",
     "tags" : [
 
     ],
@@ -3284,7 +5812,7 @@
 
     ],
     "reference" : "Section 21",
-    "summary" : "",
+    "summary" : "Match drilled aileron leading edge to counter balance per plans",
     "tags" : [
 
     ],
@@ -3337,7 +5865,7 @@
 
     ],
     "reference" : "Section 17",
-    "summary" : "Completed section 17.  Both leading edges riveted and attached ",
+    "summary" : "Completed section 17.  Both leading edges riveted and attached per plans",
     "tags" : [
 
     ],
@@ -3382,7 +5910,7 @@
 
     ],
     "reference" : "Section 16",
-    "summary" : "Match drilling, deburring and dimpling ",
+    "summary" : "Match drilling, deburring and dimpling per plans",
     "tags" : [
 
     ],
@@ -3427,7 +5955,7 @@
 
     ],
     "reference" : "Section 15",
-    "summary" : "",
+    "summary" : "Assembled match drilled and counter sunk, dimpled and riveted rear spar per plans",
     "tags" : [
 
     ],
@@ -3480,7 +6008,7 @@
 
     ],
     "reference" : "Section 14",
-    "summary" : "",
+    "summary" : "Attached ribs to spar per plans",
     "tags" : [
 
     ],
@@ -3531,6 +6059,43 @@
     ],
     "timeSpent" : 28800,
     "title" : "Right Wing Spar",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/EC6C28D5-7E46-407F-BE84-C254BA37B195.jpg",
+        "id" : "EC6C28D5-7E46-407F-BE84-C254BA37B195"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/AC85F18F-B90F-4FBC-A637-B7AAB46EB750.jpg",
+        "id" : "AC85F18F-B90F-4FBC-A637-B7AAB46EB750"
+      }
+    ],
+    "category" : "Electrical ",
+    "created" : "2021-07-01T01:23:00Z",
+    "id" : "0E91B36D-5FF5-4B6A-9003-766207529FC9",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "",
+    "tags" : [
+
+    ],
+    "timeSpent" : 0,
+    "title" : "Testing LEDs",
     "type" : "Work Log"
   },
   {
@@ -3653,8 +6218,8 @@
     "parts" : [
 
     ],
-    "reference" : "",
-    "summary" : "",
+    "reference" : "Fly Led Instructions ",
+    "summary" : "Soldered leds to circuit boards for nav and strobe lights",
     "tags" : [
 
     ],
@@ -3715,12 +6280,12 @@
 
     ],
     "reference" : "",
-    "summary" : "Aileron hinge service bulletin ",
+    "summary" : "Aileron hinge service bulletin a change to plans to prevent cracking on aileron hinge attachment ",
     "tags" : [
 
     ],
     "timeSpent" : 12600,
-    "title" : "SB 16",
+    "title" : "Service Bulletin 16",
     "type" : "Work Log"
   },
   {
@@ -3760,7 +6325,7 @@
 
     ],
     "reference" : "Section 17",
-    "summary" : "Riveted leading edge and Cleoed to spar",
+    "summary" : "Riveted leading edge and Cleoed and riveted to spar per plans",
     "tags" : [
 
     ],
@@ -3797,7 +6362,7 @@
 
     ],
     "reference" : "Section 17",
-    "summary" : "",
+    "summary" : "Assembled per plans.  Ribs were fluted to remove bend from manufacture punch",
     "tags" : [
 
     ],
@@ -3882,7 +6447,7 @@
 
     ],
     "reference" : "",
-    "summary" : "Used a long offset backrivet set with a backrivet bucking bar.  Took multiple days to complete ",
+    "summary" : "Used a long offset backrivet set with a backrivet bucking bar.  Took multiple days to complete.  Riveting per plans",
     "tags" : [
 
     ],
@@ -3959,7 +6524,7 @@
 
     ],
     "reference" : "Section 16",
-    "summary" : "",
+    "summary" : "Cleco, match drilling, deburr, dimple, and MSK per plans",
     "tags" : [
 
     ],
@@ -4088,13 +6653,395 @@
     "parts" : [
 
     ],
-    "reference" : "Section 13",
-    "summary" : "Attach and match drill ribs to spar",
+    "reference" : "Section 14",
+    "summary" : "Attach and match drill ribs to spar per plans",
     "tags" : [
 
     ],
     "timeSpent" : 23400,
     "title" : "Ribs",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Wings\/4293B69B-81B0-4081-9FDB-26AA6D327583.jpg",
+        "id" : "4293B69B-81B0-4081-9FDB-26AA6D327583"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Wings\/6F8CEFA5-1761-4B4D-9CD4-9F76C141603F.jpg",
+        "id" : "6F8CEFA5-1761-4B4D-9CD4-9F76C141603F"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Wings\/41DCD666-62A6-4713-AFE8-AC466FB5B210.jpg",
+        "id" : "41DCD666-62A6-4713-AFE8-AC466FB5B210"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Wings\/B7C225AF-EF75-4A2E-BECC-40AFE1A18671.jpg",
+        "id" : "B7C225AF-EF75-4A2E-BECC-40AFE1A18671"
+      }
+    ],
+    "category" : "Wings",
+    "created" : "2021-05-06T21:24:00Z",
+    "id" : "AFAA49DA-4B93-479D-8151-D4995D569F37",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "Section 13",
+    "summary" : "Installed nut-plates to spar and attached tie-down bracket and hinge brackets to spar per plans",
+    "tags" : [
+
+    ],
+    "timeSpent" : 21600,
+    "title" : "More Spar Work",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Wings\/63F8FDDC-2717-4B3C-9ACD-0770C7FDDD1A.jpg",
+        "id" : "63F8FDDC-2717-4B3C-9ACD-0770C7FDDD1A"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Wings\/B40D4294-90C8-4B24-B342-BB0F3E034868.jpg",
+        "id" : "B40D4294-90C8-4B24-B342-BB0F3E034868"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Wings\/840E6A8E-9ADB-4772-BCE2-82C7876389A1.jpg",
+        "id" : "840E6A8E-9ADB-4772-BCE2-82C7876389A1"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Wings\/E6AACA40-CC0B-44D3-B73C-70AC0905559F.jpg",
+        "id" : "E6AACA40-CC0B-44D3-B73C-70AC0905559F"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Wings\/3F4848F1-9D04-491F-B498-1CD24394950C.jpg",
+        "id" : "3F4848F1-9D04-491F-B498-1CD24394950C"
+      }
+    ],
+    "category" : "Wings",
+    "created" : "2021-05-05T21:21:00Z",
+    "id" : "1300F78B-31A6-43C7-B7C3-D49EFC8ED988",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "Section 13",
+    "summary" : "MSK holes on top and bottom of spar per plans",
+    "tags" : [
+
+    ],
+    "timeSpent" : 0,
+    "title" : "Spar Machine Counter Sinking",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Wings\/C4974514-D546-4285-BD5D-1F658CBBA5E7.jpg",
+        "id" : "C4974514-D546-4285-BD5D-1F658CBBA5E7"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Wings\/2B8B711D-2F2D-4D7D-A5AC-B497D0A18A61.jpg",
+        "id" : "2B8B711D-2F2D-4D7D-A5AC-B497D0A18A61"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Wings\/C22B9965-291A-40D2-A289-9BA69BB69C25.jpg",
+        "id" : "C22B9965-291A-40D2-A289-9BA69BB69C25"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Wings\/0142AAD9-71F7-4160-A65E-6B7AED6762B6.jpg",
+        "id" : "0142AAD9-71F7-4160-A65E-6B7AED6762B6"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Wings\/421CBCDC-283E-4D20-A6FB-3C39DB85064F.jpg",
+        "id" : "421CBCDC-283E-4D20-A6FB-3C39DB85064F"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Wings\/02D78454-8B72-428F-8FA6-FB1FCF97FAD6.jpg",
+        "id" : "02D78454-8B72-428F-8FA6-FB1FCF97FAD6"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Wings\/2CC8601E-B76A-4FE5-AC5F-BC5F5BF2CA5C.jpg",
+        "id" : "2CC8601E-B76A-4FE5-AC5F-BC5F5BF2CA5C"
+      }
+    ],
+    "category" : "Wings",
+    "created" : "2021-05-02T21:17:00Z",
+    "id" : "34DC6AD5-24D5-4011-AD14-FB38F00BBD83",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "Section 13",
+    "summary" : "Riveted extension per plans.  Matched drilled j channel to spar per plans",
+    "tags" : [
+
+    ],
+    "timeSpent" : 28800,
+    "title" : "Spar",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Wings\/DC17AE0E-4229-4C42-AC61-D903A28AB6DD.jpg",
+        "id" : "DC17AE0E-4229-4C42-AC61-D903A28AB6DD"
+      }
+    ],
+    "category" : "Wings",
+    "created" : "2021-04-30T21:15:00Z",
+    "id" : "F1C21E09-11D5-4610-BC94-2C916A1EC09D",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "Section 13",
+    "summary" : "Added spar extension to spars per plans",
+    "tags" : [
+
+    ],
+    "timeSpent" : 10800,
+    "title" : "Starting On The Spar",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Wings\/A554D7D9-E8AC-4213-9DC8-DA78EC35DC9B.jpg",
+        "id" : "A554D7D9-E8AC-4213-9DC8-DA78EC35DC9B"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Wings\/0428B2C8-A028-4D91-B28A-9FA891D48AD8.jpg",
+        "id" : "0428B2C8-A028-4D91-B28A-9FA891D48AD8"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Wings\/46D4E1B9-7EC6-4FEA-8059-95B31078A7E3.jpg",
+        "id" : "46D4E1B9-7EC6-4FEA-8059-95B31078A7E3"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Wings\/29D787F2-189C-4EA1-BFB2-D1CD54BBB8C8.jpg",
+        "id" : "29D787F2-189C-4EA1-BFB2-D1CD54BBB8C8"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Wings\/E5EB09AD-CF9E-4240-9DE4-5E6319D4A526.jpg",
+        "id" : "E5EB09AD-CF9E-4240-9DE4-5E6319D4A526"
+      }
+    ],
+    "category" : "Wings",
+    "created" : "2021-04-26T20:50:00Z",
+    "id" : "CF94AF80-28A0-46D3-B461-76E1CB75A96A",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Unpack and inventory ",
+    "tags" : [
+
+    ],
+    "timeSpent" : 21600,
+    "title" : "Wing Kit",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Empennage%20\/0813A6D5-143C-4049-A9CB-78C0BA668009.jpg",
+        "id" : "0813A6D5-143C-4049-A9CB-78C0BA668009"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Empennage%20\/D3F222EE-5974-4F31-8AED-D288D1DA80E6.jpg",
+        "id" : "D3F222EE-5974-4F31-8AED-D288D1DA80E6"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Empennage%20\/BB058FE7-F27E-4C1A-8C35-E8EA6DF6AD61.jpg",
+        "id" : "BB058FE7-F27E-4C1A-8C35-E8EA6DF6AD61"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Empennage%20\/3A801D78-591B-4842-A26A-2055CFFFF930.jpg",
+        "id" : "3A801D78-591B-4842-A26A-2055CFFFF930"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Empennage%20\/F44964FC-CE44-40C4-B7FF-E6EC0AEFED6A.jpg",
+        "id" : "F44964FC-CE44-40C4-B7FF-E6EC0AEFED6A"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Empennage%20\/DE295D9B-83C7-4057-AED7-70F6D6A833E3.jpg",
+        "id" : "DE295D9B-83C7-4057-AED7-70F6D6A833E3"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Empennage%20\/7ABFC172-89BB-400B-B86A-5C1F4E67D553.jpg",
+        "id" : "7ABFC172-89BB-400B-B86A-5C1F4E67D553"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Empennage%20\/63B16CFD-5EC8-4486-AE38-D9463C20E118.jpg",
+        "id" : "63B16CFD-5EC8-4486-AE38-D9463C20E118"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Empennage%20\/0CA00F15-F71B-4558-A850-53165DEB3FAC.jpg",
+        "id" : "0CA00F15-F71B-4558-A850-53165DEB3FAC"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Empennage%20\/8F8AB960-FEE4-4B58-A34B-FE5A7C40A376.jpg",
+        "id" : "8F8AB960-FEE4-4B58-A34B-FE5A7C40A376"
+      }
+    ],
+    "category" : "Empennage ",
+    "created" : "2021-03-17T02:31:00Z",
+    "id" : "C4402298-C62D-4405-BF90-D7F8AAC6DBDD",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "Section 12",
+    "summary" : "Fit and installed fairings per plans",
+    "tags" : [
+
+    ],
+    "timeSpent" : 36000,
+    "title" : "Fiberglass Fairings",
     "type" : "Work Log"
   },
   {
@@ -4128,24 +7075,17 @@
     "created" : "2021-03-04T21:40:00Z",
     "id" : "B00AEF13-0084-4ADB-A827-DE3BA977DFF6",
     "participants" : [
-      {
-        "contactIdentifier" : "0C357FAE-8642-4C43-81CA-7D6EF406C8E0",
-        "filename" : "Contacts\/0C357FAE-8642-4C43-81CA-7D6EF406C8E0.jpg",
-        "id" : "E780001D-7E1C-428B-97F4-655C5E85BB3B",
-        "isMainBuilder" : true,
-        "name" : "Adam Collett",
-        "timeSpent" : 0
-      }
+
     ],
     "parts" : [
 
     ],
-    "reference" : "",
-    "summary" : "",
+    "reference" : "Section 11",
+    "summary" : "Temporarily attatched vertical stabilizer and elevator.  Attatched push rod and adjusted per plans ",
     "tags" : [
 
     ],
-    "timeSpent" : 5400,
+    "timeSpent" : 9000,
     "title" : "Vertical Stabilizer Attachment ",
     "type" : "Work Log"
   },
@@ -4201,7 +7141,7 @@
 
     ],
     "reference" : "Section 11",
-    "summary" : "",
+    "summary" : "Temporarily Bolted horizontal stabilizer per plans.  ",
     "tags" : [
 
     ],
@@ -4261,7 +7201,7 @@
 
     ],
     "reference" : "section 11",
-    "summary" : "",
+    "summary" : "Attached elevators to horizontal stabilizer per plans and drilled elevator horns per plans so they are in plane with each other",
     "tags" : [
 
     ],
@@ -4321,11 +7261,11 @@
 
     ],
     "reference" : "section 6 And 9",
-    "summary" : "rolled the leading edges of the rudder and elevators",
+    "summary" : "rolled the leading edges of the rudder and elevators and riveted them per plans",
     "tags" : [
 
     ],
-    "timeSpent" : 13500,
+    "timeSpent" : 18000,
     "title" : "Rolling The Leading Edges",
     "type" : "Work Log"
   },
@@ -4365,7 +7305,7 @@
 
     ],
     "reference" : "Section 9",
-    "summary" : "Completed section 9 riveting elevator ribs to each other and the spars￼",
+    "summary" : "Completed section 9 riveting elevator ribs to each other and the spars￼ per plans",
     "tags" : [
 
     ],
@@ -4433,7 +7373,7 @@
 
     ],
     "reference" : "Section 9",
-    "summary" : "Back Riveted the elevator ribs to the skins and attach the elevator horns to the spars",
+    "summary" : "Back Riveted the elevator ribs to the skins and attach the elevator horns to the spars per plans",
     "tags" : [
 
     ],
@@ -4485,12 +7425,12 @@
 
     ],
     "reference" : "Section 6",
-    "summary" : "Hinges were back ordered so waited for them before attaching the rear spar ",
+    "summary" : "Hinges were back ordered so waited for them before attaching the rear spar Attached using hardware per plans",
     "tags" : [
 
     ],
-    "timeSpent" : 5400,
-    "title" : "VS Hinge and Finishing Riveting",
+    "timeSpent" : 16200,
+    "title" : "VS Hinges and Finishing Riveting Vertical Stabilizer Spar",
     "type" : "Work Log"
   },
   {
@@ -4538,7 +7478,7 @@
 
     ],
     "reference" : "Section 9",
-    "summary" : "",
+    "summary" : "Assembled and match drilling per plans ",
     "tags" : [
 
     ],
@@ -4567,7 +7507,7 @@
 
     ],
     "reference" : "Section 9",
-    "summary" : "Trimming Cleco and match drilling",
+    "summary" : "Trimming Cleco and match drilling elevator ribs per plans",
     "tags" : [
 
     ],
@@ -4612,11 +7552,11 @@
 
     ],
     "reference" : "Section 10",
-    "summary" : "",
+    "summary" : "Installed battery tray and elevator pivot point and installed brackets for rear seat shoulder harness per plans",
     "tags" : [
 
     ],
-    "timeSpent" : 10800,
+    "timeSpent" : 14400,
     "title" : "Battery Tray \/ Rear Seat Shoulder Harness Attatch Point",
     "type" : "Work Log"
   },
@@ -4672,8 +7612,8 @@
     "parts" : [
 
     ],
-    "reference" : "",
-    "summary" : "",
+    "reference" : "Section 8",
+    "summary" : "Riveted horizontal stabilizer per plans",
     "tags" : [
 
     ],
@@ -4718,7 +7658,7 @@
 
     ],
     "reference" : "Section 8",
-    "summary" : "",
+    "summary" : "Continue with the horizontal stabilizer match drilling per plans.  Rounded the leading edge of the ribs as recommended by other builders and plans to prevent outward dimples on skin",
     "tags" : [
 
     ],
@@ -4787,7 +7727,7 @@
 
     ],
     "reference" : "Section 8",
-    "summary" : "",
+    "summary" : "Started on the horizontal stabilizer per plans",
     "tags" : [
 
     ],
@@ -4895,12 +7835,12 @@
     "parts" : [
 
     ],
-    "reference" : "",
-    "summary" : "Over the last week finished riveting the tailcone side skis and tail feather support pieces.  Leaving the top skins till a later date for access",
+    "reference" : "Section 10",
+    "summary" : "Over the last week finished riveting the tailcone side skis and tail feather support pieces per plans.  Leaving the top skins till a later date for access",
     "tags" : [
 
     ],
-    "timeSpent" : 0,
+    "timeSpent" : 36000,
     "title" : "More Tail Cone",
     "type" : "Work Log"
   },
@@ -4975,7 +7915,14 @@
     "created" : "2020-12-11T12:51:00Z",
     "id" : "DE8B977A-0A50-4760-B32A-144ECDB976DA",
     "participants" : [
-
+      {
+        "contactIdentifier" : "0C357FAE-8642-4C43-81CA-7D6EF406C8E0",
+        "filename" : "Contacts\/0C357FAE-8642-4C43-81CA-7D6EF406C8E0.jpg",
+        "id" : "50363F78-94B8-4897-9908-08A2C58E5A01",
+        "isMainBuilder" : true,
+        "name" : "Adam Collett",
+        "timeSpent" : 0
+      }
     ],
     "parts" : [
 
@@ -5020,7 +7967,22 @@
     "created" : "2020-12-08T12:39:00Z",
     "id" : "ED7D99AC-F047-452B-83AA-DDD10F89A77B",
     "participants" : [
-
+      {
+        "contactIdentifier" : "66730078-816C-46DB-9106-058A3249EB3A",
+        "filename" : "Contacts\/66730078-816C-46DB-9106-058A3249EB3A.jpg",
+        "id" : "FE90DBB8-AEDE-4A38-9E2A-5F960A785714",
+        "isMainBuilder" : false,
+        "name" : "Andrew Collett",
+        "timeSpent" : 22500
+      },
+      {
+        "contactIdentifier" : "0C357FAE-8642-4C43-81CA-7D6EF406C8E0",
+        "filename" : "Contacts\/0C357FAE-8642-4C43-81CA-7D6EF406C8E0.jpg",
+        "id" : "1757F891-F8E8-4E78-BFA2-9696CE79F194",
+        "isMainBuilder" : true,
+        "name" : "Adam Collett",
+        "timeSpent" : 27900
+      }
     ],
     "parts" : [
 
@@ -5030,7 +7992,7 @@
     "tags" : [
 
     ],
-    "timeSpent" : 18000,
+    "timeSpent" : 27900,
     "title" : "Tailcone Ribs Riveting",
     "type" : "Work Log"
   },
@@ -5137,7 +8099,14 @@
     "created" : "2020-12-08T01:55:00Z",
     "id" : "427A3E2E-A2AF-40BC-907E-CECA036E007F",
     "participants" : [
-
+      {
+        "contactIdentifier" : "0C357FAE-8642-4C43-81CA-7D6EF406C8E0",
+        "filename" : "Contacts\/0C357FAE-8642-4C43-81CA-7D6EF406C8E0.jpg",
+        "id" : "66AE7A38-9C6F-40BB-9B7D-9E167445C6AB",
+        "isMainBuilder" : true,
+        "name" : "Adam Collett",
+        "timeSpent" : 0
+      }
     ],
     "parts" : [
 
@@ -5206,7 +8175,22 @@
     "created" : "2020-11-29T01:44:00Z",
     "id" : "D04DECC7-8E56-4657-977D-8E4A8CBD2140",
     "participants" : [
-
+      {
+        "contactIdentifier" : "66730078-816C-46DB-9106-058A3249EB3A",
+        "filename" : "Contacts\/66730078-816C-46DB-9106-058A3249EB3A.jpg",
+        "id" : "4A651AD5-9576-4177-97AC-FF23898886BD",
+        "isMainBuilder" : false,
+        "name" : "Andrew Collett",
+        "timeSpent" : 14400
+      },
+      {
+        "contactIdentifier" : "0C357FAE-8642-4C43-81CA-7D6EF406C8E0",
+        "filename" : "Contacts\/0C357FAE-8642-4C43-81CA-7D6EF406C8E0.jpg",
+        "id" : "F616A6E3-56AF-4F9B-BF86-1444DF86F7BA",
+        "isMainBuilder" : true,
+        "name" : "Adam Collett",
+        "timeSpent" : 14400
+      }
     ],
     "parts" : [
 
@@ -5216,7 +8200,7 @@
     "tags" : [
 
     ],
-    "timeSpent" : 8100,
+    "timeSpent" : 14400,
     "title" : "Riveting Rudder Trailing Edge",
     "type" : "Work Log"
   },
@@ -5283,7 +8267,14 @@
     "created" : "2020-11-28T00:25:00Z",
     "id" : "66522485-D686-4D75-B8B3-6401EE888060",
     "participants" : [
-
+      {
+        "contactIdentifier" : "0C357FAE-8642-4C43-81CA-7D6EF406C8E0",
+        "filename" : "Contacts\/0C357FAE-8642-4C43-81CA-7D6EF406C8E0.jpg",
+        "id" : "1CFC43B8-2433-4D17-911E-DFA6128444AF",
+        "isMainBuilder" : true,
+        "name" : "Adam Collett",
+        "timeSpent" : 21600
+      }
     ],
     "parts" : [
 
@@ -5293,7 +8284,7 @@
     "tags" : [
 
     ],
-    "timeSpent" : 18000,
+    "timeSpent" : 21600,
     "title" : "Taicone Ribs",
     "type" : "Work Log"
   },
@@ -5325,13 +8316,13 @@
     "parts" : [
 
     ],
-    "reference" : "",
-    "summary" : "",
+    "reference" : "Section 7",
+    "summary" : "Riveted ribs to skin per plans, MSK trailing edge insert, applied sealant and Clecoed parts together.  Added weight along edge to promote a good adhesion ",
     "tags" : [
 
     ],
-    "timeSpent" : 8100,
-    "title" : "Sealing Rudder Trailing Edge",
+    "timeSpent" : 10800,
+    "title" : "Riveting Rudder Skins And Rudder Trailing Edge",
     "type" : "Work Log"
   },
   {
@@ -5386,12 +8377,12 @@
     "parts" : [
 
     ],
-    "reference" : "",
-    "summary" : "",
+    "reference" : "Section 10",
+    "summary" : "Assembled fuselage rib that supports the Horizontal stabilizer per plans, match drilled all pieces",
     "tags" : [
 
     ],
-    "timeSpent" : 15300,
+    "timeSpent" : 22500,
     "title" : "Beginning Of Tailcone",
     "type" : "Work Log"
   },
@@ -5452,7 +8443,7 @@
     "tags" : [
 
     ],
-    "timeSpent" : 19800,
+    "timeSpent" : 22500,
     "title" : "Riveting Vertical Stabilizer Spar",
     "type" : "Work Log"
   },
@@ -5557,11 +8548,11 @@
 
     ],
     "reference" : "Section 6",
-    "summary" : "Match drilled vertical stabilizer spar, ribs, and skin.",
+    "summary" : "Match drilled vertical stabilizer spar, ribs, and skin. Also some countersinking on the spar doubler per plans",
     "tags" : [
 
     ],
-    "timeSpent" : 21600,
+    "timeSpent" : 24300,
     "title" : "Vertical Stabilizer ",
     "type" : "Work Log"
   },
@@ -5642,7 +8633,7 @@
 
     ],
     "reference" : "Section 7",
-    "summary" : "Starting with the rudder.  Match drilling and deburring ",
+    "summary" : "Starting with the rudder.  Match drilling and deburring.  Per section 7",
     "tags" : [
 
     ],
@@ -5735,11 +8726,11 @@
 
     ],
     "reference" : "",
-    "summary" : "Empenage kit delivered.",
+    "summary" : "Empenage kit delivered. Unpacked and inventory of parts.  Backordered parts are everything powder coated.",
     "tags" : [
 
     ],
-    "timeSpent" : 0,
+    "timeSpent" : 25200,
     "title" : "First Day. ",
     "type" : "Achievement"
   }
