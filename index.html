@@ -139,56 +139,6 @@
 
       main { padding-block: 34px 64px; color: #f1f5f9; }
 
-      .toolbar {
-        display: grid;
-        gap: 14px;
-        margin-bottom: 18px;
-      }
-
-      .search-wrap { position: relative; }
-
-      .search-wrap::before {
-        position: absolute;
-        top: 50%;
-        left: 16px;
-        color: var(--muted);
-        content: "⌕";
-        font-size: 1.5rem;
-        line-height: 1;
-        transform: translateY(-55%);
-      }
-
-      .sr-only {
-        position: absolute;
-        width: 1px;
-        height: 1px;
-        padding: 0;
-        overflow: hidden;
-        clip: rect(0, 0, 0, 0);
-        white-space: nowrap;
-        border: 0;
-      }
-
-      .search-wrap input, .control-field select {
-        min-height: 46px;
-        border: 1px solid #cbd5df;
-        border-radius: 9px;
-        background: var(--paper);
-        color: var(--ink);
-        font: inherit;
-      }
-
-      .search-wrap input {
-        width: 100%;
-        padding: 9px 14px 9px 44px;
-      }
-
-      .control-field select { width: 100%; padding: 8px 11px; }
-      .search-wrap input:focus-visible, .control-field select:focus-visible { outline: 3px solid #70cba1; outline-offset: 2px; }
-      .display-controls { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
-      .control-field { display: grid; gap: 4px; color: #e0e8ef; font-size: .8rem; font-weight: 650; }
-      .results-count { grid-column: 1 / -1; margin: 0; color: #c5d0d9; font-size: .88rem; }
-
       .category-sections {
         display: grid;
         grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -196,7 +146,6 @@
         gap: 30px 18px;
       }
 
-      .category-sections.date-view { gap: 18px; }
       .category-section { min-width: 0; }
       .category-heading { margin: 0 0 11px; }
       .category-link {
@@ -211,10 +160,34 @@
 
       .category-link:hover { color: #9bd0ff; text-decoration: underline; }
       .category-link:focus-visible, .photo-button:focus-visible,
-      dialog button:focus-visible, .category-all-link:focus-visible {
+      dialog button:focus-visible, .category-all-link:focus-visible, .all-posts-card:focus-visible {
         outline: 3px solid #70cba1;
         outline-offset: 2px;
       }
+
+      .all-posts-card {
+        display: flex;
+        min-height: 180px;
+        flex-direction: column;
+        justify-content: center;
+        gap: 8px;
+        padding: 20px;
+        border: 1px solid rgb(255 255 255 / 22%);
+        border-radius: 12px;
+        background: linear-gradient(145deg, rgb(21 89 153 / 32%), rgb(255 255 255 / 7%));
+        color: #fff;
+        text-decoration: none;
+        transition: border-color .15s, background .15s;
+      }
+
+      .all-posts-card:hover {
+        border-color: #77d6a5;
+        background: linear-gradient(145deg, rgb(21 89 153 / 45%), rgb(255 255 255 / 10%));
+      }
+
+      .all-posts-card strong { font-size: 1.3rem; }
+      .all-posts-card span { color: #c5d0d9; font-size: .9rem; }
+      .all-posts-card .all-posts-direction { color: #77d6a5; font-weight: 700; }
 
       .entry {
         overflow: hidden;
@@ -370,10 +343,7 @@
       .dialog-bar p { margin: 0; align-self: center; }
       .dialog-bar button { border: 0; background: transparent; color: #fff; cursor: pointer; font: inherit; }
 
-      @media (min-width: 760px) {
-        .hero { padding-block: 54px 45px; }
-        .toolbar { grid-template-columns: minmax(0, 1fr) auto; align-items: end; }
-      }
+      @media (min-width: 760px) { .hero { padding-block: 54px 45px; } }
 
       @media (max-width: 820px) {
         .category-sections { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -405,30 +375,7 @@
     </header>
 
     <main>
-      <div class="toolbar" aria-label="Search and display options">
-        <div class="search-wrap">
-          <label class="sr-only" for="post-search">Search build log posts</label>
-          <input id="post-search" type="search" placeholder="Search posts by keyword…" autocomplete="off">
-        </div>
-        <div class="display-controls">
-          <label class="control-field">
-            <span>Display</span>
-            <select id="display-mode">
-              <option value="category">By category</option>
-              <option value="date">By date</option>
-            </select>
-          </label>
-          <label id="date-order-control" class="control-field" hidden>
-            <span>Date order</span>
-            <select id="date-order">
-              <option value="newest">Newest to oldest</option>
-              <option value="oldest">Oldest to newest</option>
-            </select>
-          </label>
-        </div>
-        <p id="results-count" class="results-count" aria-live="polite"></p>
-      </div>
-      <section aria-label="Build log categories">
+      <section aria-label="Build log categories and archive">
         <div id="status" class="loading" role="status">Loading the build log…</div>
         <div id="categories" class="category-sections"></div>
       </section>
@@ -451,13 +398,7 @@
       const photoDialog = document.querySelector("#photo-dialog");
       const largePhoto = document.querySelector("#large-photo");
       const photoCaption = document.querySelector("#photo-caption");
-      const searchInput = document.querySelector("#post-search");
-      const displayMode = document.querySelector("#display-mode");
-      const dateOrderControl = document.querySelector("#date-order-control");
-      const dateOrder = document.querySelector("#date-order");
-      const resultsCount = document.querySelector("#results-count");
       let allEntries = [];
-      let allCategories = [];
 
       const clean = (value) => typeof value === "string" ? value.trim() : "";
       const assetUrl = (filename) => "./logs/" + filename.split("/").map(encodeURIComponent).join("/");
@@ -687,18 +628,29 @@
         return article;
       }
 
-      function renderCategoryPreviews(categories, matchingEntries, hasSearchTerms) {
+      function createAllPostsCard() {
+        const card = document.createElement("a");
+        card.className = "all-posts-card";
+        card.href = "./category.html?view=all";
+        const title = document.createElement("strong");
+        title.textContent = "All posts";
+        const description = document.createElement("span");
+        description.textContent = `Browse all ${allEntries.length.toLocaleString()} build-log entries.`;
+        const direction = document.createElement("span");
+        direction.className = "all-posts-direction";
+        direction.textContent = "Sorted by date · newest first";
+        card.append(title, description, direction);
+        return card;
+      }
+
+      function renderCategoryPreviews(categories) {
         const orderedCategories = categories.slice().sort((a, b) => (a.sortOrder ?? 0) - (b.sortOrder ?? 0));
         const sections = orderedCategories.map((item, index) => {
           const name = clean(item.name);
           const categoryEntries = allEntries.filter((entry) =>
             clean(entry.category).toLocaleLowerCase() === name.toLocaleLowerCase()
           );
-          const posts = matchingEntries.filter((entry) =>
-            clean(entry.category).toLocaleLowerCase() === name.toLocaleLowerCase() && clean(entry.title)
-          );
-          const totalPosts = categoryEntries.filter((entry) => clean(entry.title));
-          if (hasSearchTerms && posts.length === 0) return null;
+          const posts = categoryEntries.filter((entry) => clean(entry.title));
           const categorySeconds = categoryEntries.reduce((total, entry) => {
             const seconds = Number(entry.timeSpent);
             return total + (Number.isFinite(seconds) && seconds > 0 ? seconds : 0);
@@ -731,75 +683,11 @@
           const allLink = document.createElement("a");
           allLink.className = "category-all-link";
           allLink.href = categoryUrl(name);
-          allLink.textContent = `View all ${totalPosts.length} ${totalPosts.length === 1 ? "post" : "posts"} →`;
+          allLink.textContent = `View all ${posts.length} ${posts.length === 1 ? "post" : "posts"} →`;
           section.append(allLink);
           return section;
-        }).filter(Boolean);
-        categoriesContainer.replaceChildren(...sections);
-      }
-
-      function getSearchText(entry) {
-        const fields = [
-          entry.title, entry.summary, entry.category, entry.reference, entry.type,
-          ...(Array.isArray(entry.tags) ? entry.tags : []),
-          ...(Array.isArray(entry.participants) ? entry.participants.map((person) =>
-            typeof person === "string" ? person : clean(person && person.name)
-          ) : []),
-          ...(Array.isArray(entry.parts) ? entry.parts.map((part) =>
-            typeof part === "string" ? part : [part && part.name, part && part.description].map(clean).join(" ")
-          ) : []),
-          ...(Array.isArray(entry.assets) ? entry.assets.flatMap((asset) =>
-            asset ? [asset.description, ...(Array.isArray(asset.annotations) ? asset.annotations : [])] : []
-          ) : []),
-          ...(Array.isArray(entry.videos) ? entry.videos.map((video) =>
-            typeof video === "string" ? video : [video && video.title, video && video.description].map(clean).join(" ")
-          ) : [])
-        ];
-        return fields.map(clean).filter(Boolean).join(" ").toLocaleLowerCase();
-      }
-
-      function getMatchingEntries() {
-        const terms = searchInput.value.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
-        if (!terms.length) return allEntries;
-        return allEntries.filter((entry) => {
-          const text = getSearchText(entry);
-          return terms.every((term) => text.includes(term));
         });
-      }
-
-      function renderHome() {
-        const matchingEntries = getMatchingEntries();
-        const isDateView = displayMode.value === "date";
-        const searchTerms = searchInput.value.trim();
-        categoriesContainer.classList.toggle("date-view", isDateView);
-        dateOrderControl.hidden = !isDateView;
-        resultsCount.textContent = `${matchingEntries.length.toLocaleString()} ${matchingEntries.length === 1 ? "post" : "posts"}${searchTerms ? " match" : ""}`;
-
-        if (!matchingEntries.length) {
-          categoriesContainer.replaceChildren();
-          status.hidden = false;
-          status.className = "loading";
-          status.textContent = searchTerms ? `No posts match “${searchTerms}”.` : "There are no build-log posts to display.";
-          return;
-        }
-
-        status.hidden = true;
-        if (isDateView) {
-          const direction = dateOrder.value === "oldest" ? 1 : -1;
-          const sortedEntries = matchingEntries.slice().sort((a, b) => {
-            const aDate = new Date(a.created).getTime();
-            const bDate = new Date(b.created).getTime();
-            const safeADate = Number.isFinite(aDate) ? aDate : 0;
-            const safeBDate = Number.isFinite(bDate) ? bDate : 0;
-            return direction * (safeADate - safeBDate);
-          });
-          categoriesContainer.replaceChildren(...sortedEntries.map((entry, index) =>
-            createEntry(entry, `result-${index}`, true)
-          ));
-          return;
-        }
-
-        renderCategoryPreviews(allCategories, matchingEntries, Boolean(searchTerms));
+        categoriesContainer.replaceChildren(createAllPostsCard(), ...sections);
       }
 
       async function loadBuildLog() {
@@ -821,7 +709,7 @@
 
           allEntries = logs.filter(Boolean)
             .slice().sort((a, b) => new Date(b.created) - new Date(a.created));
-          allCategories = categories.filter((category) => category && clean(category.name));
+          const validCategories = categories.filter((category) => category && clean(category.name));
 
           const totalSeconds = allEntries.reduce((total, entry) => {
             const seconds = Number(entry.timeSpent);
@@ -832,10 +720,8 @@
           document.querySelector("#latest-date").textContent = allEntries.length ? formatDate(allEntries[0].created) : "—";
 
           renderContributors(contributors);
-          renderHome();
-          searchInput.addEventListener("input", renderHome);
-          displayMode.addEventListener("change", renderHome);
-          dateOrder.addEventListener("change", renderHome);
+          status.hidden = true;
+          renderCategoryPreviews(validCategories);
         } catch (error) {
           status.className = "error";
           status.textContent = `${error.message} Open this page through a local web server rather than directly as a file.`;

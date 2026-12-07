@@ -1,9 +1,10 @@
 # N917AJBuildLog
 
 Static website for browsing the N917AJ aircraft build log. The home page shows
-the latest post from each category by default, with keyword search and an
-all-post date view that can be sorted newest-to-oldest or oldest-to-newest. Each
-category links to its own post list in `category.html`. The site loads entries
+the latest post from each category and an all-posts card. The all-posts archive
+in `category.html?view=all` is sorted newest-to-oldest by default and can also
+be sorted oldest-to-newest. Each category links to its own post list in
+`category.html`. The site loads entries
 and categories from `logs/logs.json` and `logs/categories.json`, and uses the
 photo paths stored in the log data. The home page shows the contributors from
 `logs/contributors.json`, total build hours, and logged hours for each category.
