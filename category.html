@@ -114,6 +114,13 @@
         <div id="status" class="status" role="status">Loading build entries…</div>
         <div id="entries" class="entries"></div>
       </section>
+      <section id="additional-photos" aria-labelledby="additional-photos-heading" hidden>
+        <div class="section-heading">
+          <h2 id="additional-photos-heading">Additional Electrical Photos</h2>
+          <span id="additional-photo-count"></span>
+        </div>
+        <div id="additional-photo-grid" class="photo-gallery"></div>
+      </section>
     </main>
 
     <footer>Built one step at a time. This log is for sharing the journey of N917AJ.</footer>
@@ -345,6 +352,43 @@
           if (entries.length === 0) {
             status.hidden = false;
             status.textContent = `There are no posts in ${categoryName} yet.`;
+          }
+
+          if (categoryName.toLocaleLowerCase() === "electrical / avionics") {
+            const photosResponse = await fetch("./logs/electrical-additional-photos.json");
+            if (!photosResponse.ok) throw new Error("The additional Electrical photos could not be loaded.");
+            const additionalPhotos = await photosResponse.json();
+            if (!Array.isArray(additionalPhotos) || additionalPhotos.some((filename) => typeof filename !== "string" || !filename.trim())) {
+              throw new Error("The additional Electrical photos list has an unexpected format.");
+            }
+
+            const photoSection = document.querySelector("#additional-photos");
+            const photoGrid = document.querySelector("#additional-photo-grid");
+            document.querySelector("#additional-photo-count").textContent = `${additionalPhotos.length} photos`;
+            additionalPhotos.forEach((filename, photoIndex) => {
+              const description = `Additional Electrical photo ${photoIndex + 1}`;
+              const button = document.createElement("button");
+              button.className = "gallery-photo";
+              button.type = "button";
+              button.setAttribute("aria-label", `View ${description}`);
+              const thumbnail = document.createElement("img");
+              thumbnail.src = assetUrl(filename);
+              thumbnail.alt = description;
+              thumbnail.loading = "lazy";
+              thumbnail.decoding = "async";
+              button.append(thumbnail);
+              const caption = document.createElement("span");
+              caption.textContent = description;
+              button.append(caption);
+              button.addEventListener("click", () => {
+                largePhoto.src = assetUrl(filename);
+                largePhoto.alt = description;
+                photoCaption.textContent = `Additional Electrical Photos · Photo ${photoIndex + 1} of ${additionalPhotos.length}`;
+                photoDialog.showModal();
+              });
+              photoGrid.append(button);
+            });
+            photoSection.hidden = additionalPhotos.length === 0;
           }
         } catch (error) {
           status.classList.add("error");
