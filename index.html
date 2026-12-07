@@ -160,34 +160,28 @@
 
       .category-link:hover { color: #9bd0ff; text-decoration: underline; }
       .category-link:focus-visible, .photo-button:focus-visible,
-      dialog button:focus-visible, .category-all-link:focus-visible, .all-posts-card:focus-visible {
+      dialog button:focus-visible, .category-all-link:focus-visible, .all-posts-button:focus-visible {
         outline: 3px solid #70cba1;
         outline-offset: 2px;
       }
 
-      .all-posts-card {
-        display: flex;
-        min-height: 180px;
-        flex-direction: column;
-        justify-content: center;
-        gap: 8px;
-        padding: 20px;
-        border: 1px solid rgb(255 255 255 / 22%);
-        border-radius: 12px;
-        background: linear-gradient(145deg, rgb(21 89 153 / 32%), rgb(255 255 255 / 7%));
+      .archive-action { margin-bottom: 22px; }
+      .all-posts-button {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        padding: 10px 17px;
+        border: 1px solid rgb(255 255 255 / 35%);
+        border-radius: 999px;
+        background: #155799;
         color: #fff;
-        text-decoration: none;
-        transition: border-color .15s, background .15s;
+        cursor: pointer;
+        font: inherit;
+        font-weight: 700;
+        transition: background .15s, border-color .15s;
       }
 
-      .all-posts-card:hover {
-        border-color: #77d6a5;
-        background: linear-gradient(145deg, rgb(21 89 153 / 45%), rgb(255 255 255 / 10%));
-      }
-
-      .all-posts-card strong { font-size: 1.3rem; }
-      .all-posts-card span { color: #c5d0d9; font-size: .9rem; }
-      .all-posts-card .all-posts-direction { color: #77d6a5; font-weight: 700; }
+      .all-posts-button:hover { border-color: #77d6a5; background: #1d6db3; }
 
       .entry {
         overflow: hidden;
@@ -375,7 +369,12 @@
     </header>
 
     <main>
-      <section aria-label="Build log categories and archive">
+      <div class="archive-action">
+        <button id="all-posts-button" class="all-posts-button" type="button">
+          All posts <span aria-hidden="true">→</span>
+        </button>
+      </div>
+      <section aria-label="Build log categories">
         <div id="status" class="loading" role="status">Loading the build log…</div>
         <div id="categories" class="category-sections"></div>
       </section>
@@ -628,21 +627,6 @@
         return article;
       }
 
-      function createAllPostsCard() {
-        const card = document.createElement("a");
-        card.className = "all-posts-card";
-        card.href = "./category.html?view=all";
-        const title = document.createElement("strong");
-        title.textContent = "All posts";
-        const description = document.createElement("span");
-        description.textContent = `Browse all ${allEntries.length.toLocaleString()} build-log entries.`;
-        const direction = document.createElement("span");
-        direction.className = "all-posts-direction";
-        direction.textContent = "Sorted by date · newest first";
-        card.append(title, description, direction);
-        return card;
-      }
-
       function renderCategoryPreviews(categories) {
         const orderedCategories = categories.slice().sort((a, b) => (a.sortOrder ?? 0) - (b.sortOrder ?? 0));
         const sections = orderedCategories.map((item, index) => {
@@ -687,7 +671,7 @@
           section.append(allLink);
           return section;
         });
-        categoriesContainer.replaceChildren(createAllPostsCard(), ...sections);
+        categoriesContainer.replaceChildren(...sections);
       }
 
       async function loadBuildLog() {
@@ -729,6 +713,9 @@
       }
 
       document.querySelector("#close-photo").addEventListener("click", () => photoDialog.close());
+      document.querySelector("#all-posts-button").addEventListener("click", () => {
+        window.location.assign("./category.html?view=all");
+      });
       photoDialog.addEventListener("click", (event) => {
         if (event.target === photoDialog) photoDialog.close();
       });
