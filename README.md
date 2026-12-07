@@ -1,15 +1,16 @@
 # N917AJBuildLog
 
 Static website for browsing the N917AJ aircraft build log. The home page shows
-the latest post from each category; each category links to its own post list in
-`category.html`. The site loads entries and categories from `logs/logs.json` and
-`logs/categories.json`, and uses the photo paths stored in the log data. The home
-page shows the contributors from `logs/contributors.json`, total build hours, and
-logged hours for each category. It also links to `documents.html`, which lists
-reference PDFs from `logs/documents.json` and links to the separate Van's Plans
-page. Van's plan PDFs are listed in `logs/Documents/VansPlans/plans.json` alongside
-their files. Posts can also include optional `videos` arrays; video files belong
-in `logs/Videos/`.
+the latest post from each category by default, with keyword search and an
+all-post date view that can be sorted newest-to-oldest or oldest-to-newest. Each
+category links to its own post list in `category.html`. The site loads entries
+and categories from `logs/logs.json` and `logs/categories.json`, and uses the
+photo paths stored in the log data. The home page shows the contributors from
+`logs/contributors.json`, total build hours, and logged hours for each category.
+It also links to `documents.html`, which lists reference PDFs from
+`logs/documents.json` and links to the separate Van's Plans page. Van's plan PDFs
+are listed in `logs/Documents/VansPlans/plans.json` alongside their files. Posts
+can also include optional `videos` arrays; video files belong in `logs/Videos/`.
 
 Open the site from a local web server so the browser can fetch the JSON files.
 For example, with Python installed:
