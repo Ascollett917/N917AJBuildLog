@@ -1,11 +1,18 @@
 [
   {
     "assets" : [
+      {
+        "annotations" : [
 
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Interior%20Finishes%20\/861F6927-2A27-49AD-BB5D-6B6DE386CAD6.jpg",
+        "id" : "861F6927-2A27-49AD-BB5D-6B6DE386CAD6"
+      }
     ],
-    "category" : "No Category",
-    "created" : "2026-12-03T21:53:16Z",
-    "id" : "C3C69104-75BE-46C7-B18C-E8261C375C77",
+    "category" : "Interior Finishes ",
+    "created" : "2027-04-28T02:46:00Z",
+    "id" : "FE07537B-FA2B-40A8-B19F-FC03B338DA94",
     "participants" : [
 
     ],
@@ -13,12 +20,49 @@
 
     ],
     "reference" : "",
-    "summary" : "",
+    "summary" : "Wrapped canopy support post in carbon fiber printed vinyl",
     "tags" : [
 
     ],
-    "timeSpent" : 0,
-    "title" : "",
+    "timeSpent" : 4500,
+    "title" : "Vinyl Wrap",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/4D4241AE-5729-404A-8625-2EDF7BDB4317.jpg",
+        "id" : "4D4241AE-5729-404A-8625-2EDF7BDB4317"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/FB55423E-773A-4524-A40F-6145A55F1547.jpg",
+        "id" : "FB55423E-773A-4524-A40F-6145A55F1547"
+      }
+    ],
+    "category" : "Electrical \/ Avionics ",
+    "created" : "2026-12-07T03:48:28Z",
+    "id" : "EE373A3C-EE25-460A-971D-0FF70FA45DF6",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Pulled wiring for firewall fwd components.  Wiring mostly for the ems such as oil, fuel and manifold pressure fuel flow and cylinder and exhaust temperatures.  Also pulled wires for servos for heat and oil cooler",
+    "tags" : [
+
+    ],
+    "timeSpent" : 9000,
+    "title" : "Wiring Thru Firewall ",
     "type" : "Work Log"
   },
   {
@@ -65,7 +109,7 @@
 
         ],
         "description" : "",
-        "filename" : "Photo Assets\/Electrical%20\/A9195231-3102-4EDD-9603-A15776FC0D36.jpg",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/A9195231-3102-4EDD-9603-A15776FC0D36.jpg",
         "id" : "A9195231-3102-4EDD-9603-A15776FC0D36"
       },
       {
@@ -73,7 +117,7 @@
 
         ],
         "description" : "",
-        "filename" : "Photo Assets\/Electrical%20\/219CC03B-0867-470F-A901-0B610DD8B713.jpg",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/219CC03B-0867-470F-A901-0B610DD8B713.jpg",
         "id" : "219CC03B-0867-470F-A901-0B610DD8B713"
       },
       {
@@ -81,11 +125,11 @@
 
         ],
         "description" : "",
-        "filename" : "Photo Assets\/Electrical%20\/5FC3FA48-3053-4D37-82D4-39BCC3D5D006.jpg",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/5FC3FA48-3053-4D37-82D4-39BCC3D5D006.jpg",
         "id" : "5FC3FA48-3053-4D37-82D4-39BCC3D5D006"
       }
     ],
-    "category" : "Electrical ",
+    "category" : "Electrical \/ Avionics ",
     "created" : "2026-11-24T15:21:00Z",
     "id" : "9DF6B8D5-75D5-485E-A892-6A6206F704AB",
     "participants" : [
@@ -996,6 +1040,4147 @@
 
         ],
         "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/B78EE233-EC58-4A21-BE93-2F91A2A7E1FE.jpg",
+        "id" : "B78EE233-EC58-4A21-BE93-2F91A2A7E1FE"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/C6439CC8-3B2F-406E-8EA9-2C0B5F2A9617.jpg",
+        "id" : "C6439CC8-3B2F-406E-8EA9-2C0B5F2A9617"
+      }
+    ],
+    "category" : "Finish Kit",
+    "created" : "2025-07-13T03:07:00Z",
+    "id" : "2AE6AD3E-2A61-4BC9-9709-A4B3E6DB4BD4",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Installed tunnel heater hosed using custom brackets and the aerosport diverter for the fuel valve.  Attached to flanges per plans",
+    "tags" : [
+
+    ],
+    "timeSpent" : 20700,
+    "title" : "Heater Hoses",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/C55EDDEC-216A-4D25-AE5C-D65344401214.jpg",
+        "id" : "C55EDDEC-216A-4D25-AE5C-D65344401214"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/4F399DB7-AD76-417E-A368-C029C97DF9B8.jpg",
+        "id" : "4F399DB7-AD76-417E-A368-C029C97DF9B8"
+      }
+    ],
+    "category" : "Finish Kit",
+    "created" : "2025-07-09T03:05:00Z",
+    "id" : "93B0849D-A858-4573-8764-9A784BFBC246",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "",
+    "tags" : [
+
+    ],
+    "timeSpent" : 18000,
+    "title" : "Main* Gear Jack Point",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/65D39F37-B914-40BD-81EB-52C8E597A828.jpg",
+        "id" : "65D39F37-B914-40BD-81EB-52C8E597A828"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/B1AAC37E-3E28-4310-8DB0-170068F7C7DC.jpg",
+        "id" : "B1AAC37E-3E28-4310-8DB0-170068F7C7DC"
+      }
+    ],
+    "category" : "Finish Kit",
+    "created" : "2025-06-29T03:02:00Z",
+    "id" : "F388C744-8A70-4F3B-81C9-F23B54557B8A",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Fit wind screen to cabin top to check fit",
+    "tags" : [
+
+    ],
+    "timeSpent" : 10800,
+    "title" : "Checking Wind Screen Fit",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/873BBDD4-03A8-4832-9FC7-FE5A65DCFA7D.jpg",
+        "id" : "873BBDD4-03A8-4832-9FC7-FE5A65DCFA7D"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/A464CF77-5548-458F-963B-189A5BBD0FFD.jpg",
+        "id" : "A464CF77-5548-458F-963B-189A5BBD0FFD"
+      }
+    ],
+    "category" : "Electrical \/ Avionics ",
+    "created" : "2025-06-22T02:57:00Z",
+    "id" : "80D1F5F5-923C-4028-BE25-4A9001EAF0D7",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Drilled a hole pattern to Attatch defrost fans to fwd fuselage ",
+    "tags" : [
+
+    ],
+    "timeSpent" : 15300,
+    "title" : "Cooling\/ Defrost Fans",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Empennage%20\/64A160A5-E1FD-48E6-81C9-FF215A4A95B8.jpg",
+        "id" : "64A160A5-E1FD-48E6-81C9-FF215A4A95B8"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Empennage%20\/0ACA797C-78B7-4071-AE38-9BF13DB4A374.jpg",
+        "id" : "0ACA797C-78B7-4071-AE38-9BF13DB4A374"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Empennage%20\/EAAD96AE-13D3-4F9D-8C94-FFFA4B22E2CD.jpg",
+        "id" : "EAAD96AE-13D3-4F9D-8C94-FFFA4B22E2CD"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Empennage%20\/091D54D4-1147-425E-9A18-522B64F27AA1.jpg",
+        "id" : "091D54D4-1147-425E-9A18-522B64F27AA1"
+      }
+    ],
+    "category" : "Empennage ",
+    "created" : "2025-06-01T02:52:00Z",
+    "id" : "5AA863D8-3B85-45EA-8640-796307E60C04",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "Section 12",
+    "summary" : "Attached rudder fairing to rudder. Added nutplates and used #6 screws",
+    "tags" : [
+
+    ],
+    "timeSpent" : 19800,
+    "title" : "Rudder Fairing ",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/60C7AD07-2B8D-4971-B325-C849D03AE46D.jpg",
+        "id" : "60C7AD07-2B8D-4971-B325-C849D03AE46D"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/0C2F7EE1-2F92-4BC6-91EF-15D8F611DB61.jpg",
+        "id" : "0C2F7EE1-2F92-4BC6-91EF-15D8F611DB61"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/76C9A901-6A3F-4B5F-B704-8F923E8B8EC5.jpg",
+        "id" : "76C9A901-6A3F-4B5F-B704-8F923E8B8EC5"
+      }
+    ],
+    "category" : "Electrical \/ Avionics ",
+    "created" : "2025-04-27T02:44:00Z",
+    "id" : "F60A4789-3103-471C-9F19-E19170E7DA7B",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Assembled grips onto control sticks per plans",
+    "tags" : [
+
+    ],
+    "timeSpent" : 12600,
+    "title" : "Control Sticks ",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/B554142C-CD46-423D-ACCF-3A8513532F01.jpg",
+        "id" : "B554142C-CD46-423D-ACCF-3A8513532F01"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/84C82990-6476-443A-B1BB-C264DBC0748A.jpg",
+        "id" : "84C82990-6476-443A-B1BB-C264DBC0748A"
+      }
+    ],
+    "category" : "Electrical \/ Avionics ",
+    "created" : "2025-04-25T02:39:00Z",
+    "id" : "5914BFD0-A9D4-4BAB-89A8-60FBB9081D28",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "",
+    "tags" : [
+
+    ],
+    "timeSpent" : 3600,
+    "title" : "Nav Lights",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Fuselage\/4ACEBF75-7A6F-4D9F-B55B-AB05FB77AD4B.jpg",
+        "id" : "4ACEBF75-7A6F-4D9F-B55B-AB05FB77AD4B"
+      }
+    ],
+    "category" : "Fuselage",
+    "created" : "2025-04-10T02:38:00Z",
+    "id" : "10E3A54C-E59D-47EE-970A-A1CB89BBD4FF",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Installed post per plans",
+    "tags" : [
+
+    ],
+    "timeSpent" : 5400,
+    "title" : "Canopy Center Post",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/98F09A2B-6462-447A-835E-4DA299E6BC84.jpg",
+        "id" : "98F09A2B-6462-447A-835E-4DA299E6BC84"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/989A5273-0A6B-4C26-A7E9-A6BD6E644BA5.jpg",
+        "id" : "989A5273-0A6B-4C26-A7E9-A6BD6E644BA5"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/47B20DB7-F451-4E1C-9E62-61F72D980E11.jpg",
+        "id" : "47B20DB7-F451-4E1C-9E62-61F72D980E11"
+      }
+    ],
+    "category" : "Electrical \/ Avionics ",
+    "created" : "2025-04-10T02:26:00Z",
+    "id" : "D1B45E98-D3FD-4D61-BCED-1FB73910CFB9",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Organizing wires behind panel installed pfd and turned power on for first time.",
+    "tags" : [
+
+    ],
+    "timeSpent" : 18000,
+    "title" : "Wire Management",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+
+    ],
+    "category" : "Fuselage",
+    "created" : "2025-04-01T02:25:00Z",
+    "id" : "032A8144-E818-49A3-A92D-DD8692DE0F98",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Riveted the upper fwd fuselage per plans",
+    "tags" : [
+
+    ],
+    "timeSpent" : 9900,
+    "title" : "Upper Fwd Fuse",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Empennage%20\/B9BE13CB-FCFF-4AEE-A9D3-1EFDD081303E.jpg",
+        "id" : "B9BE13CB-FCFF-4AEE-A9D3-1EFDD081303E"
+      }
+    ],
+    "category" : "Empennage ",
+    "created" : "2025-04-01T02:23:00Z",
+    "id" : "766EC24E-776B-44C4-83C1-31ADAD8F750C",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Riveted fwd Tailcone top skin per plans",
+    "tags" : [
+
+    ],
+    "timeSpent" : 12600,
+    "title" : "Last Tail Cone Skin",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/DF9CB753-5BC2-4322-BC78-3B27D9ED6945.jpg",
+        "id" : "DF9CB753-5BC2-4322-BC78-3B27D9ED6945"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/543D6D87-4B12-4D3E-9370-D8AD5ADE14B8.jpg",
+        "id" : "543D6D87-4B12-4D3E-9370-D8AD5ADE14B8"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/B30529E5-D8F2-441B-80BD-26885E305D42.jpg",
+        "id" : "B30529E5-D8F2-441B-80BD-26885E305D42"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/167586B5-9803-4C44-BA96-A829B9FFD82B.jpg",
+        "id" : "167586B5-9803-4C44-BA96-A829B9FFD82B"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/2E41E507-7D5B-49F5-9165-C9956BDAA986.jpg",
+        "id" : "2E41E507-7D5B-49F5-9165-C9956BDAA986"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/04FCFF75-C804-4E04-94DB-DCCD553D739B.jpg",
+        "id" : "04FCFF75-C804-4E04-94DB-DCCD553D739B"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/9003240B-F908-4292-BE9F-8B1B73F1DDCE.jpg",
+        "id" : "9003240B-F908-4292-BE9F-8B1B73F1DDCE"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/31442AF2-668B-41F9-9B27-AA1A6F8E341B.jpg",
+        "id" : "31442AF2-668B-41F9-9B27-AA1A6F8E341B"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/1B556E70-3777-43D6-8953-DB622A80C07B.jpg",
+        "id" : "1B556E70-3777-43D6-8953-DB622A80C07B"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/F401CF30-5144-4F1A-9ACF-706A8BDF1CCA.jpg",
+        "id" : "F401CF30-5144-4F1A-9ACF-706A8BDF1CCA"
+      }
+    ],
+    "category" : "Electrical \/ Avionics ",
+    "created" : "2025-02-17T01:16:00Z",
+    "id" : "8F31A5FD-92A5-463D-A205-AE266D1DCCEC",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Installed relays per plans.  Attached lugs to wire ends and completed wiring for starter and battery.  Ran dedicated power from battery relay for emags per plans and install manuals",
+    "tags" : [
+
+    ],
+    "timeSpent" : 25200,
+    "title" : "Battery And Starter Relays And Other Electric Components ",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Interior%20Finishes%20\/97DF8C94-7F8C-4965-899A-56D8B025556A.jpg",
+        "id" : "97DF8C94-7F8C-4965-899A-56D8B025556A"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Interior%20Finishes%20\/2544C97F-CE62-4DA8-B5BA-7BB645E0C6E7.jpg",
+        "id" : "2544C97F-CE62-4DA8-B5BA-7BB645E0C6E7"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Interior%20Finishes%20\/1BA1EEBD-C0DC-4F6D-BF0B-FE15FE14BFAB.jpg",
+        "id" : "1BA1EEBD-C0DC-4F6D-BF0B-FE15FE14BFAB"
+      }
+    ],
+    "category" : "Interior Finishes ",
+    "created" : "2025-01-07T01:11:00Z",
+    "id" : "782E3194-5819-4A24-A049-73F2620FB1CE",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Fabricated bracket for lower corners of panel support ",
+    "tags" : [
+
+    ],
+    "timeSpent" : 14400,
+    "title" : "Panel Attachments ",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Interior%20Finishes%20\/A8158046-EB16-45B9-91C1-ABCF63A20041.jpg",
+        "id" : "A8158046-EB16-45B9-91C1-ABCF63A20041"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Interior%20Finishes%20\/BA632BBC-4BA2-42A1-AD27-766711EBBF31.jpg",
+        "id" : "BA632BBC-4BA2-42A1-AD27-766711EBBF31"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Interior%20Finishes%20\/E98B270E-7F63-4DED-A41B-5449A66F9E9B.jpg",
+        "id" : "E98B270E-7F63-4DED-A41B-5449A66F9E9B"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Interior%20Finishes%20\/0B58D686-C0D7-4D2E-AA64-689D8E56B6DD.jpg",
+        "id" : "0B58D686-C0D7-4D2E-AA64-689D8E56B6DD"
+      }
+    ],
+    "category" : "Interior Finishes ",
+    "created" : "2024-12-27T01:08:00Z",
+    "id" : "33BE416D-6AB5-4244-B94A-91E6D0AEE797",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Made necessary relief cuts in panel structure for avionic panels to attach ",
+    "tags" : [
+
+    ],
+    "timeSpent" : 14400,
+    "title" : "Aerosport 310 Panel ",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/F9BA4B87-2496-401C-BF92-671D5DAE8FE4.jpg",
+        "id" : "F9BA4B87-2496-401C-BF92-671D5DAE8FE4"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/64179E04-0F33-4058-AB78-1BE01A5270FB.jpg",
+        "id" : "64179E04-0F33-4058-AB78-1BE01A5270FB"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/7E5390DD-41AE-4746-92F5-1055AED0009A.jpg",
+        "id" : "7E5390DD-41AE-4746-92F5-1055AED0009A"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/3189FC0B-B736-42DD-B895-7D22CD6525EF.jpg",
+        "id" : "3189FC0B-B736-42DD-B895-7D22CD6525EF"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/162775E4-1920-4CA7-8D91-921C0538B708.jpg",
+        "id" : "162775E4-1920-4CA7-8D91-921C0538B708"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/4FD35F82-7673-4075-AC34-96E1E5B77272.jpg",
+        "id" : "4FD35F82-7673-4075-AC34-96E1E5B77272"
+      }
+    ],
+    "category" : "Electrical \/ Avionics ",
+    "created" : "2024-12-27T01:05:00Z",
+    "id" : "3CCE1E43-30AC-4711-812E-173C5951AD75",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Installed bracket on ifd tray to support the audio panel a network switch.",
+    "tags" : [
+
+    ],
+    "timeSpent" : 14400,
+    "title" : "Remote Audio Panel Bracket ",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/77D19F10-3CCE-467A-A96F-D49C3124B63C.jpg",
+        "id" : "77D19F10-3CCE-467A-A96F-D49C3124B63C"
+      }
+    ],
+    "category" : "Finish Kit",
+    "created" : "2024-11-06T01:01:00Z",
+    "id" : "77774C24-A77F-4C39-9167-CFEBDB66CB65",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Temporarily installed seat per plans and modified seat track for easier seat removal",
+    "tags" : [
+
+    ],
+    "timeSpent" : 15300,
+    "title" : "Temporarily Installed Seat",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/78642A83-5287-4E5A-A4AE-B7C414629DF7.jpg",
+        "id" : "78642A83-5287-4E5A-A4AE-B7C414629DF7"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/CD003ED5-38AA-47CE-8079-3DAC3DA05EF8.jpg",
+        "id" : "CD003ED5-38AA-47CE-8079-3DAC3DA05EF8"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/ED86560E-2935-4108-94D9-7211FF245876.jpg",
+        "id" : "ED86560E-2935-4108-94D9-7211FF245876"
+      }
+    ],
+    "category" : "Finish Kit",
+    "created" : "2024-11-05T00:59:00Z",
+    "id" : "472CF8FF-4904-4C8B-A23E-7DB0CB503787",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "Section 49",
+    "summary" : "Assembled seat backs and attached to seat pans per plans",
+    "tags" : [
+
+    ],
+    "timeSpent" : 21600,
+    "title" : "Finished Seats",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/FA88EBA4-51F2-49D1-B597-226A2086DA36.jpg",
+        "id" : "FA88EBA4-51F2-49D1-B597-226A2086DA36"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/8DE487F8-8AA2-4C07-A1A8-AEF59989CD19.jpg",
+        "id" : "8DE487F8-8AA2-4C07-A1A8-AEF59989CD19"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/A8ED08F6-0C4F-41FF-AB79-8A1A13599505.jpg",
+        "id" : "A8ED08F6-0C4F-41FF-AB79-8A1A13599505"
+      }
+    ],
+    "category" : "Finish Kit",
+    "created" : "2024-10-24T23:56:00Z",
+    "id" : "F93E3791-A663-4DC0-881D-CB6BFDFEC174",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "Section 49",
+    "summary" : "Assembled seat pans per plans",
+    "tags" : [
+
+    ],
+    "timeSpent" : 16200,
+    "title" : "Seat Pans",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/8CC8CB6C-22E8-4B29-B381-324AB9FBD7C2.jpg",
+        "id" : "8CC8CB6C-22E8-4B29-B381-324AB9FBD7C2"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/69E0FBB9-FDB2-4EDA-9E6A-0DA55931ED8D.jpg",
+        "id" : "69E0FBB9-FDB2-4EDA-9E6A-0DA55931ED8D"
+      }
+    ],
+    "category" : "Electrical \/ Avionics ",
+    "created" : "2024-10-23T23:53:00Z",
+    "id" : "B6B6E3D8-9EA6-4BC9-B763-067487236F3C",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Drilled holes and installed rivnuts to secure components to sub panel",
+    "tags" : [
+
+    ],
+    "timeSpent" : 14400,
+    "title" : "Mounted Avionics ",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/8BDBDB45-BC39-4D67-B3C5-0298F2A5105B.jpg",
+        "id" : "8BDBDB45-BC39-4D67-B3C5-0298F2A5105B"
+      }
+    ],
+    "category" : "Electrical \/ Avionics ",
+    "created" : "2024-10-21T23:50:00Z",
+    "id" : "B09030E8-8440-4FEA-88AD-48CBA6276772",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Match drilled and tapped holes for screws",
+    "tags" : [
+
+    ],
+    "timeSpent" : 4500,
+    "title" : "Attached Tray To  Bracket",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/9509D2B5-5010-47B8-B6C8-A2F752776133.jpg",
+        "id" : "9509D2B5-5010-47B8-B6C8-A2F752776133"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/4A990B3C-A92C-4176-9B4E-4521B3169E2D.jpg",
+        "id" : "4A990B3C-A92C-4176-9B4E-4521B3169E2D"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/C6EEFD52-EB9E-478B-944D-4A30E03E56B9.jpg",
+        "id" : "C6EEFD52-EB9E-478B-944D-4A30E03E56B9"
+      }
+    ],
+    "category" : "Electrical \/ Avionics ",
+    "created" : "2024-10-17T23:48:00Z",
+    "id" : "9CF23E4B-DF61-4602-ACCF-287CA51CF60B",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Cut and attached support brackets for the Avidyne IFD tray",
+    "tags" : [
+
+    ],
+    "timeSpent" : 10800,
+    "title" : "Ifd Tray Brackets ",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/DC16DEAF-8BB8-4E64-B8CF-3B45B173F157.jpg",
+        "id" : "DC16DEAF-8BB8-4E64-B8CF-3B45B173F157"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/7E97130D-DA5F-4F88-BAA9-15DD707BE877.jpg",
+        "id" : "7E97130D-DA5F-4F88-BAA9-15DD707BE877"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/7A5DD30A-4402-4304-B5B8-ABCB9C6DB7C6.jpg",
+        "id" : "7A5DD30A-4402-4304-B5B8-ABCB9C6DB7C6"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/2AF24EDC-4758-4717-AF5B-0F6C679A4251.jpg",
+        "id" : "2AF24EDC-4758-4717-AF5B-0F6C679A4251"
+      }
+    ],
+    "category" : "Electrical \/ Avionics ",
+    "created" : "2024-10-04T23:46:00Z",
+    "id" : "ECDD45C7-EECC-4AFF-AF49-155EC8B8B506",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Working on best layout for individual components os sub panel",
+    "tags" : [
+
+    ],
+    "timeSpent" : 11700,
+    "title" : "Avionics ",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Wings\/690DCA01-8898-4247-8C1B-4E86478A5424.jpg",
+        "id" : "690DCA01-8898-4247-8C1B-4E86478A5424"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Wings\/18AF7580-4B01-4FEF-99BD-9C321DCCC5C7.jpg",
+        "id" : "18AF7580-4B01-4FEF-99BD-9C321DCCC5C7"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Wings\/A3A8E9FA-71F9-4F8B-BFDE-601979AF1BBD.jpg",
+        "id" : "A3A8E9FA-71F9-4F8B-BFDE-601979AF1BBD"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Wings\/CA901FD8-1694-452A-9630-12C40DB23E2E.jpg",
+        "id" : "CA901FD8-1694-452A-9630-12C40DB23E2E"
+      }
+    ],
+    "category" : "Wings",
+    "created" : "2024-08-24T19:55:00Z",
+    "id" : "1345305D-E269-4DDE-AF1C-79E03503060A",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "Section 44",
+    "summary" : "Installed stiffeners and match drilled upper wing transitions per plans.  Built fuel vent line per plans",
+    "tags" : [
+
+    ],
+    "timeSpent" : 22500,
+    "title" : "Upper Wing Transition ",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Wings\/6671AF02-3726-4803-B726-AA21BAF6D273.jpg",
+        "id" : "6671AF02-3726-4803-B726-AA21BAF6D273"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Wings\/C4DCD292-78E2-43D5-B883-12D5362CB1E3.jpg",
+        "id" : "C4DCD292-78E2-43D5-B883-12D5362CB1E3"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Wings\/CF5FF095-4D50-43FB-AB45-AAD7F043EB1F.jpg",
+        "id" : "CF5FF095-4D50-43FB-AB45-AAD7F043EB1F"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Wings\/7A2749B3-1BCB-4084-855D-B72F09D0F06D.jpg",
+        "id" : "7A2749B3-1BCB-4084-855D-B72F09D0F06D"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Wings\/26739562-210F-4BC3-BA59-08A23274D96D.jpg",
+        "id" : "26739562-210F-4BC3-BA59-08A23274D96D"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Wings\/6662E4AF-31C1-4A7A-AC89-749B76A43EAF.jpg",
+        "id" : "6662E4AF-31C1-4A7A-AC89-749B76A43EAF"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Wings\/B51B3FA6-CFC4-4707-A7C6-C5DD559002CA.jpg",
+        "id" : "B51B3FA6-CFC4-4707-A7C6-C5DD559002CA"
+      }
+    ],
+    "category" : "Wings",
+    "created" : "2024-07-27T19:50:00Z",
+    "id" : "754C3A4B-37C1-41E4-A769-3DDF2CB3A3BD",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Match drilled and installed rear bolt through spar per plans.  Attached lower wing faring piece per plans.  Attached flaps to check clearance against fuselage ",
+    "tags" : [
+
+    ],
+    "timeSpent" : 21600,
+    "title" : "Rear Spat Attached Bolt And Wing Transitions",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Wings\/66300CB2-74F1-422C-A4D6-01696F8DF793.jpg",
+        "id" : "66300CB2-74F1-422C-A4D6-01696F8DF793"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Wings\/702A6A9B-B9CB-4CBA-891F-C3BA4560D1DA.jpg",
+        "id" : "702A6A9B-B9CB-4CBA-891F-C3BA4560D1DA"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Wings\/0692035D-1583-4497-82FC-EA02EC3AC8B8.jpg",
+        "id" : "0692035D-1583-4497-82FC-EA02EC3AC8B8"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Wings\/AE8C0B07-FF9F-4621-A8B5-7EB7025CD952.jpg",
+        "id" : "AE8C0B07-FF9F-4621-A8B5-7EB7025CD952"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Wings\/638AF3A7-D2AF-47D4-98E9-018685292085.jpg",
+        "id" : "638AF3A7-D2AF-47D4-98E9-018685292085"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Wings\/FF3AA71E-D829-4670-BB1C-2DD5416F2E91.jpg",
+        "id" : "FF3AA71E-D829-4670-BB1C-2DD5416F2E91"
+      }
+    ],
+    "category" : "Wings",
+    "created" : "2024-07-19T19:44:00Z",
+    "id" : "D2A635BE-AB11-4414-9661-F61FA71F85ED",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "Section 44",
+    "summary" : "First attachment of wings to fuselage using drift pins instead of final bolts to allow for disassembly per plans",
+    "tags" : [
+
+    ],
+    "timeSpent" : 25200,
+    "title" : "Wing Attachments ",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Empennage%20\/A85D5314-3F49-4740-ACAF-CA137BD42545.jpg",
+        "id" : "A85D5314-3F49-4740-ACAF-CA137BD42545"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Empennage%20\/130782D2-BE5B-4163-8DB5-778C45467DEE.jpg",
+        "id" : "130782D2-BE5B-4163-8DB5-778C45467DEE"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Empennage%20\/51F9E565-BB37-4504-9DCC-24DBAA88A2FE.jpg",
+        "id" : "51F9E565-BB37-4504-9DCC-24DBAA88A2FE"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Empennage%20\/C40C2E59-AC8D-4902-B18A-BF6DE3292E99.jpg",
+        "id" : "C40C2E59-AC8D-4902-B18A-BF6DE3292E99"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Empennage%20\/C17DCCE9-379D-4500-A817-F19F9062914B.jpg",
+        "id" : "C17DCCE9-379D-4500-A817-F19F9062914B"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Empennage%20\/F809DDB9-324C-4694-A574-1E03FE31170D.jpg",
+        "id" : "F809DDB9-324C-4694-A574-1E03FE31170D"
+      }
+    ],
+    "category" : "Empennage ",
+    "created" : "2024-07-06T19:40:00Z",
+    "id" : "36A69388-2C12-412D-931B-4FC3E27D5642",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Attached tail feathers per plans temporarily for fairing match drilling per plans.",
+    "tags" : [
+
+    ],
+    "timeSpent" : 24300,
+    "title" : "Empennage Fairing ",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Wings\/F32774B3-D300-414C-8D71-C0055CE6493F.jpg",
+        "id" : "F32774B3-D300-414C-8D71-C0055CE6493F"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Wings\/50159F3D-8DAA-4A9E-939B-496C8A11797B.jpg",
+        "id" : "50159F3D-8DAA-4A9E-939B-496C8A11797B"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Wings\/23BF1845-9AB0-4DEB-ACE2-5CFBD31700F2.jpg",
+        "id" : "23BF1845-9AB0-4DEB-ACE2-5CFBD31700F2"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Wings\/F3B7701B-1EA3-4013-96E5-90C8C098DF47.jpg",
+        "id" : "F3B7701B-1EA3-4013-96E5-90C8C098DF47"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Wings\/57FDA576-0640-426B-B052-28172F098408.jpg",
+        "id" : "57FDA576-0640-426B-B052-28172F098408"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Wings\/B9E895FC-E14F-4D65-879E-CA7F4E81503A.jpg",
+        "id" : "B9E895FC-E14F-4D65-879E-CA7F4E81503A"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Wings\/6E52CCE8-F4A2-4D1D-929A-60516A56F1D9.jpg",
+        "id" : "6E52CCE8-F4A2-4D1D-929A-60516A56F1D9"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Wings\/3F6CDBAC-D199-4211-A720-DBD8EAC7A068.jpg",
+        "id" : "3F6CDBAC-D199-4211-A720-DBD8EAC7A068"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Wings\/722BD96A-F890-4AEB-AAE0-2777A4C6AA88.jpg",
+        "id" : "722BD96A-F890-4AEB-AAE0-2777A4C6AA88"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Wings\/FD56AEAD-EDD1-43A4-AF6F-4B7AF8336934.jpg",
+        "id" : "FD56AEAD-EDD1-43A4-AF6F-4B7AF8336934"
+      }
+    ],
+    "category" : "Wings",
+    "created" : "2024-06-17T19:31:00Z",
+    "id" : "04DEA5AB-A0B7-4BAA-A21A-C5B5D0E5988E",
+    "participants" : [
+      {
+        "contactIdentifier" : "0C357FAE-8642-4C43-81CA-7D6EF406C8E0",
+        "filename" : "Contacts\/0C357FAE-8642-4C43-81CA-7D6EF406C8E0.jpg",
+        "id" : "F1344906-3791-49DA-BCCB-5002A74A5614",
+        "isMainBuilder" : true,
+        "name" : "Adam Collett",
+        "timeSpent" : 0
+      },
+      {
+        "contactIdentifier" : "602B63BB-27AE-4047-BACA-2684D78145EB",
+        "filename" : "Contacts\/602B63BB-27AE-4047-BACA-2684D78145EB.jpg",
+        "id" : "BC73289E-49E7-4FF8-838F-12C6018C18A6",
+        "isMainBuilder" : false,
+        "name" : "Zach Collett",
+        "timeSpent" : 0
+      }
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Riveted skins per plans.",
+    "tags" : [
+
+    ],
+    "timeSpent" : 36000,
+    "title" : "Bottom Skin Riveting Begins",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/7CF2CC4B-42E4-49AA-9A01-D6EF5FD33BB5.jpg",
+        "id" : "7CF2CC4B-42E4-49AA-9A01-D6EF5FD33BB5"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/058768F7-D4E1-454A-B0A4-FFA2CC46B4A7.jpg",
+        "id" : "058768F7-D4E1-454A-B0A4-FFA2CC46B4A7"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/696A6278-A3C8-4683-A71E-72FC4AF509E0.jpg",
+        "id" : "696A6278-A3C8-4683-A71E-72FC4AF509E0"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/222D8B57-386C-4FC6-BC36-D4069271B24F.jpg",
+        "id" : "222D8B57-386C-4FC6-BC36-D4069271B24F"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/E93E9F69-DDE9-4B5A-B248-C96DDE8BBAD5.jpg",
+        "id" : "E93E9F69-DDE9-4B5A-B248-C96DDE8BBAD5"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/23A61C0F-0173-4C57-8841-722F65005CCB.jpg",
+        "id" : "23A61C0F-0173-4C57-8841-722F65005CCB"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/545E33C4-C7F1-4A8B-8674-BF1CDA88B0DC.jpg",
+        "id" : "545E33C4-C7F1-4A8B-8674-BF1CDA88B0DC"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/CB41C2AB-A05C-41BE-9AC3-800081A4B712.jpg",
+        "id" : "CB41C2AB-A05C-41BE-9AC3-800081A4B712"
+      }
+    ],
+    "category" : "Electrical \/ Avionics ",
+    "created" : "2024-06-01T19:26:00Z",
+    "id" : "520108BB-AA91-43C5-9337-6AF0FBBA2A90",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Found wiring harness were missing twisted pairs for the servo wires.  So needed to pull harness twist wires and reinstall.",
+    "tags" : [
+
+    ],
+    "timeSpent" : 0,
+    "title" : "Twisted Wire",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/ABA94C07-F9F1-4BA5-9D86-BD6883645B28.jpg",
+        "id" : "ABA94C07-F9F1-4BA5-9D86-BD6883645B28"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/CC11FC31-916F-4A17-A677-E14BC482DC68.jpg",
+        "id" : "CC11FC31-916F-4A17-A677-E14BC482DC68"
+      }
+    ],
+    "category" : "Electrical \/ Avionics ",
+    "created" : "2024-05-30T19:05:00Z",
+    "id" : "43BE9FBE-5DDD-46EC-A477-94AB5D445CE7",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Installed roll servo in right wing",
+    "tags" : [
+
+    ],
+    "timeSpent" : 11700,
+    "title" : "Roll Servo",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/8C36F352-8226-48AC-A86C-667A23CBBC3D.jpg",
+        "id" : "8C36F352-8226-48AC-A86C-667A23CBBC3D"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/AAB7F8B8-4E23-40EB-B8CF-4D726CF16645.jpg",
+        "id" : "AAB7F8B8-4E23-40EB-B8CF-4D726CF16645"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/C2C5274A-ED66-41C1-8384-D053CDD88B3B.jpg",
+        "id" : "C2C5274A-ED66-41C1-8384-D053CDD88B3B"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/EB58EFA9-FE26-49E5-AEE4-F91561E811A7.jpg",
+        "id" : "EB58EFA9-FE26-49E5-AEE4-F91561E811A7"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/871348B5-26CB-4C52-9C7F-DA1EEC262886.jpg",
+        "id" : "871348B5-26CB-4C52-9C7F-DA1EEC262886"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/E34909F6-73C3-4ED5-9CCC-CCD3FF99E9F5.jpg",
+        "id" : "E34909F6-73C3-4ED5-9CCC-CCD3FF99E9F5"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/D300E57F-3F3E-4CE9-AA2D-192CA2A3410B.jpg",
+        "id" : "D300E57F-3F3E-4CE9-AA2D-192CA2A3410B"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/22C0CDDE-BC3E-482B-93EB-E82B1D0C2BF5.jpg",
+        "id" : "22C0CDDE-BC3E-482B-93EB-E82B1D0C2BF5"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/D953EEE8-E80E-492E-8267-58F16E856C7A.jpg",
+        "id" : "D953EEE8-E80E-492E-8267-58F16E856C7A"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/4E9B5508-B29B-4F8F-A1C5-E83FDC3788D8.jpg",
+        "id" : "4E9B5508-B29B-4F8F-A1C5-E83FDC3788D8"
+      }
+    ],
+    "category" : "Electrical \/ Avionics ",
+    "created" : "2024-05-22T19:02:00Z",
+    "id" : "770E755C-D976-48A5-B740-995EA6AE955D",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Electrical harnesses from advanced flight systems.  Soldering elt plug, building dsub for servo and pulling wiring harness for Tailcone and wings.",
+    "tags" : [
+
+    ],
+    "timeSpent" : 26100,
+    "title" : "Electrical Harnesses ",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Workspaces%20\/155C3187-C241-4632-AF06-81D4C6E33AC5.jpg",
+        "id" : "155C3187-C241-4632-AF06-81D4C6E33AC5"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Workspaces%20\/A61B3290-D065-4A3A-97FC-44577FFDB7E5.jpg",
+        "id" : "A61B3290-D065-4A3A-97FC-44577FFDB7E5"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Workspaces%20\/B36F8D44-5771-45CB-B6B4-9D850D9B1F66.jpg",
+        "id" : "B36F8D44-5771-45CB-B6B4-9D850D9B1F66"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Workspaces%20\/749E9EF3-1C79-46E1-AB83-CA882681DE28.jpg",
+        "id" : "749E9EF3-1C79-46E1-AB83-CA882681DE28"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Workspaces%20\/07B2DA90-3B21-4B5B-981A-9FC270FDE224.jpg",
+        "id" : "07B2DA90-3B21-4B5B-981A-9FC270FDE224"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Workspaces%20\/E2778D80-F5E3-49D2-9F2E-078DB1737DFC.jpg",
+        "id" : "E2778D80-F5E3-49D2-9F2E-078DB1737DFC"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Workspaces%20\/53327431-5DB1-45C0-9435-D4533FFF05CA.jpg",
+        "id" : "53327431-5DB1-45C0-9435-D4533FFF05CA"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Workspaces%20\/DC70F906-AFAA-4494-A357-DEFD5B739178.jpg",
+        "id" : "DC70F906-AFAA-4494-A357-DEFD5B739178"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Workspaces%20\/5C8AA57D-BF9C-4E2E-9BE6-C1A9DE21719B.jpg",
+        "id" : "5C8AA57D-BF9C-4E2E-9BE6-C1A9DE21719B"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Workspaces%20\/05ABED0D-5778-46B2-A3B7-F765F055224B.jpg",
+        "id" : "05ABED0D-5778-46B2-A3B7-F765F055224B"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Workspaces%20\/B090E359-78EA-40C0-9FE5-4E6D5B21D331.jpg",
+        "id" : "B090E359-78EA-40C0-9FE5-4E6D5B21D331"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Workspaces%20\/14A0B0A3-4A91-4BBF-9A5B-0E9EA4EBFDA8.jpg",
+        "id" : "14A0B0A3-4A91-4BBF-9A5B-0E9EA4EBFDA8"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Workspaces%20\/BDEA7705-3E08-4F41-83AC-4A5BA676C6EA.jpg",
+        "id" : "BDEA7705-3E08-4F41-83AC-4A5BA676C6EA"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Workspaces%20\/8CCC612C-6263-4A99-A600-4A179B11EF4E.jpg",
+        "id" : "8CCC612C-6263-4A99-A600-4A179B11EF4E"
+      }
+    ],
+    "category" : "Workspaces ",
+    "created" : "2024-04-19T18:53:00Z",
+    "id" : "9F843775-667C-4D5A-A22B-1E92FFEE3248",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Finally got access to a hangar.  Had some help from a friend to load and move fuselage to its new home. Following day moved the rest of the parts and tools.",
+    "tags" : [
+
+    ],
+    "timeSpent" : 32400,
+    "title" : "Moving To A Hangar",
+    "type" : "Achievement"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/61A15E3C-55D0-4A81-92A6-C0408B8A5AC4.jpg",
+        "id" : "61A15E3C-55D0-4A81-92A6-C0408B8A5AC4"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/EC942BB1-9424-48BC-BBBB-874A92BA076F.jpg",
+        "id" : "EC942BB1-9424-48BC-BBBB-874A92BA076F"
+      }
+    ],
+    "category" : "Electrical \/ Avionics ",
+    "created" : "2024-03-01T19:48:00Z",
+    "id" : "F450056F-0987-4AAF-8319-F1791F1FE367",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Installed adsb and transponder antennas ",
+    "tags" : [
+
+    ],
+    "timeSpent" : 14400,
+    "title" : "Installed Antennas ",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/4B3C1C11-C8D6-46B8-802B-F3BD4A444841.jpg",
+        "id" : "4B3C1C11-C8D6-46B8-802B-F3BD4A444841"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/0B9DDE39-FFE0-472A-ACAF-FF3CBCD3AD6F.jpg",
+        "id" : "0B9DDE39-FFE0-472A-ACAF-FF3CBCD3AD6F"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/602E9DBB-73A9-4910-A9EA-E368D42080E8.jpg",
+        "id" : "602E9DBB-73A9-4910-A9EA-E368D42080E8"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/F2671AB5-EBF8-431A-8C22-5122CFA0E100.jpg",
+        "id" : "F2671AB5-EBF8-431A-8C22-5122CFA0E100"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/2C61A0C3-2B63-45A1-BF14-780D571F70AE.jpg",
+        "id" : "2C61A0C3-2B63-45A1-BF14-780D571F70AE"
+      }
+    ],
+    "category" : "Finish Kit",
+    "created" : "2024-02-29T19:45:00Z",
+    "id" : "4B140896-96A2-4B8A-8D16-115747053A52",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Installed tray and mount for elt in Tailcone.",
+    "tags" : [
+
+    ],
+    "timeSpent" : 17100,
+    "title" : "Elt Mounting ",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/F9D2BEB6-FA94-4430-B852-5C89250787FF.jpg",
+        "id" : "F9D2BEB6-FA94-4430-B852-5C89250787FF"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/BE0BBE3C-7402-4513-999A-9F84405878C3.jpg",
+        "id" : "BE0BBE3C-7402-4513-999A-9F84405878C3"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/0FAF14D3-2F2E-4A48-B8A3-59CF9F81CAE7.jpg",
+        "id" : "0FAF14D3-2F2E-4A48-B8A3-59CF9F81CAE7"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/3870AFA5-8EC3-4EC6-869F-E55127081892.jpg",
+        "id" : "3870AFA5-8EC3-4EC6-869F-E55127081892"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/8E8C3833-36B6-448D-8B13-FCFD65BDAEA7.jpg",
+        "id" : "8E8C3833-36B6-448D-8B13-FCFD65BDAEA7"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/9DFE2B08-455F-41D7-B78A-2D39F0B95CDF.jpg",
+        "id" : "9DFE2B08-455F-41D7-B78A-2D39F0B95CDF"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/4ED591B1-3C91-4C1A-83DF-DFCBF9B5641D.jpg",
+        "id" : "4ED591B1-3C91-4C1A-83DF-DFCBF9B5641D"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/35AA3E42-B3B5-45C1-9F03-6BF7D347573A.jpg",
+        "id" : "35AA3E42-B3B5-45C1-9F03-6BF7D347573A"
+      }
+    ],
+    "category" : "Finish Kit",
+    "created" : "2024-02-25T19:41:00Z",
+    "id" : "62574A3B-9F3A-4518-8773-EC71E0AD8152",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Same as right door.",
+    "tags" : [
+
+    ],
+    "timeSpent" : 16200,
+    "title" : "Left Door Handle ",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/848508DF-88D3-4BE9-A6F4-E373B9641B56.jpg",
+        "id" : "848508DF-88D3-4BE9-A6F4-E373B9641B56"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/70E2B44F-5F7C-4E14-B7F4-934A6D2C9E37.jpg",
+        "id" : "70E2B44F-5F7C-4E14-B7F4-934A6D2C9E37"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/BC233C12-9DD4-404A-9665-839BA52AA3BC.jpg",
+        "id" : "BC233C12-9DD4-404A-9665-839BA52AA3BC"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/929A995E-667E-4F52-84D8-DBB515AE5775.jpg",
+        "id" : "929A995E-667E-4F52-84D8-DBB515AE5775"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/2CC091C2-2174-4B16-A9EE-9170E3FF3330.jpg",
+        "id" : "2CC091C2-2174-4B16-A9EE-9170E3FF3330"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/617541B6-AC64-437B-B998-BE622B2017ED.jpg",
+        "id" : "617541B6-AC64-437B-B998-BE622B2017ED"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/7C588610-9528-4F31-AD1B-9AF18545FBFA.jpg",
+        "id" : "7C588610-9528-4F31-AD1B-9AF18545FBFA"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/B8205005-35D2-4010-9415-F2296A024F67.jpg",
+        "id" : "B8205005-35D2-4010-9415-F2296A024F67"
+      }
+    ],
+    "category" : "Finish Kit",
+    "created" : "2024-02-24T19:36:00Z",
+    "id" : "BB502200-1680-4352-B2B8-7FC6E818BCD1",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Installed aerosport interior handle covers.  Need to modify them to accommodate the lock that is part of the low profile door handle.",
+    "tags" : [
+
+    ],
+    "timeSpent" : 21600,
+    "title" : "Right Hinge Cover",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Paint\/120E790D-F9D5-4230-8082-242AED4EE543.jpg",
+        "id" : "120E790D-F9D5-4230-8082-242AED4EE543"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Paint\/86BEEA07-8380-42B3-9FF3-0924691BC7B0.jpg",
+        "id" : "86BEEA07-8380-42B3-9FF3-0924691BC7B0"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Paint\/6F2AF43F-971C-4BCE-A2E6-A1752557EE41.jpg",
+        "id" : "6F2AF43F-971C-4BCE-A2E6-A1752557EE41"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Paint\/E01B4177-1961-4887-84C5-63059F027763.jpg",
+        "id" : "E01B4177-1961-4887-84C5-63059F027763"
+      }
+    ],
+    "category" : "Paint",
+    "created" : "2024-02-22T19:31:00Z",
+    "id" : "C7B5C004-48C1-4CF7-B5B0-A8AF5AF84F91",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "",
+    "tags" : [
+
+    ],
+    "timeSpent" : 12600,
+    "title" : "Painted Door Interior ",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Paint\/C1778C94-0966-4E90-ACF5-9B8F4D12074F.jpg",
+        "id" : "C1778C94-0966-4E90-ACF5-9B8F4D12074F"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Paint\/C06AC232-9BC3-424E-AEC8-DABDD918F38B.jpg",
+        "id" : "C06AC232-9BC3-424E-AEC8-DABDD918F38B"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Paint\/D76C7F55-0C61-46DB-9478-FBBB99F5B1C9.jpg",
+        "id" : "D76C7F55-0C61-46DB-9478-FBBB99F5B1C9"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Paint\/E1247E0A-8E2D-42B4-98B5-C2CA5EA84D7E.jpg",
+        "id" : "E1247E0A-8E2D-42B4-98B5-C2CA5EA84D7E"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Paint\/F0BB0250-43D5-4113-B39E-7C32B6384C95.jpg",
+        "id" : "F0BB0250-43D5-4113-B39E-7C32B6384C95"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Paint\/7E1D6D2F-A88D-401A-AC7C-A44CE8883109.jpg",
+        "id" : "7E1D6D2F-A88D-401A-AC7C-A44CE8883109"
+      }
+    ],
+    "category" : "Paint",
+    "created" : "2024-02-21T19:30:00Z",
+    "id" : "8F95FED9-62C4-4C02-80E3-8602593E019C",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "",
+    "tags" : [
+
+    ],
+    "timeSpent" : 18000,
+    "title" : "Primed Interior Doors",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/2F94E336-6F8E-4A4F-81EF-BF70E4A09FE9.jpg",
+        "id" : "2F94E336-6F8E-4A4F-81EF-BF70E4A09FE9"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/85894637-A23E-4FC1-87F8-DF7A6759B9B9.jpg",
+        "id" : "85894637-A23E-4FC1-87F8-DF7A6759B9B9"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/78E89E3D-5D30-4A29-A295-5FE87A4A24AF.jpg",
+        "id" : "78E89E3D-5D30-4A29-A295-5FE87A4A24AF"
+      }
+    ],
+    "category" : "Finish Kit",
+    "created" : "2023-12-28T19:28:00Z",
+    "id" : "DA863642-6B71-418D-8C47-D9B357ABEB36",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "",
+    "tags" : [
+
+    ],
+    "timeSpent" : 0,
+    "title" : "Pulled Fuselage Outside On is Wheels For The First Time",
+    "type" : "Achievement"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/8549166D-A79C-4628-8477-20C5E1B37948.jpg",
+        "id" : "8549166D-A79C-4628-8477-20C5E1B37948"
+      }
+    ],
+    "category" : "Finish Kit",
+    "created" : "2023-12-25T19:07:00Z",
+    "id" : "F9FDC2FF-AA2F-43FB-A0BF-49BA4ECAD5A9",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "Section 46",
+    "summary" : "Installed wheels per plans.  ",
+    "tags" : [
+
+    ],
+    "timeSpent" : 25200,
+    "title" : "It Stands On It’s Own",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/AA4C5966-18BE-4324-98BF-DC34DD32DA48.jpg",
+        "id" : "AA4C5966-18BE-4324-98BF-DC34DD32DA48"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/D23E1393-F76C-49D3-85C0-EB65435D3A4B.jpg",
+        "id" : "D23E1393-F76C-49D3-85C0-EB65435D3A4B"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/F21586AE-159B-4972-95B4-A547FE94CBF7.jpg",
+        "id" : "F21586AE-159B-4972-95B4-A547FE94CBF7"
+      }
+    ],
+    "category" : "Finish Kit",
+    "created" : "2023-12-23T19:05:00Z",
+    "id" : "2C8ADDA7-11FF-4C2F-A6FE-962DBAB3943D",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Attatched matco brakes to gear legs per plans. Used spacer from plane around for easier attachment.",
+    "tags" : [
+
+    ],
+    "timeSpent" : 20700,
+    "title" : "Brakes",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/DE3967CD-EF9D-42B1-B70C-4E07B6894A0B.jpg",
+        "id" : "DE3967CD-EF9D-42B1-B70C-4E07B6894A0B"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/15BD5A7D-B2F3-4C51-93F2-D124160D418B.jpg",
+        "id" : "15BD5A7D-B2F3-4C51-93F2-D124160D418B"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/AF940D86-8F18-46C4-B247-604262528E54.jpg",
+        "id" : "AF940D86-8F18-46C4-B247-604262528E54"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/B04C43DC-0F90-463B-AE0A-6E8313FE3D6D.jpg",
+        "id" : "B04C43DC-0F90-463B-AE0A-6E8313FE3D6D"
+      }
+    ],
+    "category" : "Finish Kit",
+    "created" : "2023-12-22T19:02:00Z",
+    "id" : "922F11F9-A5C1-429B-82F9-5F88E033F98F",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Nose gear and bushings attached per plans. Used a bottle jack to get enough compression on the bushings to engage the nut",
+    "tags" : [
+
+    ],
+    "timeSpent" : 16200,
+    "title" : "Attatched Nose Gear",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/C0BFE765-ECAF-4CC7-9B54-A04B10FEB721.jpg",
+        "id" : "C0BFE765-ECAF-4CC7-9B54-A04B10FEB721"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/4078279F-9904-4539-82E7-905D56DBD98A.jpg",
+        "id" : "4078279F-9904-4539-82E7-905D56DBD98A"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/B1AED677-7835-445B-9459-E40A15925823.jpg",
+        "id" : "B1AED677-7835-445B-9459-E40A15925823"
+      }
+    ],
+    "category" : "Finish Kit",
+    "created" : "2023-12-19T18:58:00Z",
+    "id" : "0F3CCDBD-BD66-48CF-83BA-32ACD2DF71FD",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "Section 46",
+    "summary" : "Installed gear legs per plans.  Found the powder coating on legs needed to be sanded toe get the leg fully installed.",
+    "tags" : [
+
+    ],
+    "timeSpent" : 28800,
+    "title" : "Landing Gear Legs",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/F248FC74-FED4-4728-97CA-FCD9D6229959.jpg",
+        "id" : "F248FC74-FED4-4728-97CA-FCD9D6229959"
+      }
+    ],
+    "category" : "Finish Kit",
+    "created" : "2023-12-18T18:54:00Z",
+    "id" : "979FCE77-48D2-49FD-8A89-5262EBADB3E9",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Installed door window ",
+    "tags" : [
+
+    ],
+    "timeSpent" : 24300,
+    "title" : "Right Door Window",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/25F39179-3EEC-4A83-8733-699D835EB669.jpg",
+        "id" : "25F39179-3EEC-4A83-8733-699D835EB669"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/D08880AD-4876-4875-A5A0-22FF54E84DB1.jpg",
+        "id" : "D08880AD-4876-4875-A5A0-22FF54E84DB1"
+      }
+    ],
+    "category" : "Finish Kit",
+    "created" : "2023-12-03T18:56:00Z",
+    "id" : "2AD5E262-A839-4FC7-9662-1CD377580CD8",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Filled area around third latch with filler and sanded smooth",
+    "tags" : [
+
+    ],
+    "timeSpent" : 25200,
+    "title" : "Filling And Sanding Door ",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/1448EAE0-348E-49CF-904D-4CA526EA6164.jpg",
+        "id" : "1448EAE0-348E-49CF-904D-4CA526EA6164"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/72097E81-9649-4B1A-9984-AC0252A564EB.jpg",
+        "id" : "72097E81-9649-4B1A-9984-AC0252A564EB"
+      }
+    ],
+    "category" : "Finish Kit",
+    "created" : "2023-11-29T17:50:00Z",
+    "id" : "B169C39D-459D-4310-ACEF-096B25628BBD",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Fiberglass layup as done on right door",
+    "tags" : [
+
+    ],
+    "timeSpent" : 18000,
+    "title" : "Left Hinge Pocket ",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Interior%20Finishes%20\/1DA8E08D-1E41-4D1D-B144-C8DC63FCA8F2.jpg",
+        "id" : "1DA8E08D-1E41-4D1D-B144-C8DC63FCA8F2"
+      }
+    ],
+    "category" : "Interior Finishes ",
+    "created" : "2023-11-22T17:47:00Z",
+    "id" : "143D44EA-61A8-4940-9D2E-F64ADA683314",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Placed carbon fiber in fuselage only to show friends ",
+    "tags" : [
+
+    ],
+    "timeSpent" : 1800,
+    "title" : "Aerosport Panel",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/A1F77F01-7D01-461A-AFFC-98B4F42554B0.jpg",
+        "id" : "A1F77F01-7D01-461A-AFFC-98B4F42554B0"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/CBA3F248-6D74-4669-94B4-37620B484E05.jpg",
+        "id" : "CBA3F248-6D74-4669-94B4-37620B484E05"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/806DF936-EE3E-4D19-8C40-2996CD683788.jpg",
+        "id" : "806DF936-EE3E-4D19-8C40-2996CD683788"
+      }
+    ],
+    "category" : "Finish Kit",
+    "created" : "2023-11-15T17:46:00Z",
+    "id" : "05DCEEFE-7C50-45DE-8FD8-0ADE13E4D158",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Attached right door window using same method as side windows.",
+    "tags" : [
+
+    ],
+    "timeSpent" : 25200,
+    "title" : "Left Door Window ",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/99990CCD-F0AC-439F-B09E-F3E3DA510CDF.jpg",
+        "id" : "99990CCD-F0AC-439F-B09E-F3E3DA510CDF"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/E6842178-62E6-48D7-966E-F833AA768849.jpg",
+        "id" : "E6842178-62E6-48D7-966E-F833AA768849"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/10AD3C94-A849-40BB-AA5A-6A6AB0EE90AF.jpg",
+        "id" : "10AD3C94-A849-40BB-AA5A-6A6AB0EE90AF"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/1E2F0C9E-B771-4AE5-9283-98D072197BE9.jpg",
+        "id" : "1E2F0C9E-B771-4AE5-9283-98D072197BE9"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/7E1B4F4B-79F2-4D33-BE2A-8CF4630FA602.jpg",
+        "id" : "7E1B4F4B-79F2-4D33-BE2A-8CF4630FA602"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/0ED01994-5858-4F94-9530-4450A5129C8A.jpg",
+        "id" : "0ED01994-5858-4F94-9530-4450A5129C8A"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/88BFF3D5-C04D-4037-B66A-83C7DF73D349.jpg",
+        "id" : "88BFF3D5-C04D-4037-B66A-83C7DF73D349"
+      }
+    ],
+    "category" : "Finish Kit",
+    "created" : "2023-11-08T17:40:00Z",
+    "id" : "CB91263B-427D-4ECD-845B-24E060779A37",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Cut and glued headliner material to cabin top.  Attached cabin top to fuselage with hardware and filler along door frame per plans.",
+    "tags" : [
+
+    ],
+    "timeSpent" : 21600,
+    "title" : "Headliner And Cabin Top Attached ",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/79D9C078-544E-4E2A-B5B7-A8DB9D8A1F6E.jpg",
+        "id" : "79D9C078-544E-4E2A-B5B7-A8DB9D8A1F6E"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/2D3F881E-180E-4CCA-A90F-CF3EE4C66296.jpg",
+        "id" : "2D3F881E-180E-4CCA-A90F-CF3EE4C66296"
+      }
+    ],
+    "category" : "Finish Kit",
+    "created" : "2023-11-03T16:37:00Z",
+    "id" : "C408C4E0-E9F8-4E5E-B928-02D25AB708B4",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Sanded hinges pocket cover ",
+    "tags" : [
+
+    ],
+    "timeSpent" : 11700,
+    "title" : "Sanding ",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/1D930C3A-13A7-4A7E-8B92-2411D3EDA1DF.jpg",
+        "id" : "1D930C3A-13A7-4A7E-8B92-2411D3EDA1DF"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/33427C8E-A7C9-44D2-BB03-47AEAC2CB22E.jpg",
+        "id" : "33427C8E-A7C9-44D2-BB03-47AEAC2CB22E"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/7E7B80C0-3894-4CF7-934F-0905B9D94DCE.jpg",
+        "id" : "7E7B80C0-3894-4CF7-934F-0905B9D94DCE"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/67569B9B-6659-4386-9BA4-80F8833E757E.jpg",
+        "id" : "67569B9B-6659-4386-9BA4-80F8833E757E"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/340ED0EA-38D6-477A-8103-543E3C3615C6.jpg",
+        "id" : "340ED0EA-38D6-477A-8103-543E3C3615C6"
+      }
+    ],
+    "category" : "Finish Kit",
+    "created" : "2023-11-02T16:34:00Z",
+    "id" : "EC27B369-B52A-4E1E-8074-EA91187654D8",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Removed tape from side windows. Added filler to hinge pocket layup.",
+    "tags" : [
+
+    ],
+    "timeSpent" : 10800,
+    "title" : "Windows And Sanding ",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/8AAFF837-4CFC-45A7-B51C-4E7CCA679A69.jpg",
+        "id" : "8AAFF837-4CFC-45A7-B51C-4E7CCA679A69"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/B0F4ECB5-ECF4-4D41-90B6-BF80FD6C015B.jpg",
+        "id" : "B0F4ECB5-ECF4-4D41-90B6-BF80FD6C015B"
+      }
+    ],
+    "category" : "Finish Kit",
+    "created" : "2023-11-01T16:31:00Z",
+    "id" : "31FBD44A-B3AE-47A2-90F1-B0140BFDF1C4",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Applied fiberglass cloth over hinge pocket",
+    "tags" : [
+
+    ],
+    "timeSpent" : 10800,
+    "title" : "First Layup Of Fiberglass On Hinge Pockets",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/A3C3B016-5DB2-48D6-9550-EE8412EB2DB1.jpg",
+        "id" : "A3C3B016-5DB2-48D6-9550-EE8412EB2DB1"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/AD9DB8B8-ED85-4DD3-8346-075BE8B21A07.jpg",
+        "id" : "AD9DB8B8-ED85-4DD3-8346-075BE8B21A07"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/0F6A140C-D3A5-45C2-BF01-7A9A601E6558.jpg",
+        "id" : "0F6A140C-D3A5-45C2-BF01-7A9A601E6558"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/27F49422-D844-4C8B-8CC7-53AE9044DE0E.jpg",
+        "id" : "27F49422-D844-4C8B-8CC7-53AE9044DE0E"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/B770A137-4EED-4466-967C-904CDF555392.jpg",
+        "id" : "B770A137-4EED-4466-967C-904CDF555392"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/34C15795-CC89-473E-91AF-2F1D21621B58.jpg",
+        "id" : "34C15795-CC89-473E-91AF-2F1D21621B58"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/D546918A-6830-4624-BAE5-54AAD6C55621.jpg",
+        "id" : "D546918A-6830-4624-BAE5-54AAD6C55621"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/2C664294-D34D-4CEF-9F3C-44E732CCA4EC.jpg",
+        "id" : "2C664294-D34D-4CEF-9F3C-44E732CCA4EC"
+      }
+    ],
+    "category" : "Finish Kit",
+    "created" : "2023-10-31T16:26:00Z",
+    "id" : "40FC95A6-2892-4135-BADE-0FA8B4887678",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Trimmed standoff pieces as needed so window sat flush in frame. Applied an adequate bead of adhesive and secured windows in fuselage frame using hand-tightened clecos.  Then carefully removed edge tape from inside of windows and smoothed sealant into frame.",
+    "tags" : [
+
+    ],
+    "timeSpent" : 18000,
+    "title" : "Side Window Adhesive ",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/3B6E90A7-ABB5-448C-BA2A-9A67B85A8649.jpg",
+        "id" : "3B6E90A7-ABB5-448C-BA2A-9A67B85A8649"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/EC1FF56B-4A6E-4FD6-96C7-8C411E13ECF0.jpg",
+        "id" : "EC1FF56B-4A6E-4FD6-96C7-8C411E13ECF0"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/341AB7EA-7BFF-4581-B811-14E03B86A06E.jpg",
+        "id" : "341AB7EA-7BFF-4581-B811-14E03B86A06E"
+      }
+    ],
+    "category" : "Finish Kit",
+    "created" : "2023-10-30T16:22:00Z",
+    "id" : "F30B006F-99BE-4650-9FF7-D3F5874618DB",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Continued prepping windows.  Applied adhesive to window a fret taping and light sanding on the exposed area then attached hardened sealant to fuselage lip to be trimmed as stand offs",
+    "tags" : [
+
+    ],
+    "timeSpent" : 0,
+    "title" : "Windows",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/A2ACC297-B58A-43C7-9CC8-E18075499A27.jpg",
+        "id" : "A2ACC297-B58A-43C7-9CC8-E18075499A27"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/88A3A5EA-5092-4605-80DA-C6096EFEE00F.jpg",
+        "id" : "88A3A5EA-5092-4605-80DA-C6096EFEE00F"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/FCE38527-1CD2-473A-86A4-EE895A8A31B2.jpg",
+        "id" : "FCE38527-1CD2-473A-86A4-EE895A8A31B2"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/65BE51B3-F566-4A6D-90B3-CDF1409AE724.jpg",
+        "id" : "65BE51B3-F566-4A6D-90B3-CDF1409AE724"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/6378FB97-FD37-468A-A960-A04A9346325A.jpg",
+        "id" : "6378FB97-FD37-468A-A960-A04A9346325A"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/95934147-D7F1-4084-82DA-5FEE44583C4E.jpg",
+        "id" : "95934147-D7F1-4084-82DA-5FEE44583C4E"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/149350C8-154E-4556-AA7E-AC46D689C542.jpg",
+        "id" : "149350C8-154E-4556-AA7E-AC46D689C542"
+      }
+    ],
+    "category" : "Finish Kit",
+    "created" : "2023-10-27T16:14:00Z",
+    "id" : "D32BDD0A-4160-4D73-92DD-A297F7E499C2",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "Section 45",
+    "summary" : "Prepared windows for adhesion to fuselage.  Used the silpruf method of attachment ",
+    "tags" : [
+
+    ],
+    "timeSpent" : 25200,
+    "title" : "Side Windows",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Paint\/C450DD54-9DD8-414C-8BBC-E6321E3323F2.jpg",
+        "id" : "C450DD54-9DD8-414C-8BBC-E6321E3323F2"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Paint\/137507F6-B723-40F6-A180-4EFE6FDACEAB.jpg",
+        "id" : "137507F6-B723-40F6-A180-4EFE6FDACEAB"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Paint\/C5C1768B-2E54-4089-9410-EDF9FA790719.jpg",
+        "id" : "C5C1768B-2E54-4089-9410-EDF9FA790719"
+      }
+    ],
+    "category" : "Paint",
+    "created" : "2023-10-21T16:11:00Z",
+    "id" : "5828B7DA-0A4B-4B40-8EF0-D7E2E50BFD25",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Sprayed overhead console with clear coat",
+    "tags" : [
+
+    ],
+    "timeSpent" : 10800,
+    "title" : "Clear Coat On Overhead",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/1EBEBF2B-11F3-4E30-BA9C-01AFD6042C20.jpg",
+        "id" : "1EBEBF2B-11F3-4E30-BA9C-01AFD6042C20"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/68CED94A-80A8-4F8B-9DF1-55AA5DDABC9A.jpg",
+        "id" : "68CED94A-80A8-4F8B-9DF1-55AA5DDABC9A"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/8337DF5F-DBC9-471E-B54A-20F6AEA5AC97.jpg",
+        "id" : "8337DF5F-DBC9-471E-B54A-20F6AEA5AC97"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/EC7EF57F-0AD8-4244-A7CE-BE36A0034B10.jpg",
+        "id" : "EC7EF57F-0AD8-4244-A7CE-BE36A0034B10"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/5E8B1D83-F231-4208-8B2D-393A476F08CD.jpg",
+        "id" : "5E8B1D83-F231-4208-8B2D-393A476F08CD"
+      }
+    ],
+    "category" : "Finish Kit",
+    "created" : "2023-09-18T16:08:00Z",
+    "id" : "4976BFBC-626E-44ED-B0D6-0CC8279EC9A7",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Filled sacrificial door seal material with epoxy and filler to create a ridge on the door frame for the seal to attach to during final assembly.",
+    "tags" : [
+
+    ],
+    "timeSpent" : 15300,
+    "title" : "McMaster Seals",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/F3F064B7-70F1-4A81-961A-9B4D1677F1F4.jpg",
+        "id" : "F3F064B7-70F1-4A81-961A-9B4D1677F1F4"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/BAC0CA30-97B3-45FF-98B6-7A7F00AEA103.jpg",
+        "id" : "BAC0CA30-97B3-45FF-98B6-7A7F00AEA103"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/1D131EE7-4E1C-4ED8-8197-BC6BECC56D69.jpg",
+        "id" : "1D131EE7-4E1C-4ED8-8197-BC6BECC56D69"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/0C41A0D1-B246-4DED-9A16-37A1C151EDA0.jpg",
+        "id" : "0C41A0D1-B246-4DED-9A16-37A1C151EDA0"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/CDC3FCB1-9CFC-405A-A49E-F4BF736CB89E.jpg",
+        "id" : "CDC3FCB1-9CFC-405A-A49E-F4BF736CB89E"
+      }
+    ],
+    "category" : "Finish Kit",
+    "created" : "2023-09-07T16:00:00Z",
+    "id" : "A92F8D35-17E9-4FCA-B13B-7E971A9C09E2",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "Section 45",
+    "summary" : "Attached doors, attached struts and drilled door pin holes in the door jam to secure doors",
+    "tags" : [
+
+    ],
+    "timeSpent" : 18000,
+    "title" : "Securing Doors",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/CE4E2187-B022-46FF-B13F-D12B00A64457.jpg",
+        "id" : "CE4E2187-B022-46FF-B13F-D12B00A64457"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/15FF3670-B561-44C9-8CF1-B98366C17616.jpg",
+        "id" : "15FF3670-B561-44C9-8CF1-B98366C17616"
+      }
+    ],
+    "category" : "Finish Kit",
+    "created" : "2023-08-24T15:54:00Z",
+    "id" : "365B1348-7769-4803-9CE2-EB080D7D1455",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : " Attached a nut plate doubler to door side of the hinges to allow hinge cavity to be closed with fiberglass in lieu of nuts.",
+    "tags" : [
+
+    ],
+    "timeSpent" : 14400,
+    "title" : "Hinge Modification ",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/39EC1E83-E5CD-4D0E-8600-AC999801F667.jpg",
+        "id" : "39EC1E83-E5CD-4D0E-8600-AC999801F667"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/5C4AD0A2-77A7-4FDC-93E5-BB3B69D6FEDA.jpg",
+        "id" : "5C4AD0A2-77A7-4FDC-93E5-BB3B69D6FEDA"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/3E5B7C32-1781-4F31-BF12-AFD3E96E06A8.jpg",
+        "id" : "3E5B7C32-1781-4F31-BF12-AFD3E96E06A8"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/5ED9C717-744B-499A-97C5-12483E8670A5.jpg",
+        "id" : "5ED9C717-744B-499A-97C5-12483E8670A5"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/61639CCA-ED13-47C1-897C-2FD8396C464C.jpg",
+        "id" : "61639CCA-ED13-47C1-897C-2FD8396C464C"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/8130A3CC-2846-4CE7-92CC-B5A4F6D69EC6.jpg",
+        "id" : "8130A3CC-2846-4CE7-92CC-B5A4F6D69EC6"
+      }
+    ],
+    "category" : "Finish Kit",
+    "created" : "2023-07-08T15:51:00Z",
+    "id" : "13BB5C9F-2CC6-48EC-927C-0D387E7A466F",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Attached doors to cabin top with the hinges per plans.",
+    "tags" : [
+
+    ],
+    "timeSpent" : 21600,
+    "title" : "Attached Doors To Hinges ",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/BE042290-1E8F-424B-9F87-BACCACC46272.jpg",
+        "id" : "BE042290-1E8F-424B-9F87-BACCACC46272"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/FB384A79-B7EE-4ADA-8B0F-A74501E3DE47.jpg",
+        "id" : "FB384A79-B7EE-4ADA-8B0F-A74501E3DE47"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/7CE31788-55E4-482E-8DDB-EF78D10585B2.jpg",
+        "id" : "7CE31788-55E4-482E-8DDB-EF78D10585B2"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/EAE97A3A-0A2D-444E-9275-BDF81D154085.jpg",
+        "id" : "EAE97A3A-0A2D-444E-9275-BDF81D154085"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/D3CB091F-D482-41AC-84CA-2431E85CC18B.jpg",
+        "id" : "D3CB091F-D482-41AC-84CA-2431E85CC18B"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/0868002C-8A38-4368-A382-88CE5B1294BE.jpg",
+        "id" : "0868002C-8A38-4368-A382-88CE5B1294BE"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/31E38D5C-58A8-4EC1-9870-9090BAD97DD6.jpg",
+        "id" : "31E38D5C-58A8-4EC1-9870-9090BAD97DD6"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/B5645DAE-32FF-4752-84FA-6FDFAD34588E.jpg",
+        "id" : "B5645DAE-32FF-4752-84FA-6FDFAD34588E"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/89B06FA7-2806-4C2A-B268-1DFBEB20FF29.jpg",
+        "id" : "89B06FA7-2806-4C2A-B268-1DFBEB20FF29"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/6F0DD57B-E7E3-45D0-A52D-74B2CA6425A7.jpg",
+        "id" : "6F0DD57B-E7E3-45D0-A52D-74B2CA6425A7"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/1EC0F8E3-E505-4D18-9C00-1C624621E5D8.jpg",
+        "id" : "1EC0F8E3-E505-4D18-9C00-1C624621E5D8"
+      }
+    ],
+    "category" : "Finish Kit",
+    "created" : "2023-07-07T15:47:00Z",
+    "id" : "30D4ECAF-D866-4579-AF54-4E08CEEB97EA",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "Section 45",
+    "summary" : "Assembled handle assembly per plans",
+    "tags" : [
+
+    ],
+    "timeSpent" : 14400,
+    "title" : "Door Handle Installation",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/7F2A73FB-F12E-4869-8584-D6F1E0173419.jpg",
+        "id" : "7F2A73FB-F12E-4869-8584-D6F1E0173419"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/2C0292E3-3687-4993-A050-167B7D01198C.jpg",
+        "id" : "2C0292E3-3687-4993-A050-167B7D01198C"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/39C4A190-A09B-4C57-8B2A-438A6C19BFFE.jpg",
+        "id" : "39C4A190-A09B-4C57-8B2A-438A6C19BFFE"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/C5466A84-99AF-452A-816A-473154E08D13.jpg",
+        "id" : "C5466A84-99AF-452A-816A-473154E08D13"
+      }
+    ],
+    "category" : "Finish Kit",
+    "created" : "2023-07-06T15:43:00Z",
+    "id" : "3D64192C-7F1E-43CF-BFCA-4689F877CC14",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Assembled handle per plans",
+    "tags" : [
+
+    ],
+    "timeSpent" : 14400,
+    "title" : "Interior Door Handle ",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/08647E55-8AEE-48F7-9DB1-2628F313AE4A.jpg",
+        "id" : "08647E55-8AEE-48F7-9DB1-2628F313AE4A"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/D2DCC0A6-0A3B-42C6-82C8-C66969F73102.jpg",
+        "id" : "D2DCC0A6-0A3B-42C6-82C8-C66969F73102"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/2D5265A4-3696-43E1-8EE7-02845F9E1A43.jpg",
+        "id" : "2D5265A4-3696-43E1-8EE7-02845F9E1A43"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/191D7D22-4D8F-4BC6-97DA-216C41341296.jpg",
+        "id" : "191D7D22-4D8F-4BC6-97DA-216C41341296"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/340C8AC0-0EB5-41AC-A9E8-9ABBD241D361.jpg",
+        "id" : "340C8AC0-0EB5-41AC-A9E8-9ABBD241D361"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/99DA6A4E-C290-4A41-A123-3F69BCCB5D85.jpg",
+        "id" : "99DA6A4E-C290-4A41-A123-3F69BCCB5D85"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/C61BF7EE-3334-469D-B8EC-E7455093A977.jpg",
+        "id" : "C61BF7EE-3334-469D-B8EC-E7455093A977"
+      }
+    ],
+    "category" : "Finish Kit",
+    "created" : "2023-07-05T15:39:00Z",
+    "id" : "F1BF2E20-6097-4109-85DA-BFDA87F48797",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Started the left door latch per plans and steps from plane around and aerosport as the right door.",
+    "tags" : [
+
+    ],
+    "timeSpent" : 10800,
+    "title" : "Left Door Latch",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/8F726158-D069-4B16-870F-A868148847BC.jpg",
+        "id" : "8F726158-D069-4B16-870F-A868148847BC"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/905EF9F6-991A-4A2E-ACB3-05588C234A0A.jpg",
+        "id" : "905EF9F6-991A-4A2E-ACB3-05588C234A0A"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/1397D79C-B1B0-4D9A-8F57-00D70ED092B3.jpg",
+        "id" : "1397D79C-B1B0-4D9A-8F57-00D70ED092B3"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/E35B1900-B997-473F-B414-CE90977C0405.jpg",
+        "id" : "E35B1900-B997-473F-B414-CE90977C0405"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/396B107F-5C4C-4BD1-BB83-7BBAE30BEE21.jpg",
+        "id" : "396B107F-5C4C-4BD1-BB83-7BBAE30BEE21"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/6D896DA8-63AC-4E82-A1FE-7B599792E20E.jpg",
+        "id" : "6D896DA8-63AC-4E82-A1FE-7B599792E20E"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/0C8D5341-3A97-417D-B42B-902959B1A1C3.jpg",
+        "id" : "0C8D5341-3A97-417D-B42B-902959B1A1C3"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/A2D00350-D090-47F0-8B66-B9B46DACFB98.jpg",
+        "id" : "A2D00350-D090-47F0-8B66-B9B46DACFB98"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/6D462414-334C-4BD9-98DD-95CA374964D2.jpg",
+        "id" : "6D462414-334C-4BD9-98DD-95CA374964D2"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/CFA8601A-7E4C-4BA5-BFA0-89AC5C17D622.jpg",
+        "id" : "CFA8601A-7E4C-4BA5-BFA0-89AC5C17D622"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/B3903F69-C2A9-4A4A-90D7-4BA46BD1FD3B.jpg",
+        "id" : "B3903F69-C2A9-4A4A-90D7-4BA46BD1FD3B"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/D6EDC07D-DE57-4D5C-8CF5-3A216CD6F010.jpg",
+        "id" : "D6EDC07D-DE57-4D5C-8CF5-3A216CD6F010"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/D01A71B0-E24B-4688-BC17-B624AF96B453.jpg",
+        "id" : "D01A71B0-E24B-4688-BC17-B624AF96B453"
+      }
+    ],
+    "category" : "Finish Kit",
+    "created" : "2023-06-16T15:19:00Z",
+    "id" : "7251AC7C-A57D-4A45-AEC0-2C6DF72BA4FC",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "Section 45",
+    "summary" : "Started working on the door latch and handle assembly per plans and plane around instructions.  Cut door pins for the third latch and installed magnets in door pins for door alert system.  Also incorporating the low profile handle from aerosport on the exterior.  So working with 3 sets of plans simultaneously see documents tab for a breakdown of the steps in a workable order.  ",
+    "tags" : [
+
+    ],
+    "timeSpent" : 28800,
+    "title" : "Door Latch",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/1A2A8679-8EC3-46DC-B09E-6926A260CB00.jpg",
+        "id" : "1A2A8679-8EC3-46DC-B09E-6926A260CB00"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/8B1CA093-6FDC-4E93-BEF5-5BC8C6A2BBF6.jpg",
+        "id" : "8B1CA093-6FDC-4E93-BEF5-5BC8C6A2BBF6"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/5B5B4075-F75E-487A-BC56-4C9C1ADE2DD0.jpg",
+        "id" : "5B5B4075-F75E-487A-BC56-4C9C1ADE2DD0"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/C34AF72D-CD21-4822-A487-53FEE508C5FA.jpg",
+        "id" : "C34AF72D-CD21-4822-A487-53FEE508C5FA"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/100ED79D-B276-474A-8723-72FE67FA2C3D.jpg",
+        "id" : "100ED79D-B276-474A-8723-72FE67FA2C3D"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/8061BF99-C078-41AB-8CD6-11A4731F0B95.jpg",
+        "id" : "8061BF99-C078-41AB-8CD6-11A4731F0B95"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/E23B70D3-3BB6-486E-B67A-F992578CC5C3.jpg",
+        "id" : "E23B70D3-3BB6-486E-B67A-F992578CC5C3"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/81034DEF-CA4F-4098-8F25-1CC14FE177BC.jpg",
+        "id" : "81034DEF-CA4F-4098-8F25-1CC14FE177BC"
+      }
+    ],
+    "category" : "Finish Kit",
+    "created" : "2023-06-14T15:07:00Z",
+    "id" : "E2AF6ACC-2747-4815-9F18-D916ED408D05",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Replaces vans latch in section 46 with plane around latch upgraded door slides and pins.  Cut holes for center cam lock and trimmed pin guides per plane around instructions",
+    "tags" : [
+
+    ],
+    "timeSpent" : 25200,
+    "title" : "Door Safety Latch",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/027EE1AA-4B2E-4237-A6CB-8E3D178AC7E8.jpg",
+        "id" : "027EE1AA-4B2E-4237-A6CB-8E3D178AC7E8"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/F8CD7657-2962-4019-96F2-F7215103B402.jpg",
+        "id" : "F8CD7657-2962-4019-96F2-F7215103B402"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/A4CF7775-DBA7-4340-A874-E6E96D2B1591.jpg",
+        "id" : "A4CF7775-DBA7-4340-A874-E6E96D2B1591"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/782BBDC5-9343-4972-BDF1-92CAA156484D.jpg",
+        "id" : "782BBDC5-9343-4972-BDF1-92CAA156484D"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/0053CC32-11D3-4176-BA41-FFA3E48F46F0.jpg",
+        "id" : "0053CC32-11D3-4176-BA41-FFA3E48F46F0"
+      }
+    ],
+    "category" : "Finish Kit",
+    "created" : "2023-06-06T15:04:00Z",
+    "id" : "4CD79D64-5D4A-47C1-8259-32233325FDF9",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Installed a access cover to the side of the tunnel to provide access for inspection without removing the tunnel cover ",
+    "tags" : [
+
+    ],
+    "timeSpent" : 10800,
+    "title" : "Tunnel Access Cover",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/32302016-3DAC-4E13-833A-181650832075.jpg",
+        "id" : "32302016-3DAC-4E13-833A-181650832075"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/1DC45CEE-3749-4670-8D52-6FC4EC3F8074.jpg",
+        "id" : "1DC45CEE-3749-4670-8D52-6FC4EC3F8074"
+      }
+    ],
+    "category" : "Finish Kit",
+    "created" : "2023-05-28T14:57:00Z",
+    "id" : "6F32C10A-8079-46A4-8956-A9F3C2890F76",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Installed parking brake valve to firewall ",
+    "tags" : [
+
+    ],
+    "timeSpent" : 14400,
+    "title" : "Parking Brake Valve",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/1425B12B-29D2-4FB0-96AE-8E3254DBA055.jpg",
+        "id" : "1425B12B-29D2-4FB0-96AE-8E3254DBA055"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/FEEA4BDC-7043-4697-A03B-615A0160AD86.jpg",
+        "id" : "FEEA4BDC-7043-4697-A03B-615A0160AD86"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/351BEC54-2DF9-4BBD-912C-FB1825286712.jpg",
+        "id" : "351BEC54-2DF9-4BBD-912C-FB1825286712"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/E49D72D3-6E1C-4D10-92CE-E298CD00B59C.jpg",
+        "id" : "E49D72D3-6E1C-4D10-92CE-E298CD00B59C"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/B304CC6C-7D04-41ED-B6C5-75270C9D817B.jpg",
+        "id" : "B304CC6C-7D04-41ED-B6C5-75270C9D817B"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/8A6EBFB0-8E24-4771-863B-454E9CDE56FF.jpg",
+        "id" : "8A6EBFB0-8E24-4771-863B-454E9CDE56FF"
+      }
+    ],
+    "category" : "Finish Kit",
+    "created" : "2023-05-27T14:52:00Z",
+    "id" : "E68853C5-3314-4EFA-81C1-3F2A118E4BB1",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "Section45",
+    "summary" : "Trimmed tabs off doors and sanded door edges per plans. Need hinges to continue ",
+    "tags" : [
+
+    ],
+    "timeSpent" : 21600,
+    "title" : "Trimming Doors",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/0DE00469-CAB8-4F8D-879E-8CAEC65468B1.jpg",
+        "id" : "0DE00469-CAB8-4F8D-879E-8CAEC65468B1"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/98412EAF-52F7-47A7-B1E6-81A383B89FE3.jpg",
+        "id" : "98412EAF-52F7-47A7-B1E6-81A383B89FE3"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/4843F96C-CA5A-4068-AC1B-E7DB3798AABE.jpg",
+        "id" : "4843F96C-CA5A-4068-AC1B-E7DB3798AABE"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/936FA21B-811C-452C-86BE-EFFCCF34882B.jpg",
+        "id" : "936FA21B-811C-452C-86BE-EFFCCF34882B"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/2287F593-2BDE-4737-8626-88CA5CBB34B8.jpg",
+        "id" : "2287F593-2BDE-4737-8626-88CA5CBB34B8"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/31D99017-2933-45C3-B7BC-028118154DB6.jpg",
+        "id" : "31D99017-2933-45C3-B7BC-028118154DB6"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/413DEF3A-BD58-48B6-9567-591FFB5FCF21.jpg",
+        "id" : "413DEF3A-BD58-48B6-9567-591FFB5FCF21"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/7F043A17-2A0E-4696-A94A-391BC32E5C34.jpg",
+        "id" : "7F043A17-2A0E-4696-A94A-391BC32E5C34"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/A99BC90C-1B57-440F-B7EA-E646D657945F.jpg",
+        "id" : "A99BC90C-1B57-440F-B7EA-E646D657945F"
+      }
+    ],
+    "category" : "Finish Kit",
+    "created" : "2023-05-18T14:46:00Z",
+    "id" : "DF03EB90-1BBF-4414-B802-74E1472F1CE6",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "Section 45",
+    "summary" : "Epoxied and assembled doors per plans.  Used release agent on Clecos clamps and weights to tightly seal door halves",
+    "tags" : [
+
+    ],
+    "timeSpent" : 28800,
+    "title" : "Door Epoxy ",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/B594DE25-94DA-4393-B8BC-58F2C41F826F.jpg",
+        "id" : "B594DE25-94DA-4393-B8BC-58F2C41F826F"
+      }
+    ],
+    "category" : "Finish Kit",
+    "created" : "2023-05-13T21:25:00Z",
+    "id" : "2885DCDF-D95F-4CA3-AF49-73A36693B751",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "Section 46",
+    "summary" : "Installed engine mount to firewall per plans",
+    "tags" : [
+
+    ],
+    "timeSpent" : 5400,
+    "title" : "Engine Mount",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/B100BA07-0DBA-483D-9BE2-003EF6AF69F0.jpg",
+        "id" : "B100BA07-0DBA-483D-9BE2-003EF6AF69F0"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/9B4E8224-70D9-462B-8ED8-11656DA90B3B.jpg",
+        "id" : "9B4E8224-70D9-462B-8ED8-11656DA90B3B"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/DD88844B-4959-4144-9F5C-8E01769A8A3D.jpg",
+        "id" : "DD88844B-4959-4144-9F5C-8E01769A8A3D"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/64101C93-2F0D-4852-957B-D587E8146626.jpg",
+        "id" : "64101C93-2F0D-4852-957B-D587E8146626"
+      }
+    ],
+    "category" : "Finish Kit",
+    "created" : "2023-05-13T14:42:00Z",
+    "id" : "BB9613A7-2009-43EE-8859-ABCB158AAE32",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Prepped and epoxy pieces to inner door cores per plans",
+    "tags" : [
+
+    ],
+    "timeSpent" : 10800,
+    "title" : "Door Strut Doubler",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/C56E60D8-872C-4633-B53E-9DB79884F933.jpg",
+        "id" : "C56E60D8-872C-4633-B53E-9DB79884F933"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/4F931B06-4ABA-4E97-8AE5-8F602865F4BF.jpg",
+        "id" : "4F931B06-4ABA-4E97-8AE5-8F602865F4BF"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/5EA02B7A-4E03-4B74-B745-7B75AC4F624D.jpg",
+        "id" : "5EA02B7A-4E03-4B74-B745-7B75AC4F624D"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/128761BF-97DD-4637-B719-046F17F9C926.jpg",
+        "id" : "128761BF-97DD-4637-B719-046F17F9C926"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/27AE3E83-A113-4D0F-9F82-AC9FAA0C1B4B.jpg",
+        "id" : "27AE3E83-A113-4D0F-9F82-AC9FAA0C1B4B"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/D2A684D9-8C23-41F1-84E7-0B744AB3D02E.jpg",
+        "id" : "D2A684D9-8C23-41F1-84E7-0B744AB3D02E"
+      }
+    ],
+    "category" : "Finish Kit",
+    "created" : "2023-05-12T21:21:00Z",
+    "id" : "C6E9BD46-041C-479C-9DC6-73B6E953A765",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "Section 45",
+    "summary" : "Attatched and match drilled left door, sanded mating surfaces and installed strut support per plans",
+    "tags" : [
+
+    ],
+    "timeSpent" : 24300,
+    "title" : "Day 2 Of Doors",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/401C5A65-EFB2-4FB8-960B-A1FD2540DB61.jpg",
+        "id" : "401C5A65-EFB2-4FB8-960B-A1FD2540DB61"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/8597FF86-E018-40CD-A304-1568628F37F1.jpg",
+        "id" : "8597FF86-E018-40CD-A304-1568628F37F1"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/A0D2C831-02E5-4DCC-A262-EF86CF64B592.jpg",
+        "id" : "A0D2C831-02E5-4DCC-A262-EF86CF64B592"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/1A670B48-1B41-4E4D-A4EE-DC9B82E2CEE4.jpg",
+        "id" : "1A670B48-1B41-4E4D-A4EE-DC9B82E2CEE4"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/EF546487-99E1-4539-8786-1AB9D8D8B454.jpg",
+        "id" : "EF546487-99E1-4539-8786-1AB9D8D8B454"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/24EF9AB2-C502-4A81-BCBD-9481A5F93461.jpg",
+        "id" : "24EF9AB2-C502-4A81-BCBD-9481A5F93461"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/109C7DD8-CE7B-4F41-ACA5-D2AF482D5A1D.jpg",
+        "id" : "109C7DD8-CE7B-4F41-ACA5-D2AF482D5A1D"
+      }
+    ],
+    "category" : "Finish Kit",
+    "created" : "2023-05-11T17:55:00Z",
+    "id" : "82898B72-0270-45BD-B305-F24DB45C65EA",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "Section 45",
+    "summary" : "Began the right door mounted inner and outer shells.  Match drilled parts per plans",
+    "tags" : [
+
+    ],
+    "timeSpent" : 25200,
+    "title" : "Starting Doors",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Finish%20Kit\/AE196B69-B501-4FCA-8A66-5380AE4B71EF.jpg",
+        "id" : "AE196B69-B501-4FCA-8A66-5380AE4B71EF"
+      }
+    ],
+    "category" : "Finish Kit",
+    "created" : "2023-05-10T17:51:00Z",
+    "id" : "EDAE88EE-2F2E-4D4B-827C-ACA566D013E2",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "Finish kit arrived, unpacked and contents inventoried.  Missing hinges for doors",
+    "tags" : [
+
+    ],
+    "timeSpent" : 21600,
+    "title" : "Finish Kit Arrives",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
         "filename" : "Photo Assets\/Fuselage\/20EA7592-E841-415B-89F5-56DED3D529D0.jpg",
         "id" : "20EA7592-E841-415B-89F5-56DED3D529D0"
       }
@@ -1303,7 +5488,7 @@
 
         ],
         "description" : "",
-        "filename" : "Photo Assets\/Electrical%20\/C0F6EFD2-7C0D-46DE-9AE8-4F5141D66995.jpg",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/C0F6EFD2-7C0D-46DE-9AE8-4F5141D66995.jpg",
         "id" : "C0F6EFD2-7C0D-46DE-9AE8-4F5141D66995"
       },
       {
@@ -1311,7 +5496,7 @@
 
         ],
         "description" : "",
-        "filename" : "Photo Assets\/Electrical%20\/84B1649A-9A72-4D10-8B64-9F0E702321D7.jpg",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/84B1649A-9A72-4D10-8B64-9F0E702321D7.jpg",
         "id" : "84B1649A-9A72-4D10-8B64-9F0E702321D7"
       },
       {
@@ -1319,7 +5504,7 @@
 
         ],
         "description" : "",
-        "filename" : "Photo Assets\/Electrical%20\/5005AC7A-ABFE-4BFA-9B69-632389D6162D.jpg",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/5005AC7A-ABFE-4BFA-9B69-632389D6162D.jpg",
         "id" : "5005AC7A-ABFE-4BFA-9B69-632389D6162D"
       },
       {
@@ -1327,7 +5512,7 @@
 
         ],
         "description" : "",
-        "filename" : "Photo Assets\/Electrical%20\/846E9812-7DE9-4236-9DBF-7CCBD74DAE18.jpg",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/846E9812-7DE9-4236-9DBF-7CCBD74DAE18.jpg",
         "id" : "846E9812-7DE9-4236-9DBF-7CCBD74DAE18"
       },
       {
@@ -1335,7 +5520,7 @@
 
         ],
         "description" : "",
-        "filename" : "Photo Assets\/Electrical%20\/3C73419D-2A0D-4736-86F1-3E8421EF237D.jpg",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/3C73419D-2A0D-4736-86F1-3E8421EF237D.jpg",
         "id" : "3C73419D-2A0D-4736-86F1-3E8421EF237D"
       },
       {
@@ -1343,11 +5528,11 @@
 
         ],
         "description" : "",
-        "filename" : "Photo Assets\/Electrical%20\/F4FDC78F-4B90-4B4B-B205-37AC105E2F1C.jpg",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/F4FDC78F-4B90-4B4B-B205-37AC105E2F1C.jpg",
         "id" : "F4FDC78F-4B90-4B4B-B205-37AC105E2F1C"
       }
     ],
-    "category" : "Electrical ",
+    "category" : "Electrical \/ Avionics ",
     "created" : "2023-04-03T01:24:00Z",
     "id" : "5F24E9D5-0CAC-4F33-8917-10332232E8A8",
     "participants" : [
@@ -2229,6 +6414,43 @@
 
         ],
         "description" : "",
+        "filename" : "Photo Assets\/Workspaces%20\/728FB11B-345B-437A-83AA-BC712FD4E08F.jpg",
+        "id" : "728FB11B-345B-437A-83AA-BC712FD4E08F"
+      },
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
+        "filename" : "Photo Assets\/Workspaces%20\/5AAA7C56-4A1A-42A9-A615-66D380CFABC9.jpg",
+        "id" : "5AAA7C56-4A1A-42A9-A615-66D380CFABC9"
+      }
+    ],
+    "category" : "Workspaces ",
+    "created" : "2022-11-16T19:59:00Z",
+    "id" : "1622D975-9682-471C-BA16-337FD618F521",
+    "participants" : [
+
+    ],
+    "parts" : [
+
+    ],
+    "reference" : "",
+    "summary" : "",
+    "tags" : [
+
+    ],
+    "timeSpent" : 19800,
+    "title" : "Workspace Is Ready",
+    "type" : "Work Log"
+  },
+  {
+    "assets" : [
+      {
+        "annotations" : [
+
+        ],
+        "description" : "",
         "filename" : "Photo Assets\/Fuselage\/7F6D871C-2B31-4174-87C1-46B21287BEB9.jpg",
         "id" : "7F6D871C-2B31-4174-87C1-46B21287BEB9"
       },
@@ -2550,7 +6772,7 @@
 
         ],
         "description" : "",
-        "filename" : "Photo Assets\/Electrical%20\/5C3D7757-D6DD-46A3-BC54-BE7E8AAE4917.jpg",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/5C3D7757-D6DD-46A3-BC54-BE7E8AAE4917.jpg",
         "id" : "5C3D7757-D6DD-46A3-BC54-BE7E8AAE4917"
       },
       {
@@ -2558,7 +6780,7 @@
 
         ],
         "description" : "",
-        "filename" : "Photo Assets\/Electrical%20\/7AB5211B-0290-4AAD-ABD3-0F74BEF5E06A.jpg",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/7AB5211B-0290-4AAD-ABD3-0F74BEF5E06A.jpg",
         "id" : "7AB5211B-0290-4AAD-ABD3-0F74BEF5E06A"
       },
       {
@@ -2566,7 +6788,7 @@
 
         ],
         "description" : "",
-        "filename" : "Photo Assets\/Electrical%20\/E29E34A7-2E59-4FE0-B957-7AE9D880B5F8.jpg",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/E29E34A7-2E59-4FE0-B957-7AE9D880B5F8.jpg",
         "id" : "E29E34A7-2E59-4FE0-B957-7AE9D880B5F8"
       },
       {
@@ -2574,11 +6796,11 @@
 
         ],
         "description" : "",
-        "filename" : "Photo Assets\/Electrical%20\/4DF1B6D7-2CC4-45A0-B5F5-C203119B94D8.jpg",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/4DF1B6D7-2CC4-45A0-B5F5-C203119B94D8.jpg",
         "id" : "4DF1B6D7-2CC4-45A0-B5F5-C203119B94D8"
       }
     ],
-    "category" : "Electrical ",
+    "category" : "Electrical \/ Avionics ",
     "created" : "2022-10-28T21:46:00Z",
     "id" : "5E36D928-FCE7-4322-A6D9-E8E410BA08BB",
     "participants" : [
@@ -2743,7 +6965,7 @@
 
         ],
         "description" : "",
-        "filename" : "Photo Assets\/Electrical%20\/7850D6E7-E540-47FF-9181-DF9EE817727B.jpg",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/7850D6E7-E540-47FF-9181-DF9EE817727B.jpg",
         "id" : "7850D6E7-E540-47FF-9181-DF9EE817727B"
       },
       {
@@ -2751,7 +6973,7 @@
 
         ],
         "description" : "",
-        "filename" : "Photo Assets\/Electrical%20\/3EC30729-91B2-4725-80F8-9FFA90F6026D.jpg",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/3EC30729-91B2-4725-80F8-9FFA90F6026D.jpg",
         "id" : "3EC30729-91B2-4725-80F8-9FFA90F6026D"
       },
       {
@@ -2759,7 +6981,7 @@
 
         ],
         "description" : "",
-        "filename" : "Photo Assets\/Electrical%20\/6FEDB5DB-0869-4701-984A-5EAF051DAC84.jpg",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/6FEDB5DB-0869-4701-984A-5EAF051DAC84.jpg",
         "id" : "6FEDB5DB-0869-4701-984A-5EAF051DAC84"
       },
       {
@@ -2767,7 +6989,7 @@
 
         ],
         "description" : "",
-        "filename" : "Photo Assets\/Electrical%20\/1CFE6A48-EE0B-4B94-A3CD-FF484F1607FD.jpg",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/1CFE6A48-EE0B-4B94-A3CD-FF484F1607FD.jpg",
         "id" : "1CFE6A48-EE0B-4B94-A3CD-FF484F1607FD"
       },
       {
@@ -2775,7 +6997,7 @@
 
         ],
         "description" : "",
-        "filename" : "Photo Assets\/Electrical%20\/5DC1465C-16CA-4BA4-916A-4364D48B6CED.jpg",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/5DC1465C-16CA-4BA4-916A-4364D48B6CED.jpg",
         "id" : "5DC1465C-16CA-4BA4-916A-4364D48B6CED"
       },
       {
@@ -2783,7 +7005,7 @@
 
         ],
         "description" : "",
-        "filename" : "Photo Assets\/Electrical%20\/CDD10B7E-47FC-45C4-A8EC-4520059B1B73.jpg",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/CDD10B7E-47FC-45C4-A8EC-4520059B1B73.jpg",
         "id" : "CDD10B7E-47FC-45C4-A8EC-4520059B1B73"
       },
       {
@@ -2791,11 +7013,11 @@
 
         ],
         "description" : "",
-        "filename" : "Photo Assets\/Electrical%20\/53F601E0-D445-4071-A6DF-BC63C7A0AA08.jpg",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/53F601E0-D445-4071-A6DF-BC63C7A0AA08.jpg",
         "id" : "53F601E0-D445-4071-A6DF-BC63C7A0AA08"
       }
     ],
-    "category" : "Electrical ",
+    "category" : "Electrical \/ Avionics ",
     "created" : "2022-09-06T21:41:00Z",
     "id" : "264478E9-F9D8-4F4D-B444-9F20B82BE8E5",
     "participants" : [
@@ -6068,7 +10290,7 @@
 
         ],
         "description" : "",
-        "filename" : "Photo Assets\/Electrical%20\/EC6C28D5-7E46-407F-BE84-C254BA37B195.jpg",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/EC6C28D5-7E46-407F-BE84-C254BA37B195.jpg",
         "id" : "EC6C28D5-7E46-407F-BE84-C254BA37B195"
       },
       {
@@ -6076,11 +10298,11 @@
 
         ],
         "description" : "",
-        "filename" : "Photo Assets\/Electrical%20\/AC85F18F-B90F-4FBC-A637-B7AAB46EB750.jpg",
+        "filename" : "Photo Assets\/Electrical%20\/%20Avionics%20\/AC85F18F-B90F-4FBC-A637-B7AAB46EB750.jpg",
         "id" : "AC85F18F-B90F-4FBC-A637-B7AAB46EB750"
       }
     ],
-    "category" : "Electrical ",
+    "category" : "Electrical \/ Avionics ",
     "created" : "2021-07-01T01:23:00Z",
     "id" : "0E91B36D-5FF5-4B6A-9003-766207529FC9",
     "participants" : [

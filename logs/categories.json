@@ -32,7 +32,7 @@
   {
     "created" : "2026-11-06T13:06:03Z",
     "id" : "BFC18C43-A18A-4899-94EB-BFF982C5D3B3",
-    "name" : "Electrical ",
+    "name" : "Electrical \/ Avionics ",
     "sortOrder" : 5
   },
   {
@@ -46,5 +46,11 @@
     "id" : "41C227AC-1223-49AF-B0F0-0644C80B54EF",
     "name" : "Paint",
     "sortOrder" : 7
+  },
+  {
+    "created" : "2026-12-06T19:57:35Z",
+    "id" : "C34752B1-4050-451F-9D76-271C5C7EB895",
+    "name" : "Workspaces ",
+    "sortOrder" : 8
   }
 ]
