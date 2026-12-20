@@ -67,6 +67,7 @@
       .entry-body { padding: 17px 18px 18px; }
       .entry-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 7px 10px; }
       .category-label { padding: 3px 9px; border-radius: 999px; background: #e8f5ee; color: #16794a; font-size: .74rem; font-weight: 700; }
+      .post-type { padding: 3px 9px; border-radius: 999px; background: #eef1f4; color: #526170; font-size: .74rem; font-weight: 700; }
       .entry time, .reference { color: var(--muted); font-size: .8rem; }
       .entry h3 { margin: 10px 0 5px; font-size: 1.12rem; line-height: 1.35; }
       .entry-title { padding: 0; border: 0; background: transparent; color: inherit; cursor: pointer; font: inherit; font-weight: 700; text-align: left; }
@@ -75,6 +76,7 @@
       .entry p { margin: 0; color: #526170; font-size: .92rem; }
       .entry-details { display: flex; flex-wrap: wrap; gap: 7px 13px; margin-top: 12px; }
       .reference { font-weight: 600; }
+      .entry .entry-participants { margin-top: 9px; color: var(--muted); font-size: .82rem; line-height: 1.5; }
       .entry-gallery { border-top: 1px solid var(--line); }
       .photo-gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 9px; padding: 14px; }
       .gallery-photo { padding: 0; overflow: hidden; border: 1px solid var(--line); border-radius: 8px; background: var(--paper); color: var(--muted); cursor: zoom-in; text-align: left; }
@@ -216,6 +218,13 @@
         category.className = "category-label";
         category.textContent = clean(entry.category);
         meta.append(category);
+        const type = clean(entry.type);
+        if (type) {
+          const typeLabel = document.createElement("span");
+          typeLabel.className = "post-type";
+          typeLabel.textContent = type;
+          meta.append(typeLabel);
+        }
         const date = document.createElement("time");
         date.dateTime = clean(entry.created);
         date.textContent = formatDate(entry.created);
@@ -262,6 +271,18 @@
           details.append(time);
         }
         if (details.childElementCount) body.append(details);
+        const participants = (Array.isArray(entry.participants) ? entry.participants : [])
+          .filter((participant) => participant && clean(participant.name));
+        if (participants.length) {
+          const participantInfo = document.createElement("p");
+          participantInfo.className = "entry-participants";
+          participantInfo.textContent = `Participants: ${participants.map((participant) => {
+            const name = clean(participant.name);
+            const participantDuration = formatDuration(participant.timeSpent);
+            return participantDuration ? `${name} (${participantDuration})` : name;
+          }).join(", ")}`;
+          body.append(participantInfo);
+        }
         article.append(body);
 
         if (photos.length) {
@@ -285,7 +306,9 @@
             button.addEventListener("click", () => {
               largePhoto.src = assetUrl(photo.filename);
               largePhoto.alt = photoDescription;
-              photoCaption.textContent = `${clean(entry.title)} · Photo ${photoIndex + 1} of ${photos.length}`;
+              photoCaption.textContent = clean(photo.description)
+                ? `${clean(entry.title)} · ${photoDescription}`
+                : `${clean(entry.title)} · Photo ${photoIndex + 1} of ${photos.length}`;
               photoDialog.showModal();
             });
             photoGrid.append(button);
